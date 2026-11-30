@@ -1,0 +1,13 @@
+# ParaView exports are generated, not source files
+**/VTK/
+
+# OpenFOAM run-time folders
+**/processor*/
+**/postProcessing/
+**/dynamicCode/
+
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+**/*.save

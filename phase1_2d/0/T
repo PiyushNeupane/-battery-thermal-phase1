@@ -1,0 +1,28 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Website:  www.openfoam.com                      |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    object      T;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 0 0 1 0 0 0]; // Units: Kelvin (K)
+
+internalField   uniform 298.15;
+
+boundaryField
+{
+    walls
+    {
+        type            zeroGradient; // Insulated boundaries (no heat escapes)
+    }
+    frontAndBack
+    {
+        type            empty;
+    }
+}

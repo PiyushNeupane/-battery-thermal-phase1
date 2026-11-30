@@ -1,0 +1,13 @@
+FoamFile { format ascii; class dictionary; object controlDict; }
+
+application     laplacianFoam; // Pure heat conduction solver
+
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         10;          // Simulate for 10 seconds
+deltaT          0.1;            // 0.1 second time step
+writeControl    timeStep;
+writeInterval   10;		// Write every 10 steps
+
+runTimeModifiable true;

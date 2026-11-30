@@ -1,0 +1,60 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : foamToVTK -ascii
+Date   : Nov 30 2026
+Time   : 17:33:07
+Host   : DESKTOP-ON5BKVJ
+PID    : 2626
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase1_2d_3C_physical
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Initial memory 219032 kB
+Create mesh for time = 0
+
+VTK mesh topology: 0 s, 219820 kB
+Time: 0
+    volScalar    : T
+    Internal  : "VTK/phase1_2d_3C_physical_0/internal.vtu"
+    Boundary  : "VTK/phase1_2d_3C_physical_0/boundary/walls.vtp"
+Wrote in 0.02 s, 220936 kB
+Time: 300
+    volScalar    : DT T gradTx gradTy gradTz
+    volVector    : flux
+    Internal  : "VTK/phase1_2d_3C_physical_300/internal.vtu"
+    Boundary  : "VTK/phase1_2d_3C_physical_300/boundary/walls.vtp"
+Wrote in 0.03 s, 220960 kB
+Time: 600
+    volScalar    : DT T gradTx gradTy gradTz
+    volVector    : flux
+    Internal  : "VTK/phase1_2d_3C_physical_600/internal.vtu"
+    Boundary  : "VTK/phase1_2d_3C_physical_600/boundary/walls.vtp"
+Wrote in 0.03 s, 221100 kB
+Time: 900
+    volScalar    : DT T gradTx gradTy gradTz
+    volVector    : flux
+    Internal  : "VTK/phase1_2d_3C_physical_900/internal.vtu"
+    Boundary  : "VTK/phase1_2d_3C_physical_900/boundary/walls.vtp"
+Wrote in 0.03 s, 221104 kB
+Time: 1200
+    volScalar    : DT T gradTx gradTy gradTz
+    volVector    : flux
+    Internal  : "VTK/phase1_2d_3C_physical_1200/internal.vtu"
+    Boundary  : "VTK/phase1_2d_3C_physical_1200/boundary/walls.vtp"
+Wrote in 0.03 s, 221104 kB
+
+End: 0.14 s, 281004 kB (peak)
+

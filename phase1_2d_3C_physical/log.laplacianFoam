@@ -1,0 +1,6044 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : laplacianFoam
+Date   : Nov 30 2026
+Time   : 17:29:11
+Host   : DESKTOP-ON5BKVJ
+PID    : 1610
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase1_2d_3C_physical
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: no convergence criteria found. Calculations will run for 1200 steps.
+
+Reading field T
+
+Reading diffusivity DT
+
+Creating finite volume options from "system/fvOptions"
+
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: energySource
+    - selecting all cells
+    - selected 1500 cell(s) with volume 9.6642e-05
+
+Calculating temperature distribution
+
+Time = 1
+
+DICPCG:  Solving for T, Initial residual = 1, Final residual = 0.00548233, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 2
+
+DICPCG:  Solving for T, Initial residual = 0.994598, Final residual = 0.00536249, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 3
+
+DICPCG:  Solving for T, Initial residual = 0.990382, Final residual = 0.00528271, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 4
+
+DICPCG:  Solving for T, Initial residual = 0.986745, Final residual = 0.00522577, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 5
+
+DICPCG:  Solving for T, Initial residual = 0.98331, Final residual = 0.0051819, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 6
+
+DICPCG:  Solving for T, Initial residual = 0.980176, Final residual = 0.00514715, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 7
+
+DICPCG:  Solving for T, Initial residual = 0.977161, Final residual = 0.00511791, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 8
+
+DICPCG:  Solving for T, Initial residual = 0.974133, Final residual = 0.0050919, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 9
+
+DICPCG:  Solving for T, Initial residual = 0.971254, Final residual = 0.00506892, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 10
+
+DICPCG:  Solving for T, Initial residual = 0.968417, Final residual = 0.00504777, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 11
+
+DICPCG:  Solving for T, Initial residual = 0.965668, Final residual = 0.00502827, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 12
+
+DICPCG:  Solving for T, Initial residual = 0.963009, Final residual = 0.00501011, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 13
+
+DICPCG:  Solving for T, Initial residual = 0.960452, Final residual = 0.00499317, No Iterations 1
+ExecutionTime = 0.03 s  ClockTime = 0 s
+
+Time = 14
+
+DICPCG:  Solving for T, Initial residual = 0.957988, Final residual = 0.00497723, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 15
+
+DICPCG:  Solving for T, Initial residual = 0.955607, Final residual = 0.00496215, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 16
+
+DICPCG:  Solving for T, Initial residual = 0.953299, Final residual = 0.00494779, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 17
+
+DICPCG:  Solving for T, Initial residual = 0.951032, Final residual = 0.00493391, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 18
+
+DICPCG:  Solving for T, Initial residual = 0.948776, Final residual = 0.00492033, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 19
+
+DICPCG:  Solving for T, Initial residual = 0.946587, Final residual = 0.00490729, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 20
+
+DICPCG:  Solving for T, Initial residual = 0.94446, Final residual = 0.00489473, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 21
+
+DICPCG:  Solving for T, Initial residual = 0.942387, Final residual = 0.0048826, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 22
+
+DICPCG:  Solving for T, Initial residual = 0.940369, Final residual = 0.00487088, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 23
+
+DICPCG:  Solving for T, Initial residual = 0.938399, Final residual = 0.00485951, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 24
+
+DICPCG:  Solving for T, Initial residual = 0.936469, Final residual = 0.00484844, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 25
+
+DICPCG:  Solving for T, Initial residual = 0.93454, Final residual = 0.00483746, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 26
+
+DICPCG:  Solving for T, Initial residual = 0.932649, Final residual = 0.00482674, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 27
+
+DICPCG:  Solving for T, Initial residual = 0.930799, Final residual = 0.00481631, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 28
+
+DICPCG:  Solving for T, Initial residual = 0.928989, Final residual = 0.00480614, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 29
+
+DICPCG:  Solving for T, Initial residual = 0.927212, Final residual = 0.00479619, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 30
+
+DICPCG:  Solving for T, Initial residual = 0.925459, Final residual = 0.00478642, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 31
+
+DICPCG:  Solving for T, Initial residual = 0.923736, Final residual = 0.00477684, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 32
+
+DICPCG:  Solving for T, Initial residual = 0.922044, Final residual = 0.00476746, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 33
+
+DICPCG:  Solving for T, Initial residual = 0.920386, Final residual = 0.0047583, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 34
+
+DICPCG:  Solving for T, Initial residual = 0.918762, Final residual = 0.00474933, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 35
+
+DICPCG:  Solving for T, Initial residual = 0.917169, Final residual = 0.00474057, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 36
+
+DICPCG:  Solving for T, Initial residual = 0.915603, Final residual = 0.00473196, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 37
+
+DICPCG:  Solving for T, Initial residual = 0.914065, Final residual = 0.00472353, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 38
+
+DICPCG:  Solving for T, Initial residual = 0.912554, Final residual = 0.00471527, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 39
+
+DICPCG:  Solving for T, Initial residual = 0.911065, Final residual = 0.00470713, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 40
+
+DICPCG:  Solving for T, Initial residual = 0.909601, Final residual = 0.00469915, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 41
+
+DICPCG:  Solving for T, Initial residual = 0.908162, Final residual = 0.00469131, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 42
+
+DICPCG:  Solving for T, Initial residual = 0.906748, Final residual = 0.00468362, No Iterations 1
+ExecutionTime = 0.04 s  ClockTime = 0 s
+
+Time = 43
+
+DICPCG:  Solving for T, Initial residual = 0.905355, Final residual = 0.00467606, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 44
+
+DICPCG:  Solving for T, Initial residual = 0.903983, Final residual = 0.00466862, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 45
+
+DICPCG:  Solving for T, Initial residual = 0.902632, Final residual = 0.0046613, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 46
+
+DICPCG:  Solving for T, Initial residual = 0.901299, Final residual = 0.00465409, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 47
+
+DICPCG:  Solving for T, Initial residual = 0.899987, Final residual = 0.004647, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 48
+
+DICPCG:  Solving for T, Initial residual = 0.898694, Final residual = 0.00464002, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 49
+
+DICPCG:  Solving for T, Initial residual = 0.897421, Final residual = 0.00463315, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 50
+
+DICPCG:  Solving for T, Initial residual = 0.896165, Final residual = 0.00462638, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 51
+
+DICPCG:  Solving for T, Initial residual = 0.894927, Final residual = 0.00461972, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 52
+
+DICPCG:  Solving for T, Initial residual = 0.893705, Final residual = 0.00461315, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 53
+
+DICPCG:  Solving for T, Initial residual = 0.8925, Final residual = 0.00460667, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 54
+
+DICPCG:  Solving for T, Initial residual = 0.891309, Final residual = 0.00460027, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 55
+
+DICPCG:  Solving for T, Initial residual = 0.890134, Final residual = 0.00459397, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 56
+
+DICPCG:  Solving for T, Initial residual = 0.888974, Final residual = 0.00458775, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 57
+
+DICPCG:  Solving for T, Initial residual = 0.887829, Final residual = 0.00458162, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 58
+
+DICPCG:  Solving for T, Initial residual = 0.886699, Final residual = 0.00457556, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 59
+
+DICPCG:  Solving for T, Initial residual = 0.885582, Final residual = 0.00456959, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 60
+
+DICPCG:  Solving for T, Initial residual = 0.884479, Final residual = 0.00456369, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 61
+
+DICPCG:  Solving for T, Initial residual = 0.883389, Final residual = 0.00455786, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 62
+
+DICPCG:  Solving for T, Initial residual = 0.882312, Final residual = 0.00455211, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 63
+
+DICPCG:  Solving for T, Initial residual = 0.88125, Final residual = 0.00454644, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 64
+
+DICPCG:  Solving for T, Initial residual = 0.8802, Final residual = 0.00454084, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 65
+
+DICPCG:  Solving for T, Initial residual = 0.879164, Final residual = 0.00453532, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 66
+
+DICPCG:  Solving for T, Initial residual = 0.878139, Final residual = 0.00452986, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 67
+
+DICPCG:  Solving for T, Initial residual = 0.877127, Final residual = 0.00452446, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 68
+
+DICPCG:  Solving for T, Initial residual = 0.876125, Final residual = 0.00451913, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 69
+
+DICPCG:  Solving for T, Initial residual = 0.875132, Final residual = 0.00451385, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 70
+
+DICPCG:  Solving for T, Initial residual = 0.874151, Final residual = 0.00450863, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 71
+
+DICPCG:  Solving for T, Initial residual = 0.873182, Final residual = 0.00450347, No Iterations 1
+ExecutionTime = 0.05 s  ClockTime = 0 s
+
+Time = 72
+
+DICPCG:  Solving for T, Initial residual = 0.872222, Final residual = 0.00449837, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 73
+
+DICPCG:  Solving for T, Initial residual = 0.871273, Final residual = 0.00449333, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 74
+
+DICPCG:  Solving for T, Initial residual = 0.870332, Final residual = 0.00448834, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 75
+
+DICPCG:  Solving for T, Initial residual = 0.869401, Final residual = 0.00448339, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 76
+
+DICPCG:  Solving for T, Initial residual = 0.868481, Final residual = 0.00447851, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 77
+
+DICPCG:  Solving for T, Initial residual = 0.867572, Final residual = 0.00447369, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 78
+
+DICPCG:  Solving for T, Initial residual = 0.866672, Final residual = 0.00446891, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 79
+
+DICPCG:  Solving for T, Initial residual = 0.86578, Final residual = 0.00446419, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 80
+
+DICPCG:  Solving for T, Initial residual = 0.864899, Final residual = 0.00445952, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 81
+
+DICPCG:  Solving for T, Initial residual = 0.864027, Final residual = 0.0044549, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 82
+
+DICPCG:  Solving for T, Initial residual = 0.863164, Final residual = 0.00445033, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 83
+
+DICPCG:  Solving for T, Initial residual = 0.862309, Final residual = 0.0044458, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 84
+
+DICPCG:  Solving for T, Initial residual = 0.861462, Final residual = 0.00444132, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 85
+
+DICPCG:  Solving for T, Initial residual = 0.860621, Final residual = 0.00443687, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 86
+
+DICPCG:  Solving for T, Initial residual = 0.859788, Final residual = 0.00443246, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 87
+
+DICPCG:  Solving for T, Initial residual = 0.858962, Final residual = 0.0044281, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 88
+
+DICPCG:  Solving for T, Initial residual = 0.858145, Final residual = 0.00442378, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 89
+
+DICPCG:  Solving for T, Initial residual = 0.857337, Final residual = 0.0044195, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 90
+
+DICPCG:  Solving for T, Initial residual = 0.856537, Final residual = 0.00441528, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 91
+
+DICPCG:  Solving for T, Initial residual = 0.855745, Final residual = 0.0044111, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 92
+
+DICPCG:  Solving for T, Initial residual = 0.854962, Final residual = 0.00440696, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 93
+
+DICPCG:  Solving for T, Initial residual = 0.854186, Final residual = 0.00440286, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 94
+
+DICPCG:  Solving for T, Initial residual = 0.853419, Final residual = 0.00439881, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 95
+
+DICPCG:  Solving for T, Initial residual = 0.852659, Final residual = 0.0043948, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 96
+
+DICPCG:  Solving for T, Initial residual = 0.851906, Final residual = 0.00439082, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 97
+
+DICPCG:  Solving for T, Initial residual = 0.851159, Final residual = 0.00438689, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 98
+
+DICPCG:  Solving for T, Initial residual = 0.850418, Final residual = 0.00438298, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 99
+
+DICPCG:  Solving for T, Initial residual = 0.849685, Final residual = 0.00437911, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 100
+
+DICPCG:  Solving for T, Initial residual = 0.848959, Final residual = 0.00437528, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 101
+
+DICPCG:  Solving for T, Initial residual = 0.848238, Final residual = 0.00437148, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 102
+
+DICPCG:  Solving for T, Initial residual = 0.847524, Final residual = 0.00436772, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 103
+
+DICPCG:  Solving for T, Initial residual = 0.846816, Final residual = 0.00436399, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 104
+
+DICPCG:  Solving for T, Initial residual = 0.846115, Final residual = 0.0043603, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 105
+
+DICPCG:  Solving for T, Initial residual = 0.845421, Final residual = 0.00435664, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 106
+
+DICPCG:  Solving for T, Initial residual = 0.844732, Final residual = 0.00435301, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 107
+
+DICPCG:  Solving for T, Initial residual = 0.844051, Final residual = 0.00434942, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 108
+
+DICPCG:  Solving for T, Initial residual = 0.843375, Final residual = 0.00434587, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 109
+
+DICPCG:  Solving for T, Initial residual = 0.842705, Final residual = 0.00434234, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 110
+
+DICPCG:  Solving for T, Initial residual = 0.84204, Final residual = 0.00433884, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 111
+
+DICPCG:  Solving for T, Initial residual = 0.841382, Final residual = 0.00433538, No Iterations 1
+ExecutionTime = 0.06 s  ClockTime = 0 s
+
+Time = 112
+
+DICPCG:  Solving for T, Initial residual = 0.84073, Final residual = 0.00433195, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 113
+
+DICPCG:  Solving for T, Initial residual = 0.840084, Final residual = 0.00432855, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 114
+
+DICPCG:  Solving for T, Initial residual = 0.839444, Final residual = 0.00432518, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 115
+
+DICPCG:  Solving for T, Initial residual = 0.838809, Final residual = 0.00432184, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 116
+
+DICPCG:  Solving for T, Initial residual = 0.838179, Final residual = 0.00431853, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 117
+
+DICPCG:  Solving for T, Initial residual = 0.837555, Final residual = 0.00431525, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 118
+
+DICPCG:  Solving for T, Initial residual = 0.836936, Final residual = 0.00431199, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 119
+
+DICPCG:  Solving for T, Initial residual = 0.836323, Final residual = 0.00430877, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 120
+
+DICPCG:  Solving for T, Initial residual = 0.835715, Final residual = 0.00430557, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 121
+
+DICPCG:  Solving for T, Initial residual = 0.835112, Final residual = 0.00430241, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 122
+
+DICPCG:  Solving for T, Initial residual = 0.834514, Final residual = 0.00429927, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 123
+
+DICPCG:  Solving for T, Initial residual = 0.833918, Final residual = 0.00429613, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 124
+
+DICPCG:  Solving for T, Initial residual = 0.833325, Final residual = 0.00429302, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 125
+
+DICPCG:  Solving for T, Initial residual = 0.832735, Final residual = 0.00428992, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 126
+
+DICPCG:  Solving for T, Initial residual = 0.83215, Final residual = 0.00428685, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 127
+
+DICPCG:  Solving for T, Initial residual = 0.831568, Final residual = 0.0042838, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 128
+
+DICPCG:  Solving for T, Initial residual = 0.830991, Final residual = 0.00428076, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 129
+
+DICPCG:  Solving for T, Initial residual = 0.830417, Final residual = 0.00427775, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 130
+
+DICPCG:  Solving for T, Initial residual = 0.829848, Final residual = 0.00427477, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 131
+
+DICPCG:  Solving for T, Initial residual = 0.829283, Final residual = 0.0042718, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 132
+
+DICPCG:  Solving for T, Initial residual = 0.828721, Final residual = 0.00426885, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 133
+
+DICPCG:  Solving for T, Initial residual = 0.828164, Final residual = 0.00426593, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 134
+
+DICPCG:  Solving for T, Initial residual = 0.82761, Final residual = 0.00426303, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 135
+
+DICPCG:  Solving for T, Initial residual = 0.827061, Final residual = 0.00426015, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 136
+
+DICPCG:  Solving for T, Initial residual = 0.826515, Final residual = 0.00425728, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 137
+
+DICPCG:  Solving for T, Initial residual = 0.825973, Final residual = 0.00425444, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 138
+
+DICPCG:  Solving for T, Initial residual = 0.825436, Final residual = 0.00425162, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 139
+
+DICPCG:  Solving for T, Initial residual = 0.824903, Final residual = 0.00424883, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 140
+
+DICPCG:  Solving for T, Initial residual = 0.824374, Final residual = 0.00424606, No Iterations 1
+ExecutionTime = 0.07 s  ClockTime = 0 s
+
+Time = 141
+
+DICPCG:  Solving for T, Initial residual = 0.823849, Final residual = 0.00424331, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 142
+
+DICPCG:  Solving for T, Initial residual = 0.823328, Final residual = 0.00424058, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 143
+
+DICPCG:  Solving for T, Initial residual = 0.822811, Final residual = 0.00423787, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 144
+
+DICPCG:  Solving for T, Initial residual = 0.822298, Final residual = 0.00423518, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 145
+
+DICPCG:  Solving for T, Initial residual = 0.821789, Final residual = 0.00423251, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 146
+
+DICPCG:  Solving for T, Initial residual = 0.821282, Final residual = 0.00422986, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 147
+
+DICPCG:  Solving for T, Initial residual = 0.82078, Final residual = 0.00422723, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 148
+
+DICPCG:  Solving for T, Initial residual = 0.82028, Final residual = 0.00422461, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 149
+
+DICPCG:  Solving for T, Initial residual = 0.819783, Final residual = 0.00422201, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 150
+
+DICPCG:  Solving for T, Initial residual = 0.81929, Final residual = 0.00421943, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 151
+
+DICPCG:  Solving for T, Initial residual = 0.818801, Final residual = 0.00421687, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 152
+
+DICPCG:  Solving for T, Initial residual = 0.818315, Final residual = 0.00421432, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 153
+
+DICPCG:  Solving for T, Initial residual = 0.817833, Final residual = 0.0042118, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 154
+
+DICPCG:  Solving for T, Initial residual = 0.817355, Final residual = 0.0042093, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 155
+
+DICPCG:  Solving for T, Initial residual = 0.81688, Final residual = 0.00420681, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 156
+
+DICPCG:  Solving for T, Initial residual = 0.816409, Final residual = 0.00420434, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 157
+
+DICPCG:  Solving for T, Initial residual = 0.815941, Final residual = 0.0042019, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 158
+
+DICPCG:  Solving for T, Initial residual = 0.815477, Final residual = 0.00419947, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 159
+
+DICPCG:  Solving for T, Initial residual = 0.815016, Final residual = 0.00419705, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 160
+
+DICPCG:  Solving for T, Initial residual = 0.814557, Final residual = 0.00419466, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 161
+
+DICPCG:  Solving for T, Initial residual = 0.814102, Final residual = 0.00419227, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 162
+
+DICPCG:  Solving for T, Initial residual = 0.81365, Final residual = 0.00418991, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 163
+
+DICPCG:  Solving for T, Initial residual = 0.813201, Final residual = 0.00418756, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 164
+
+DICPCG:  Solving for T, Initial residual = 0.812754, Final residual = 0.00418523, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 165
+
+DICPCG:  Solving for T, Initial residual = 0.81231, Final residual = 0.00418291, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 166
+
+DICPCG:  Solving for T, Initial residual = 0.811869, Final residual = 0.0041806, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 167
+
+DICPCG:  Solving for T, Initial residual = 0.81143, Final residual = 0.0041783, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 168
+
+DICPCG:  Solving for T, Initial residual = 0.810995, Final residual = 0.00417603, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 169
+
+DICPCG:  Solving for T, Initial residual = 0.810563, Final residual = 0.00417377, No Iterations 1
+ExecutionTime = 0.08 s  ClockTime = 0 s
+
+Time = 170
+
+DICPCG:  Solving for T, Initial residual = 0.810133, Final residual = 0.00417152, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 171
+
+DICPCG:  Solving for T, Initial residual = 0.809706, Final residual = 0.00416929, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 172
+
+DICPCG:  Solving for T, Initial residual = 0.809282, Final residual = 0.00416707, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 173
+
+DICPCG:  Solving for T, Initial residual = 0.808861, Final residual = 0.00416487, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 174
+
+DICPCG:  Solving for T, Initial residual = 0.808442, Final residual = 0.00416269, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 175
+
+DICPCG:  Solving for T, Initial residual = 0.808025, Final residual = 0.00416051, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 176
+
+DICPCG:  Solving for T, Initial residual = 0.807611, Final residual = 0.00415834, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 177
+
+DICPCG:  Solving for T, Initial residual = 0.807199, Final residual = 0.00415619, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 178
+
+DICPCG:  Solving for T, Initial residual = 0.80679, Final residual = 0.00415406, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 179
+
+DICPCG:  Solving for T, Initial residual = 0.806384, Final residual = 0.00415193, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 180
+
+DICPCG:  Solving for T, Initial residual = 0.80598, Final residual = 0.00414982, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 181
+
+DICPCG:  Solving for T, Initial residual = 0.805578, Final residual = 0.00414772, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 182
+
+DICPCG:  Solving for T, Initial residual = 0.805178, Final residual = 0.00414563, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 183
+
+DICPCG:  Solving for T, Initial residual = 0.80478, Final residual = 0.00414356, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 184
+
+DICPCG:  Solving for T, Initial residual = 0.804384, Final residual = 0.00414149, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 185
+
+DICPCG:  Solving for T, Initial residual = 0.803991, Final residual = 0.00413944, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 186
+
+DICPCG:  Solving for T, Initial residual = 0.803601, Final residual = 0.0041374, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 187
+
+DICPCG:  Solving for T, Initial residual = 0.803213, Final residual = 0.00413538, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 188
+
+DICPCG:  Solving for T, Initial residual = 0.802827, Final residual = 0.00413336, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 189
+
+DICPCG:  Solving for T, Initial residual = 0.802443, Final residual = 0.00413136, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 190
+
+DICPCG:  Solving for T, Initial residual = 0.802062, Final residual = 0.00412937, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 191
+
+DICPCG:  Solving for T, Initial residual = 0.801683, Final residual = 0.00412739, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 192
+
+DICPCG:  Solving for T, Initial residual = 0.801307, Final residual = 0.00412543, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 193
+
+DICPCG:  Solving for T, Initial residual = 0.800933, Final residual = 0.00412348, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 194
+
+DICPCG:  Solving for T, Initial residual = 0.800562, Final residual = 0.00412154, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 195
+
+DICPCG:  Solving for T, Initial residual = 0.800191, Final residual = 0.00411961, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 196
+
+DICPCG:  Solving for T, Initial residual = 0.799821, Final residual = 0.00411768, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 197
+
+DICPCG:  Solving for T, Initial residual = 0.799453, Final residual = 0.00411576, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 198
+
+DICPCG:  Solving for T, Initial residual = 0.799086, Final residual = 0.00411384, No Iterations 1
+ExecutionTime = 0.09 s  ClockTime = 0 s
+
+Time = 199
+
+DICPCG:  Solving for T, Initial residual = 0.79872, Final residual = 0.00411194, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 200
+
+DICPCG:  Solving for T, Initial residual = 0.798356, Final residual = 0.00411004, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 201
+
+DICPCG:  Solving for T, Initial residual = 0.797994, Final residual = 0.00410815, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 202
+
+DICPCG:  Solving for T, Initial residual = 0.797634, Final residual = 0.00410627, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 203
+
+DICPCG:  Solving for T, Initial residual = 0.797275, Final residual = 0.0041044, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 204
+
+DICPCG:  Solving for T, Initial residual = 0.796919, Final residual = 0.00410254, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 205
+
+DICPCG:  Solving for T, Initial residual = 0.796563, Final residual = 0.00410069, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 206
+
+DICPCG:  Solving for T, Initial residual = 0.79621, Final residual = 0.00409885, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 207
+
+DICPCG:  Solving for T, Initial residual = 0.795858, Final residual = 0.00409702, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 208
+
+DICPCG:  Solving for T, Initial residual = 0.795508, Final residual = 0.00409519, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 209
+
+DICPCG:  Solving for T, Initial residual = 0.795158, Final residual = 0.00409337, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 210
+
+DICPCG:  Solving for T, Initial residual = 0.794811, Final residual = 0.00409156, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 211
+
+DICPCG:  Solving for T, Initial residual = 0.794465, Final residual = 0.00408975, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 212
+
+DICPCG:  Solving for T, Initial residual = 0.79412, Final residual = 0.00408796, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 213
+
+DICPCG:  Solving for T, Initial residual = 0.793777, Final residual = 0.00408617, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 214
+
+DICPCG:  Solving for T, Initial residual = 0.793437, Final residual = 0.0040844, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 215
+
+DICPCG:  Solving for T, Initial residual = 0.793098, Final residual = 0.00408264, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 216
+
+DICPCG:  Solving for T, Initial residual = 0.792761, Final residual = 0.00408088, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 217
+
+DICPCG:  Solving for T, Initial residual = 0.792426, Final residual = 0.00407914, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 218
+
+DICPCG:  Solving for T, Initial residual = 0.792093, Final residual = 0.0040774, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 219
+
+DICPCG:  Solving for T, Initial residual = 0.791761, Final residual = 0.00407567, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 220
+
+DICPCG:  Solving for T, Initial residual = 0.791432, Final residual = 0.00407396, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 221
+
+DICPCG:  Solving for T, Initial residual = 0.791104, Final residual = 0.00407225, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 222
+
+DICPCG:  Solving for T, Initial residual = 0.790778, Final residual = 0.00407055, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 223
+
+DICPCG:  Solving for T, Initial residual = 0.790453, Final residual = 0.00406886, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 224
+
+DICPCG:  Solving for T, Initial residual = 0.790131, Final residual = 0.00406718, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 225
+
+DICPCG:  Solving for T, Initial residual = 0.78981, Final residual = 0.00406551, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 226
+
+DICPCG:  Solving for T, Initial residual = 0.78949, Final residual = 0.00406385, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 227
+
+DICPCG:  Solving for T, Initial residual = 0.789172, Final residual = 0.00406219, No Iterations 1
+ExecutionTime = 0.1 s  ClockTime = 0 s
+
+Time = 228
+
+DICPCG:  Solving for T, Initial residual = 0.788855, Final residual = 0.00406054, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 229
+
+DICPCG:  Solving for T, Initial residual = 0.78854, Final residual = 0.0040589, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 230
+
+DICPCG:  Solving for T, Initial residual = 0.788226, Final residual = 0.00405727, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 231
+
+DICPCG:  Solving for T, Initial residual = 0.787914, Final residual = 0.00405564, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 232
+
+DICPCG:  Solving for T, Initial residual = 0.787603, Final residual = 0.00405403, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 233
+
+DICPCG:  Solving for T, Initial residual = 0.787293, Final residual = 0.00405241, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 234
+
+DICPCG:  Solving for T, Initial residual = 0.786985, Final residual = 0.00405081, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 235
+
+DICPCG:  Solving for T, Initial residual = 0.786679, Final residual = 0.00404922, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 236
+
+DICPCG:  Solving for T, Initial residual = 0.786374, Final residual = 0.00404763, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 237
+
+DICPCG:  Solving for T, Initial residual = 0.786071, Final residual = 0.00404606, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 238
+
+DICPCG:  Solving for T, Initial residual = 0.785769, Final residual = 0.00404449, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 239
+
+DICPCG:  Solving for T, Initial residual = 0.785469, Final residual = 0.00404292, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 240
+
+DICPCG:  Solving for T, Initial residual = 0.785171, Final residual = 0.00404137, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 241
+
+DICPCG:  Solving for T, Initial residual = 0.784874, Final residual = 0.00403983, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 242
+
+DICPCG:  Solving for T, Initial residual = 0.784578, Final residual = 0.00403829, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 243
+
+DICPCG:  Solving for T, Initial residual = 0.784285, Final residual = 0.00403676, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 244
+
+DICPCG:  Solving for T, Initial residual = 0.783992, Final residual = 0.00403524, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 245
+
+DICPCG:  Solving for T, Initial residual = 0.783701, Final residual = 0.00403373, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 246
+
+DICPCG:  Solving for T, Initial residual = 0.783412, Final residual = 0.00403223, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 247
+
+DICPCG:  Solving for T, Initial residual = 0.783124, Final residual = 0.00403073, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 248
+
+DICPCG:  Solving for T, Initial residual = 0.782838, Final residual = 0.00402924, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 249
+
+DICPCG:  Solving for T, Initial residual = 0.782552, Final residual = 0.00402776, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 250
+
+DICPCG:  Solving for T, Initial residual = 0.782269, Final residual = 0.00402628, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 251
+
+DICPCG:  Solving for T, Initial residual = 0.781986, Final residual = 0.00402481, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 252
+
+DICPCG:  Solving for T, Initial residual = 0.781704, Final residual = 0.00402335, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 253
+
+DICPCG:  Solving for T, Initial residual = 0.781424, Final residual = 0.00402189, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 254
+
+DICPCG:  Solving for T, Initial residual = 0.781145, Final residual = 0.00402044, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 255
+
+DICPCG:  Solving for T, Initial residual = 0.780868, Final residual = 0.004019, No Iterations 1
+ExecutionTime = 0.11 s  ClockTime = 0 s
+
+Time = 256
+
+DICPCG:  Solving for T, Initial residual = 0.780591, Final residual = 0.00401756, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 257
+
+DICPCG:  Solving for T, Initial residual = 0.780316, Final residual = 0.00401613, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 258
+
+DICPCG:  Solving for T, Initial residual = 0.780042, Final residual = 0.00401471, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 259
+
+DICPCG:  Solving for T, Initial residual = 0.779769, Final residual = 0.00401329, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 260
+
+DICPCG:  Solving for T, Initial residual = 0.779497, Final residual = 0.00401188, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 261
+
+DICPCG:  Solving for T, Initial residual = 0.779227, Final residual = 0.00401047, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 262
+
+DICPCG:  Solving for T, Initial residual = 0.778959, Final residual = 0.00400908, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 263
+
+DICPCG:  Solving for T, Initial residual = 0.778691, Final residual = 0.00400769, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 264
+
+DICPCG:  Solving for T, Initial residual = 0.778425, Final residual = 0.0040063, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 265
+
+DICPCG:  Solving for T, Initial residual = 0.77816, Final residual = 0.00400492, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 266
+
+DICPCG:  Solving for T, Initial residual = 0.777896, Final residual = 0.00400355, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 267
+
+DICPCG:  Solving for T, Initial residual = 0.777633, Final residual = 0.00400219, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 268
+
+DICPCG:  Solving for T, Initial residual = 0.777372, Final residual = 0.00400083, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 269
+
+DICPCG:  Solving for T, Initial residual = 0.777112, Final residual = 0.00399948, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 270
+
+DICPCG:  Solving for T, Initial residual = 0.776854, Final residual = 0.00399814, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 271
+
+DICPCG:  Solving for T, Initial residual = 0.776597, Final residual = 0.00399681, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 272
+
+DICPCG:  Solving for T, Initial residual = 0.776341, Final residual = 0.00399548, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 273
+
+DICPCG:  Solving for T, Initial residual = 0.776086, Final residual = 0.00399415, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 274
+
+DICPCG:  Solving for T, Initial residual = 0.775833, Final residual = 0.00399284, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 275
+
+DICPCG:  Solving for T, Initial residual = 0.775581, Final residual = 0.00399153, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 276
+
+DICPCG:  Solving for T, Initial residual = 0.77533, Final residual = 0.00399023, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 277
+
+DICPCG:  Solving for T, Initial residual = 0.77508, Final residual = 0.00398893, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 278
+
+DICPCG:  Solving for T, Initial residual = 0.774832, Final residual = 0.00398764, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 279
+
+DICPCG:  Solving for T, Initial residual = 0.774584, Final residual = 0.00398635, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 280
+
+DICPCG:  Solving for T, Initial residual = 0.774338, Final residual = 0.00398507, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 281
+
+DICPCG:  Solving for T, Initial residual = 0.774092, Final residual = 0.0039838, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 282
+
+DICPCG:  Solving for T, Initial residual = 0.773847, Final residual = 0.00398253, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 283
+
+DICPCG:  Solving for T, Initial residual = 0.773603, Final residual = 0.00398126, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 284
+
+DICPCG:  Solving for T, Initial residual = 0.773361, Final residual = 0.00398, No Iterations 1
+ExecutionTime = 0.12 s  ClockTime = 0 s
+
+Time = 285
+
+DICPCG:  Solving for T, Initial residual = 0.77312, Final residual = 0.00397875, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 286
+
+DICPCG:  Solving for T, Initial residual = 0.772879, Final residual = 0.0039775, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 287
+
+DICPCG:  Solving for T, Initial residual = 0.77264, Final residual = 0.00397626, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 288
+
+DICPCG:  Solving for T, Initial residual = 0.772402, Final residual = 0.00397502, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 289
+
+DICPCG:  Solving for T, Initial residual = 0.772164, Final residual = 0.00397379, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 290
+
+DICPCG:  Solving for T, Initial residual = 0.771928, Final residual = 0.00397256, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 291
+
+DICPCG:  Solving for T, Initial residual = 0.771692, Final residual = 0.00397134, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 292
+
+DICPCG:  Solving for T, Initial residual = 0.771457, Final residual = 0.00397012, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 293
+
+DICPCG:  Solving for T, Initial residual = 0.771224, Final residual = 0.00396891, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 294
+
+DICPCG:  Solving for T, Initial residual = 0.770991, Final residual = 0.0039677, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 295
+
+DICPCG:  Solving for T, Initial residual = 0.770759, Final residual = 0.00396649, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 296
+
+DICPCG:  Solving for T, Initial residual = 0.770527, Final residual = 0.00396529, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 297
+
+DICPCG:  Solving for T, Initial residual = 0.770296, Final residual = 0.00396409, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 298
+
+DICPCG:  Solving for T, Initial residual = 0.770066, Final residual = 0.0039629, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 299
+
+DICPCG:  Solving for T, Initial residual = 0.769836, Final residual = 0.00396171, No Iterations 1
+ExecutionTime = 0.13 s  ClockTime = 0 s
+
+Time = 300
+
+DICPCG:  Solving for T, Initial residual = 0.769607, Final residual = 0.00396052, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 301
+
+DICPCG:  Solving for T, Initial residual = 0.769379, Final residual = 0.00395934, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 302
+
+DICPCG:  Solving for T, Initial residual = 0.769152, Final residual = 0.00395816, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 303
+
+DICPCG:  Solving for T, Initial residual = 0.768926, Final residual = 0.00395699, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 304
+
+DICPCG:  Solving for T, Initial residual = 0.7687, Final residual = 0.00395581, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 305
+
+DICPCG:  Solving for T, Initial residual = 0.768476, Final residual = 0.00395465, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 306
+
+DICPCG:  Solving for T, Initial residual = 0.768252, Final residual = 0.00395349, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 307
+
+DICPCG:  Solving for T, Initial residual = 0.768029, Final residual = 0.00395233, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 308
+
+DICPCG:  Solving for T, Initial residual = 0.767808, Final residual = 0.00395118, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 309
+
+DICPCG:  Solving for T, Initial residual = 0.767587, Final residual = 0.00395004, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 310
+
+DICPCG:  Solving for T, Initial residual = 0.767366, Final residual = 0.00394889, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 311
+
+DICPCG:  Solving for T, Initial residual = 0.767146, Final residual = 0.00394775, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 312
+
+DICPCG:  Solving for T, Initial residual = 0.766927, Final residual = 0.00394662, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 313
+
+DICPCG:  Solving for T, Initial residual = 0.766709, Final residual = 0.00394549, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 314
+
+DICPCG:  Solving for T, Initial residual = 0.766492, Final residual = 0.00394436, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 315
+
+DICPCG:  Solving for T, Initial residual = 0.766276, Final residual = 0.00394324, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 316
+
+DICPCG:  Solving for T, Initial residual = 0.76606, Final residual = 0.00394212, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 317
+
+DICPCG:  Solving for T, Initial residual = 0.765846, Final residual = 0.00394101, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 318
+
+DICPCG:  Solving for T, Initial residual = 0.765632, Final residual = 0.0039399, No Iterations 1
+ExecutionTime = 0.14 s  ClockTime = 0 s
+
+Time = 319
+
+DICPCG:  Solving for T, Initial residual = 0.765419, Final residual = 0.0039388, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 320
+
+DICPCG:  Solving for T, Initial residual = 0.765207, Final residual = 0.0039377, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 321
+
+DICPCG:  Solving for T, Initial residual = 0.764996, Final residual = 0.0039366, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 322
+
+DICPCG:  Solving for T, Initial residual = 0.764786, Final residual = 0.00393551, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 323
+
+DICPCG:  Solving for T, Initial residual = 0.764577, Final residual = 0.00393443, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 324
+
+DICPCG:  Solving for T, Initial residual = 0.764368, Final residual = 0.00393335, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 325
+
+DICPCG:  Solving for T, Initial residual = 0.764161, Final residual = 0.00393227, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 326
+
+DICPCG:  Solving for T, Initial residual = 0.763954, Final residual = 0.0039312, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 327
+
+DICPCG:  Solving for T, Initial residual = 0.763749, Final residual = 0.00393014, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 328
+
+DICPCG:  Solving for T, Initial residual = 0.763544, Final residual = 0.00392907, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 329
+
+DICPCG:  Solving for T, Initial residual = 0.763339, Final residual = 0.00392801, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 330
+
+DICPCG:  Solving for T, Initial residual = 0.763134, Final residual = 0.00392695, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 331
+
+DICPCG:  Solving for T, Initial residual = 0.76293, Final residual = 0.00392589, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 332
+
+DICPCG:  Solving for T, Initial residual = 0.762727, Final residual = 0.00392484, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 333
+
+DICPCG:  Solving for T, Initial residual = 0.762525, Final residual = 0.00392379, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 334
+
+DICPCG:  Solving for T, Initial residual = 0.762322, Final residual = 0.00392274, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 335
+
+DICPCG:  Solving for T, Initial residual = 0.76212, Final residual = 0.00392169, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 336
+
+DICPCG:  Solving for T, Initial residual = 0.761919, Final residual = 0.00392065, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 337
+
+DICPCG:  Solving for T, Initial residual = 0.761719, Final residual = 0.00391961, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 338
+
+DICPCG:  Solving for T, Initial residual = 0.761519, Final residual = 0.00391858, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 339
+
+DICPCG:  Solving for T, Initial residual = 0.76132, Final residual = 0.00391755, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 340
+
+DICPCG:  Solving for T, Initial residual = 0.761121, Final residual = 0.00391652, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 341
+
+DICPCG:  Solving for T, Initial residual = 0.760923, Final residual = 0.00391549, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 342
+
+DICPCG:  Solving for T, Initial residual = 0.760726, Final residual = 0.00391447, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 343
+
+DICPCG:  Solving for T, Initial residual = 0.760529, Final residual = 0.00391345, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 344
+
+DICPCG:  Solving for T, Initial residual = 0.760333, Final residual = 0.00391244, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 345
+
+DICPCG:  Solving for T, Initial residual = 0.760138, Final residual = 0.00391143, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 346
+
+DICPCG:  Solving for T, Initial residual = 0.759944, Final residual = 0.00391042, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 347
+
+DICPCG:  Solving for T, Initial residual = 0.75975, Final residual = 0.00390942, No Iterations 1
+ExecutionTime = 0.15 s  ClockTime = 0 s
+
+Time = 348
+
+DICPCG:  Solving for T, Initial residual = 0.759557, Final residual = 0.00390842, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 349
+
+DICPCG:  Solving for T, Initial residual = 0.759364, Final residual = 0.00390742, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 350
+
+DICPCG:  Solving for T, Initial residual = 0.759172, Final residual = 0.00390642, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 351
+
+DICPCG:  Solving for T, Initial residual = 0.758981, Final residual = 0.00390543, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 352
+
+DICPCG:  Solving for T, Initial residual = 0.75879, Final residual = 0.00390444, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 353
+
+DICPCG:  Solving for T, Initial residual = 0.758601, Final residual = 0.00390346, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 354
+
+DICPCG:  Solving for T, Initial residual = 0.758412, Final residual = 0.00390248, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 355
+
+DICPCG:  Solving for T, Initial residual = 0.758223, Final residual = 0.00390151, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 356
+
+DICPCG:  Solving for T, Initial residual = 0.758036, Final residual = 0.00390053, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 357
+
+DICPCG:  Solving for T, Initial residual = 0.757848, Final residual = 0.00389956, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 358
+
+DICPCG:  Solving for T, Initial residual = 0.757662, Final residual = 0.0038986, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 359
+
+DICPCG:  Solving for T, Initial residual = 0.757476, Final residual = 0.00389764, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 360
+
+DICPCG:  Solving for T, Initial residual = 0.757291, Final residual = 0.00389668, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 361
+
+DICPCG:  Solving for T, Initial residual = 0.757107, Final residual = 0.00389572, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 362
+
+DICPCG:  Solving for T, Initial residual = 0.756924, Final residual = 0.00389477, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 363
+
+DICPCG:  Solving for T, Initial residual = 0.756741, Final residual = 0.00389383, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 364
+
+DICPCG:  Solving for T, Initial residual = 0.756558, Final residual = 0.00389288, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 365
+
+DICPCG:  Solving for T, Initial residual = 0.756376, Final residual = 0.00389194, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 366
+
+DICPCG:  Solving for T, Initial residual = 0.756195, Final residual = 0.003891, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 367
+
+DICPCG:  Solving for T, Initial residual = 0.756014, Final residual = 0.00389006, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 368
+
+DICPCG:  Solving for T, Initial residual = 0.755834, Final residual = 0.00388913, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 369
+
+DICPCG:  Solving for T, Initial residual = 0.755655, Final residual = 0.00388821, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 370
+
+DICPCG:  Solving for T, Initial residual = 0.755477, Final residual = 0.00388728, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 371
+
+DICPCG:  Solving for T, Initial residual = 0.7553, Final residual = 0.00388636, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 372
+
+DICPCG:  Solving for T, Initial residual = 0.755123, Final residual = 0.00388545, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 373
+
+DICPCG:  Solving for T, Initial residual = 0.754947, Final residual = 0.00388454, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 374
+
+DICPCG:  Solving for T, Initial residual = 0.754771, Final residual = 0.00388363, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 375
+
+DICPCG:  Solving for T, Initial residual = 0.754596, Final residual = 0.00388272, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 376
+
+DICPCG:  Solving for T, Initial residual = 0.754422, Final residual = 0.00388182, No Iterations 1
+ExecutionTime = 0.16 s  ClockTime = 0 s
+
+Time = 377
+
+DICPCG:  Solving for T, Initial residual = 0.754249, Final residual = 0.00388092, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 378
+
+DICPCG:  Solving for T, Initial residual = 0.754076, Final residual = 0.00388003, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 379
+
+DICPCG:  Solving for T, Initial residual = 0.753903, Final residual = 0.00387913, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 380
+
+DICPCG:  Solving for T, Initial residual = 0.753732, Final residual = 0.00387824, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 381
+
+DICPCG:  Solving for T, Initial residual = 0.75356, Final residual = 0.00387736, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 382
+
+DICPCG:  Solving for T, Initial residual = 0.75339, Final residual = 0.00387647, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 383
+
+DICPCG:  Solving for T, Initial residual = 0.753219, Final residual = 0.00387559, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 384
+
+DICPCG:  Solving for T, Initial residual = 0.753049, Final residual = 0.00387471, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 385
+
+DICPCG:  Solving for T, Initial residual = 0.752879, Final residual = 0.00387383, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 386
+
+DICPCG:  Solving for T, Initial residual = 0.75271, Final residual = 0.00387296, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 387
+
+DICPCG:  Solving for T, Initial residual = 0.752541, Final residual = 0.00387208, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 388
+
+DICPCG:  Solving for T, Initial residual = 0.752373, Final residual = 0.00387121, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 389
+
+DICPCG:  Solving for T, Initial residual = 0.752206, Final residual = 0.00387035, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 390
+
+DICPCG:  Solving for T, Initial residual = 0.752039, Final residual = 0.00386949, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 391
+
+DICPCG:  Solving for T, Initial residual = 0.751873, Final residual = 0.00386863, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 392
+
+DICPCG:  Solving for T, Initial residual = 0.751708, Final residual = 0.00386777, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 393
+
+DICPCG:  Solving for T, Initial residual = 0.751543, Final residual = 0.00386692, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 394
+
+DICPCG:  Solving for T, Initial residual = 0.751379, Final residual = 0.00386607, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 395
+
+DICPCG:  Solving for T, Initial residual = 0.751216, Final residual = 0.00386522, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 396
+
+DICPCG:  Solving for T, Initial residual = 0.751053, Final residual = 0.00386438, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 397
+
+DICPCG:  Solving for T, Initial residual = 0.750891, Final residual = 0.00386354, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 398
+
+DICPCG:  Solving for T, Initial residual = 0.75073, Final residual = 0.00386271, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 399
+
+DICPCG:  Solving for T, Initial residual = 0.750569, Final residual = 0.00386187, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 400
+
+DICPCG:  Solving for T, Initial residual = 0.750409, Final residual = 0.00386105, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 401
+
+DICPCG:  Solving for T, Initial residual = 0.75025, Final residual = 0.00386022, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 402
+
+DICPCG:  Solving for T, Initial residual = 0.750091, Final residual = 0.0038594, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 403
+
+DICPCG:  Solving for T, Initial residual = 0.749932, Final residual = 0.00385858, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 404
+
+DICPCG:  Solving for T, Initial residual = 0.749775, Final residual = 0.00385776, No Iterations 1
+ExecutionTime = 0.17 s  ClockTime = 0 s
+
+Time = 405
+
+DICPCG:  Solving for T, Initial residual = 0.749618, Final residual = 0.00385695, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 406
+
+DICPCG:  Solving for T, Initial residual = 0.749461, Final residual = 0.00385614, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 407
+
+DICPCG:  Solving for T, Initial residual = 0.749305, Final residual = 0.00385533, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 408
+
+DICPCG:  Solving for T, Initial residual = 0.74915, Final residual = 0.00385453, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 409
+
+DICPCG:  Solving for T, Initial residual = 0.748995, Final residual = 0.00385373, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 410
+
+DICPCG:  Solving for T, Initial residual = 0.74884, Final residual = 0.00385293, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 411
+
+DICPCG:  Solving for T, Initial residual = 0.748687, Final residual = 0.00385213, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 412
+
+DICPCG:  Solving for T, Initial residual = 0.748533, Final residual = 0.00385134, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 413
+
+DICPCG:  Solving for T, Initial residual = 0.74838, Final residual = 0.00385055, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 414
+
+DICPCG:  Solving for T, Initial residual = 0.748228, Final residual = 0.00384976, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 415
+
+DICPCG:  Solving for T, Initial residual = 0.748076, Final residual = 0.00384897, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 416
+
+DICPCG:  Solving for T, Initial residual = 0.747925, Final residual = 0.00384819, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 417
+
+DICPCG:  Solving for T, Initial residual = 0.747774, Final residual = 0.00384741, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 418
+
+DICPCG:  Solving for T, Initial residual = 0.747624, Final residual = 0.00384663, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 419
+
+DICPCG:  Solving for T, Initial residual = 0.747475, Final residual = 0.00384586, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 420
+
+DICPCG:  Solving for T, Initial residual = 0.747326, Final residual = 0.00384509, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 421
+
+DICPCG:  Solving for T, Initial residual = 0.747177, Final residual = 0.00384432, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 422
+
+DICPCG:  Solving for T, Initial residual = 0.747029, Final residual = 0.00384356, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 423
+
+DICPCG:  Solving for T, Initial residual = 0.746881, Final residual = 0.00384279, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 424
+
+DICPCG:  Solving for T, Initial residual = 0.746734, Final residual = 0.00384203, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 425
+
+DICPCG:  Solving for T, Initial residual = 0.746587, Final residual = 0.00384127, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 426
+
+DICPCG:  Solving for T, Initial residual = 0.746441, Final residual = 0.00384051, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 427
+
+DICPCG:  Solving for T, Initial residual = 0.746295, Final residual = 0.00383976, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 428
+
+DICPCG:  Solving for T, Initial residual = 0.74615, Final residual = 0.00383901, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 429
+
+DICPCG:  Solving for T, Initial residual = 0.746005, Final residual = 0.00383826, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 0 s
+
+Time = 430
+
+DICPCG:  Solving for T, Initial residual = 0.74586, Final residual = 0.00383751, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 1 s
+
+Time = 431
+
+DICPCG:  Solving for T, Initial residual = 0.745716, Final residual = 0.00383676, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 1 s
+
+Time = 432
+
+DICPCG:  Solving for T, Initial residual = 0.745573, Final residual = 0.00383602, No Iterations 1
+ExecutionTime = 0.18 s  ClockTime = 1 s
+
+Time = 433
+
+DICPCG:  Solving for T, Initial residual = 0.74543, Final residual = 0.00383528, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 434
+
+DICPCG:  Solving for T, Initial residual = 0.745288, Final residual = 0.00383455, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 435
+
+DICPCG:  Solving for T, Initial residual = 0.745146, Final residual = 0.00383381, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 436
+
+DICPCG:  Solving for T, Initial residual = 0.745004, Final residual = 0.00383308, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 437
+
+DICPCG:  Solving for T, Initial residual = 0.744863, Final residual = 0.00383235, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 438
+
+DICPCG:  Solving for T, Initial residual = 0.744723, Final residual = 0.00383163, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 439
+
+DICPCG:  Solving for T, Initial residual = 0.744583, Final residual = 0.0038309, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 440
+
+DICPCG:  Solving for T, Initial residual = 0.744444, Final residual = 0.00383018, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 441
+
+DICPCG:  Solving for T, Initial residual = 0.744304, Final residual = 0.00382946, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 442
+
+DICPCG:  Solving for T, Initial residual = 0.744166, Final residual = 0.00382874, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 443
+
+DICPCG:  Solving for T, Initial residual = 0.744028, Final residual = 0.00382803, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 444
+
+DICPCG:  Solving for T, Initial residual = 0.74389, Final residual = 0.00382732, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 445
+
+DICPCG:  Solving for T, Initial residual = 0.743753, Final residual = 0.00382661, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 446
+
+DICPCG:  Solving for T, Initial residual = 0.743617, Final residual = 0.00382591, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 447
+
+DICPCG:  Solving for T, Initial residual = 0.743481, Final residual = 0.0038252, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 448
+
+DICPCG:  Solving for T, Initial residual = 0.743345, Final residual = 0.0038245, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 449
+
+DICPCG:  Solving for T, Initial residual = 0.74321, Final residual = 0.0038238, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 450
+
+DICPCG:  Solving for T, Initial residual = 0.743075, Final residual = 0.0038231, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 451
+
+DICPCG:  Solving for T, Initial residual = 0.74294, Final residual = 0.00382241, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 452
+
+DICPCG:  Solving for T, Initial residual = 0.742806, Final residual = 0.00382171, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 453
+
+DICPCG:  Solving for T, Initial residual = 0.742673, Final residual = 0.00382102, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 454
+
+DICPCG:  Solving for T, Initial residual = 0.74254, Final residual = 0.00382033, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 455
+
+DICPCG:  Solving for T, Initial residual = 0.742407, Final residual = 0.00381965, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 456
+
+DICPCG:  Solving for T, Initial residual = 0.742275, Final residual = 0.00381896, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 457
+
+DICPCG:  Solving for T, Initial residual = 0.742143, Final residual = 0.00381828, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 458
+
+DICPCG:  Solving for T, Initial residual = 0.742011, Final residual = 0.0038176, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 459
+
+DICPCG:  Solving for T, Initial residual = 0.74188, Final residual = 0.00381692, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 460
+
+DICPCG:  Solving for T, Initial residual = 0.741749, Final residual = 0.00381625, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 461
+
+DICPCG:  Solving for T, Initial residual = 0.741619, Final residual = 0.00381557, No Iterations 1
+ExecutionTime = 0.19 s  ClockTime = 1 s
+
+Time = 462
+
+DICPCG:  Solving for T, Initial residual = 0.741489, Final residual = 0.0038149, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 463
+
+DICPCG:  Solving for T, Initial residual = 0.74136, Final residual = 0.00381423, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 464
+
+DICPCG:  Solving for T, Initial residual = 0.741231, Final residual = 0.00381357, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 465
+
+DICPCG:  Solving for T, Initial residual = 0.741103, Final residual = 0.0038129, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 466
+
+DICPCG:  Solving for T, Initial residual = 0.740975, Final residual = 0.00381224, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 467
+
+DICPCG:  Solving for T, Initial residual = 0.740848, Final residual = 0.00381158, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 468
+
+DICPCG:  Solving for T, Initial residual = 0.74072, Final residual = 0.00381093, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 469
+
+DICPCG:  Solving for T, Initial residual = 0.740594, Final residual = 0.00381027, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 470
+
+DICPCG:  Solving for T, Initial residual = 0.740467, Final residual = 0.00380962, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 471
+
+DICPCG:  Solving for T, Initial residual = 0.740341, Final residual = 0.00380897, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 472
+
+DICPCG:  Solving for T, Initial residual = 0.740216, Final residual = 0.00380832, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 473
+
+DICPCG:  Solving for T, Initial residual = 0.740091, Final residual = 0.00380767, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 474
+
+DICPCG:  Solving for T, Initial residual = 0.739966, Final residual = 0.00380703, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 475
+
+DICPCG:  Solving for T, Initial residual = 0.739842, Final residual = 0.00380638, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 476
+
+DICPCG:  Solving for T, Initial residual = 0.739718, Final residual = 0.00380575, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 477
+
+DICPCG:  Solving for T, Initial residual = 0.739595, Final residual = 0.00380511, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 478
+
+DICPCG:  Solving for T, Initial residual = 0.739473, Final residual = 0.00380447, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 479
+
+DICPCG:  Solving for T, Initial residual = 0.73935, Final residual = 0.00380384, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 480
+
+DICPCG:  Solving for T, Initial residual = 0.739228, Final residual = 0.00380321, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 481
+
+DICPCG:  Solving for T, Initial residual = 0.739107, Final residual = 0.00380258, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 482
+
+DICPCG:  Solving for T, Initial residual = 0.738986, Final residual = 0.00380196, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 483
+
+DICPCG:  Solving for T, Initial residual = 0.738865, Final residual = 0.00380133, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 484
+
+DICPCG:  Solving for T, Initial residual = 0.738744, Final residual = 0.00380071, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 485
+
+DICPCG:  Solving for T, Initial residual = 0.738624, Final residual = 0.00380009, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 486
+
+DICPCG:  Solving for T, Initial residual = 0.738505, Final residual = 0.00379947, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 487
+
+DICPCG:  Solving for T, Initial residual = 0.738386, Final residual = 0.00379885, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 488
+
+DICPCG:  Solving for T, Initial residual = 0.738267, Final residual = 0.00379824, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 489
+
+DICPCG:  Solving for T, Initial residual = 0.738149, Final residual = 0.00379763, No Iterations 1
+ExecutionTime = 0.2 s  ClockTime = 1 s
+
+Time = 490
+
+DICPCG:  Solving for T, Initial residual = 0.738031, Final residual = 0.00379702, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 491
+
+DICPCG:  Solving for T, Initial residual = 0.737914, Final residual = 0.00379641, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 492
+
+DICPCG:  Solving for T, Initial residual = 0.737796, Final residual = 0.00379581, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 493
+
+DICPCG:  Solving for T, Initial residual = 0.73768, Final residual = 0.0037952, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 494
+
+DICPCG:  Solving for T, Initial residual = 0.737563, Final residual = 0.0037946, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 495
+
+DICPCG:  Solving for T, Initial residual = 0.737447, Final residual = 0.003794, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 496
+
+DICPCG:  Solving for T, Initial residual = 0.737332, Final residual = 0.00379341, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 497
+
+DICPCG:  Solving for T, Initial residual = 0.737217, Final residual = 0.00379281, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 498
+
+DICPCG:  Solving for T, Initial residual = 0.737102, Final residual = 0.00379222, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 499
+
+DICPCG:  Solving for T, Initial residual = 0.736988, Final residual = 0.00379163, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 500
+
+DICPCG:  Solving for T, Initial residual = 0.736874, Final residual = 0.00379104, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 501
+
+DICPCG:  Solving for T, Initial residual = 0.736761, Final residual = 0.00379045, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 502
+
+DICPCG:  Solving for T, Initial residual = 0.736648, Final residual = 0.00378987, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 503
+
+DICPCG:  Solving for T, Initial residual = 0.736535, Final residual = 0.00378929, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 504
+
+DICPCG:  Solving for T, Initial residual = 0.736423, Final residual = 0.00378871, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 505
+
+DICPCG:  Solving for T, Initial residual = 0.736311, Final residual = 0.00378813, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 506
+
+DICPCG:  Solving for T, Initial residual = 0.7362, Final residual = 0.00378756, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 507
+
+DICPCG:  Solving for T, Initial residual = 0.736089, Final residual = 0.00378698, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 508
+
+DICPCG:  Solving for T, Initial residual = 0.735978, Final residual = 0.00378641, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 509
+
+DICPCG:  Solving for T, Initial residual = 0.735868, Final residual = 0.00378584, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 510
+
+DICPCG:  Solving for T, Initial residual = 0.735758, Final residual = 0.00378527, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 511
+
+DICPCG:  Solving for T, Initial residual = 0.735648, Final residual = 0.0037847, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 512
+
+DICPCG:  Solving for T, Initial residual = 0.735539, Final residual = 0.00378414, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 513
+
+DICPCG:  Solving for T, Initial residual = 0.73543, Final residual = 0.00378358, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 514
+
+DICPCG:  Solving for T, Initial residual = 0.735322, Final residual = 0.00378302, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 515
+
+DICPCG:  Solving for T, Initial residual = 0.735214, Final residual = 0.00378246, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 516
+
+DICPCG:  Solving for T, Initial residual = 0.735106, Final residual = 0.0037819, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 517
+
+DICPCG:  Solving for T, Initial residual = 0.734999, Final residual = 0.00378135, No Iterations 1
+ExecutionTime = 0.21 s  ClockTime = 1 s
+
+Time = 518
+
+DICPCG:  Solving for T, Initial residual = 0.734892, Final residual = 0.00378079, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 519
+
+DICPCG:  Solving for T, Initial residual = 0.734786, Final residual = 0.00378024, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 520
+
+DICPCG:  Solving for T, Initial residual = 0.73468, Final residual = 0.00377969, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 521
+
+DICPCG:  Solving for T, Initial residual = 0.734574, Final residual = 0.00377915, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 522
+
+DICPCG:  Solving for T, Initial residual = 0.734468, Final residual = 0.0037786, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 523
+
+DICPCG:  Solving for T, Initial residual = 0.734363, Final residual = 0.00377806, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 524
+
+DICPCG:  Solving for T, Initial residual = 0.734258, Final residual = 0.00377752, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 525
+
+DICPCG:  Solving for T, Initial residual = 0.734153, Final residual = 0.00377698, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 526
+
+DICPCG:  Solving for T, Initial residual = 0.734049, Final residual = 0.00377644, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 527
+
+DICPCG:  Solving for T, Initial residual = 0.733945, Final residual = 0.0037759, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 528
+
+DICPCG:  Solving for T, Initial residual = 0.733842, Final residual = 0.00377537, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 529
+
+DICPCG:  Solving for T, Initial residual = 0.733739, Final residual = 0.00377483, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 530
+
+DICPCG:  Solving for T, Initial residual = 0.733636, Final residual = 0.0037743, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 531
+
+DICPCG:  Solving for T, Initial residual = 0.733534, Final residual = 0.00377377, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 532
+
+DICPCG:  Solving for T, Initial residual = 0.733431, Final residual = 0.00377324, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 533
+
+DICPCG:  Solving for T, Initial residual = 0.73333, Final residual = 0.00377272, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 534
+
+DICPCG:  Solving for T, Initial residual = 0.733228, Final residual = 0.00377219, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 535
+
+DICPCG:  Solving for T, Initial residual = 0.733127, Final residual = 0.00377167, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 536
+
+DICPCG:  Solving for T, Initial residual = 0.733026, Final residual = 0.00377115, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 537
+
+DICPCG:  Solving for T, Initial residual = 0.732926, Final residual = 0.00377063, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 538
+
+DICPCG:  Solving for T, Initial residual = 0.732826, Final residual = 0.00377011, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 539
+
+DICPCG:  Solving for T, Initial residual = 0.732726, Final residual = 0.0037696, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 540
+
+DICPCG:  Solving for T, Initial residual = 0.732627, Final residual = 0.00376909, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 541
+
+DICPCG:  Solving for T, Initial residual = 0.732528, Final residual = 0.00376857, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 542
+
+DICPCG:  Solving for T, Initial residual = 0.732429, Final residual = 0.00376806, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 543
+
+DICPCG:  Solving for T, Initial residual = 0.732331, Final residual = 0.00376756, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 544
+
+DICPCG:  Solving for T, Initial residual = 0.732233, Final residual = 0.00376705, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 545
+
+DICPCG:  Solving for T, Initial residual = 0.732135, Final residual = 0.00376655, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 546
+
+DICPCG:  Solving for T, Initial residual = 0.732038, Final residual = 0.00376604, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 547
+
+DICPCG:  Solving for T, Initial residual = 0.731941, Final residual = 0.00376554, No Iterations 1
+ExecutionTime = 0.22 s  ClockTime = 1 s
+
+Time = 548
+
+DICPCG:  Solving for T, Initial residual = 0.731845, Final residual = 0.00376504, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 549
+
+DICPCG:  Solving for T, Initial residual = 0.731749, Final residual = 0.00376455, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 550
+
+DICPCG:  Solving for T, Initial residual = 0.731653, Final residual = 0.00376405, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 551
+
+DICPCG:  Solving for T, Initial residual = 0.731557, Final residual = 0.00376356, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 552
+
+DICPCG:  Solving for T, Initial residual = 0.731462, Final residual = 0.00376306, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 553
+
+DICPCG:  Solving for T, Initial residual = 0.731367, Final residual = 0.00376257, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 554
+
+DICPCG:  Solving for T, Initial residual = 0.731272, Final residual = 0.00376208, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 555
+
+DICPCG:  Solving for T, Initial residual = 0.731178, Final residual = 0.0037616, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 556
+
+DICPCG:  Solving for T, Initial residual = 0.731084, Final residual = 0.00376111, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 557
+
+DICPCG:  Solving for T, Initial residual = 0.730991, Final residual = 0.00376063, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 558
+
+DICPCG:  Solving for T, Initial residual = 0.730897, Final residual = 0.00376015, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 559
+
+DICPCG:  Solving for T, Initial residual = 0.730804, Final residual = 0.00375966, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 560
+
+DICPCG:  Solving for T, Initial residual = 0.730711, Final residual = 0.00375919, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 561
+
+DICPCG:  Solving for T, Initial residual = 0.730619, Final residual = 0.00375871, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 562
+
+DICPCG:  Solving for T, Initial residual = 0.730527, Final residual = 0.00375823, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 563
+
+DICPCG:  Solving for T, Initial residual = 0.730435, Final residual = 0.00375776, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 564
+
+DICPCG:  Solving for T, Initial residual = 0.730344, Final residual = 0.00375729, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 565
+
+DICPCG:  Solving for T, Initial residual = 0.730253, Final residual = 0.00375681, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 566
+
+DICPCG:  Solving for T, Initial residual = 0.730162, Final residual = 0.00375635, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 567
+
+DICPCG:  Solving for T, Initial residual = 0.730071, Final residual = 0.00375588, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 568
+
+DICPCG:  Solving for T, Initial residual = 0.729981, Final residual = 0.00375541, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 569
+
+DICPCG:  Solving for T, Initial residual = 0.729891, Final residual = 0.00375495, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 570
+
+DICPCG:  Solving for T, Initial residual = 0.729802, Final residual = 0.00375448, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 571
+
+DICPCG:  Solving for T, Initial residual = 0.729712, Final residual = 0.00375402, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 572
+
+DICPCG:  Solving for T, Initial residual = 0.729624, Final residual = 0.00375356, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 573
+
+DICPCG:  Solving for T, Initial residual = 0.729535, Final residual = 0.00375311, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 574
+
+DICPCG:  Solving for T, Initial residual = 0.729447, Final residual = 0.00375265, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 575
+
+DICPCG:  Solving for T, Initial residual = 0.729359, Final residual = 0.00375219, No Iterations 1
+ExecutionTime = 0.23 s  ClockTime = 1 s
+
+Time = 576
+
+DICPCG:  Solving for T, Initial residual = 0.729271, Final residual = 0.00375174, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 577
+
+DICPCG:  Solving for T, Initial residual = 0.729184, Final residual = 0.00375129, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 578
+
+DICPCG:  Solving for T, Initial residual = 0.729096, Final residual = 0.00375084, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 579
+
+DICPCG:  Solving for T, Initial residual = 0.72901, Final residual = 0.00375039, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 580
+
+DICPCG:  Solving for T, Initial residual = 0.728923, Final residual = 0.00374994, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 581
+
+DICPCG:  Solving for T, Initial residual = 0.728837, Final residual = 0.0037495, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 582
+
+DICPCG:  Solving for T, Initial residual = 0.728751, Final residual = 0.00374905, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 583
+
+DICPCG:  Solving for T, Initial residual = 0.728665, Final residual = 0.00374861, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 584
+
+DICPCG:  Solving for T, Initial residual = 0.72858, Final residual = 0.00374817, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 585
+
+DICPCG:  Solving for T, Initial residual = 0.728495, Final residual = 0.00374773, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 586
+
+DICPCG:  Solving for T, Initial residual = 0.72841, Final residual = 0.00374729, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 587
+
+DICPCG:  Solving for T, Initial residual = 0.728325, Final residual = 0.00374685, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 588
+
+DICPCG:  Solving for T, Initial residual = 0.728241, Final residual = 0.00374642, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 589
+
+DICPCG:  Solving for T, Initial residual = 0.728156, Final residual = 0.00374598, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 590
+
+DICPCG:  Solving for T, Initial residual = 0.728072, Final residual = 0.00374555, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 591
+
+DICPCG:  Solving for T, Initial residual = 0.727989, Final residual = 0.00374512, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 592
+
+DICPCG:  Solving for T, Initial residual = 0.727905, Final residual = 0.00374468, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 593
+
+DICPCG:  Solving for T, Initial residual = 0.727822, Final residual = 0.00374425, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 594
+
+DICPCG:  Solving for T, Initial residual = 0.727739, Final residual = 0.00374383, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 595
+
+DICPCG:  Solving for T, Initial residual = 0.727656, Final residual = 0.0037434, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 596
+
+DICPCG:  Solving for T, Initial residual = 0.727574, Final residual = 0.00374297, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 597
+
+DICPCG:  Solving for T, Initial residual = 0.727492, Final residual = 0.00374255, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 598
+
+DICPCG:  Solving for T, Initial residual = 0.72741, Final residual = 0.00374212, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 599
+
+DICPCG:  Solving for T, Initial residual = 0.727328, Final residual = 0.0037417, No Iterations 1
+ExecutionTime = 0.24 s  ClockTime = 1 s
+
+Time = 600
+
+DICPCG:  Solving for T, Initial residual = 0.727247, Final residual = 0.00374128, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 601
+
+DICPCG:  Solving for T, Initial residual = 0.727166, Final residual = 0.00374086, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 602
+
+DICPCG:  Solving for T, Initial residual = 0.727085, Final residual = 0.00374045, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 603
+
+DICPCG:  Solving for T, Initial residual = 0.727004, Final residual = 0.00374003, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 604
+
+DICPCG:  Solving for T, Initial residual = 0.726924, Final residual = 0.00373961, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 605
+
+DICPCG:  Solving for T, Initial residual = 0.726844, Final residual = 0.0037392, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 606
+
+DICPCG:  Solving for T, Initial residual = 0.726764, Final residual = 0.00373879, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 607
+
+DICPCG:  Solving for T, Initial residual = 0.726685, Final residual = 0.00373838, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 608
+
+DICPCG:  Solving for T, Initial residual = 0.726606, Final residual = 0.00373797, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 609
+
+DICPCG:  Solving for T, Initial residual = 0.726527, Final residual = 0.00373756, No Iterations 1
+ExecutionTime = 0.25 s  ClockTime = 1 s
+
+Time = 610
+
+DICPCG:  Solving for T, Initial residual = 0.726448, Final residual = 0.00373715, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 611
+
+DICPCG:  Solving for T, Initial residual = 0.726369, Final residual = 0.00373675, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 612
+
+DICPCG:  Solving for T, Initial residual = 0.726291, Final residual = 0.00373634, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 613
+
+DICPCG:  Solving for T, Initial residual = 0.726213, Final residual = 0.00373594, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 614
+
+DICPCG:  Solving for T, Initial residual = 0.726135, Final residual = 0.00373554, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 615
+
+DICPCG:  Solving for T, Initial residual = 0.726058, Final residual = 0.00373514, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 616
+
+DICPCG:  Solving for T, Initial residual = 0.72598, Final residual = 0.00373474, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 617
+
+DICPCG:  Solving for T, Initial residual = 0.725903, Final residual = 0.00373434, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 618
+
+DICPCG:  Solving for T, Initial residual = 0.725827, Final residual = 0.00373394, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 619
+
+DICPCG:  Solving for T, Initial residual = 0.72575, Final residual = 0.00373355, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 620
+
+DICPCG:  Solving for T, Initial residual = 0.725674, Final residual = 0.00373315, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 621
+
+DICPCG:  Solving for T, Initial residual = 0.725598, Final residual = 0.00373276, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 622
+
+DICPCG:  Solving for T, Initial residual = 0.725522, Final residual = 0.00373237, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 623
+
+DICPCG:  Solving for T, Initial residual = 0.725446, Final residual = 0.00373198, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 624
+
+DICPCG:  Solving for T, Initial residual = 0.725371, Final residual = 0.00373159, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 625
+
+DICPCG:  Solving for T, Initial residual = 0.725296, Final residual = 0.0037312, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 626
+
+DICPCG:  Solving for T, Initial residual = 0.725221, Final residual = 0.00373082, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 627
+
+DICPCG:  Solving for T, Initial residual = 0.725147, Final residual = 0.00373043, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 628
+
+DICPCG:  Solving for T, Initial residual = 0.725072, Final residual = 0.00373005, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 629
+
+DICPCG:  Solving for T, Initial residual = 0.724998, Final residual = 0.00372966, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 630
+
+DICPCG:  Solving for T, Initial residual = 0.724924, Final residual = 0.00372928, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 631
+
+DICPCG:  Solving for T, Initial residual = 0.724851, Final residual = 0.0037289, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 632
+
+DICPCG:  Solving for T, Initial residual = 0.724777, Final residual = 0.00372852, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 633
+
+DICPCG:  Solving for T, Initial residual = 0.724704, Final residual = 0.00372814, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 634
+
+DICPCG:  Solving for T, Initial residual = 0.724631, Final residual = 0.00372777, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 635
+
+DICPCG:  Solving for T, Initial residual = 0.724558, Final residual = 0.00372739, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 636
+
+DICPCG:  Solving for T, Initial residual = 0.724486, Final residual = 0.00372702, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 637
+
+DICPCG:  Solving for T, Initial residual = 0.724414, Final residual = 0.00372664, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 638
+
+DICPCG:  Solving for T, Initial residual = 0.724342, Final residual = 0.00372627, No Iterations 1
+ExecutionTime = 0.26 s  ClockTime = 1 s
+
+Time = 639
+
+DICPCG:  Solving for T, Initial residual = 0.72427, Final residual = 0.0037259, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 640
+
+DICPCG:  Solving for T, Initial residual = 0.724198, Final residual = 0.00372553, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 641
+
+DICPCG:  Solving for T, Initial residual = 0.724127, Final residual = 0.00372516, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 642
+
+DICPCG:  Solving for T, Initial residual = 0.724056, Final residual = 0.0037248, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 643
+
+DICPCG:  Solving for T, Initial residual = 0.723985, Final residual = 0.00372443, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 644
+
+DICPCG:  Solving for T, Initial residual = 0.723915, Final residual = 0.00372407, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 645
+
+DICPCG:  Solving for T, Initial residual = 0.723844, Final residual = 0.0037237, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 646
+
+DICPCG:  Solving for T, Initial residual = 0.723774, Final residual = 0.00372334, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 647
+
+DICPCG:  Solving for T, Initial residual = 0.723704, Final residual = 0.00372298, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 648
+
+DICPCG:  Solving for T, Initial residual = 0.723634, Final residual = 0.00372262, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 649
+
+DICPCG:  Solving for T, Initial residual = 0.723565, Final residual = 0.00372226, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 650
+
+DICPCG:  Solving for T, Initial residual = 0.723496, Final residual = 0.0037219, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 651
+
+DICPCG:  Solving for T, Initial residual = 0.723427, Final residual = 0.00372154, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 652
+
+DICPCG:  Solving for T, Initial residual = 0.723358, Final residual = 0.00372119, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 653
+
+DICPCG:  Solving for T, Initial residual = 0.723289, Final residual = 0.00372084, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 654
+
+DICPCG:  Solving for T, Initial residual = 0.723221, Final residual = 0.00372048, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 655
+
+DICPCG:  Solving for T, Initial residual = 0.723153, Final residual = 0.00372013, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 656
+
+DICPCG:  Solving for T, Initial residual = 0.723085, Final residual = 0.00371978, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 657
+
+DICPCG:  Solving for T, Initial residual = 0.723017, Final residual = 0.00371943, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 658
+
+DICPCG:  Solving for T, Initial residual = 0.72295, Final residual = 0.00371908, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 659
+
+DICPCG:  Solving for T, Initial residual = 0.722882, Final residual = 0.00371873, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 660
+
+DICPCG:  Solving for T, Initial residual = 0.722815, Final residual = 0.00371838, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 661
+
+DICPCG:  Solving for T, Initial residual = 0.722748, Final residual = 0.00371804, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 662
+
+DICPCG:  Solving for T, Initial residual = 0.722681, Final residual = 0.00371769, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 663
+
+DICPCG:  Solving for T, Initial residual = 0.722614, Final residual = 0.00371735, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 664
+
+DICPCG:  Solving for T, Initial residual = 0.722548, Final residual = 0.003717, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 665
+
+DICPCG:  Solving for T, Initial residual = 0.722481, Final residual = 0.00371666, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 666
+
+DICPCG:  Solving for T, Initial residual = 0.722415, Final residual = 0.00371632, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 667
+
+DICPCG:  Solving for T, Initial residual = 0.722349, Final residual = 0.00371598, No Iterations 1
+ExecutionTime = 0.27 s  ClockTime = 1 s
+
+Time = 668
+
+DICPCG:  Solving for T, Initial residual = 0.722283, Final residual = 0.00371564, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 669
+
+DICPCG:  Solving for T, Initial residual = 0.722218, Final residual = 0.0037153, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 670
+
+DICPCG:  Solving for T, Initial residual = 0.722152, Final residual = 0.00371496, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 671
+
+DICPCG:  Solving for T, Initial residual = 0.722087, Final residual = 0.00371462, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 672
+
+DICPCG:  Solving for T, Initial residual = 0.722022, Final residual = 0.00371429, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 673
+
+DICPCG:  Solving for T, Initial residual = 0.721957, Final residual = 0.00371395, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 674
+
+DICPCG:  Solving for T, Initial residual = 0.721893, Final residual = 0.00371362, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 675
+
+DICPCG:  Solving for T, Initial residual = 0.721828, Final residual = 0.00371329, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 676
+
+DICPCG:  Solving for T, Initial residual = 0.721764, Final residual = 0.00371296, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 677
+
+DICPCG:  Solving for T, Initial residual = 0.7217, Final residual = 0.00371263, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 678
+
+DICPCG:  Solving for T, Initial residual = 0.721636, Final residual = 0.0037123, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 679
+
+DICPCG:  Solving for T, Initial residual = 0.721573, Final residual = 0.00371197, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 680
+
+DICPCG:  Solving for T, Initial residual = 0.721509, Final residual = 0.00371164, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 681
+
+DICPCG:  Solving for T, Initial residual = 0.721446, Final residual = 0.00371131, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 682
+
+DICPCG:  Solving for T, Initial residual = 0.721383, Final residual = 0.00371099, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 683
+
+DICPCG:  Solving for T, Initial residual = 0.72132, Final residual = 0.00371066, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 684
+
+DICPCG:  Solving for T, Initial residual = 0.721257, Final residual = 0.00371034, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 685
+
+DICPCG:  Solving for T, Initial residual = 0.721194, Final residual = 0.00371001, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 686
+
+DICPCG:  Solving for T, Initial residual = 0.721132, Final residual = 0.00370969, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 687
+
+DICPCG:  Solving for T, Initial residual = 0.72107, Final residual = 0.00370937, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 688
+
+DICPCG:  Solving for T, Initial residual = 0.721008, Final residual = 0.00370905, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 689
+
+DICPCG:  Solving for T, Initial residual = 0.720946, Final residual = 0.00370873, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 690
+
+DICPCG:  Solving for T, Initial residual = 0.720884, Final residual = 0.00370841, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 691
+
+DICPCG:  Solving for T, Initial residual = 0.720823, Final residual = 0.00370809, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 692
+
+DICPCG:  Solving for T, Initial residual = 0.720762, Final residual = 0.00370778, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 693
+
+DICPCG:  Solving for T, Initial residual = 0.7207, Final residual = 0.00370746, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 694
+
+DICPCG:  Solving for T, Initial residual = 0.72064, Final residual = 0.00370715, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 695
+
+DICPCG:  Solving for T, Initial residual = 0.720579, Final residual = 0.00370683, No Iterations 1
+ExecutionTime = 0.28 s  ClockTime = 1 s
+
+Time = 696
+
+DICPCG:  Solving for T, Initial residual = 0.720519, Final residual = 0.00370652, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 697
+
+DICPCG:  Solving for T, Initial residual = 0.720458, Final residual = 0.00370621, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 698
+
+DICPCG:  Solving for T, Initial residual = 0.720398, Final residual = 0.0037059, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 699
+
+DICPCG:  Solving for T, Initial residual = 0.720338, Final residual = 0.00370559, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 700
+
+DICPCG:  Solving for T, Initial residual = 0.720278, Final residual = 0.00370528, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 701
+
+DICPCG:  Solving for T, Initial residual = 0.720219, Final residual = 0.00370497, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 702
+
+DICPCG:  Solving for T, Initial residual = 0.720159, Final residual = 0.00370467, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 703
+
+DICPCG:  Solving for T, Initial residual = 0.7201, Final residual = 0.00370436, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 704
+
+DICPCG:  Solving for T, Initial residual = 0.720041, Final residual = 0.00370406, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 705
+
+DICPCG:  Solving for T, Initial residual = 0.719983, Final residual = 0.00370375, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 706
+
+DICPCG:  Solving for T, Initial residual = 0.719924, Final residual = 0.00370345, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 707
+
+DICPCG:  Solving for T, Initial residual = 0.719865, Final residual = 0.00370315, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 708
+
+DICPCG:  Solving for T, Initial residual = 0.719807, Final residual = 0.00370285, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 709
+
+DICPCG:  Solving for T, Initial residual = 0.719749, Final residual = 0.00370255, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 710
+
+DICPCG:  Solving for T, Initial residual = 0.719691, Final residual = 0.00370225, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 711
+
+DICPCG:  Solving for T, Initial residual = 0.719634, Final residual = 0.00370195, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 712
+
+DICPCG:  Solving for T, Initial residual = 0.719576, Final residual = 0.00370165, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 713
+
+DICPCG:  Solving for T, Initial residual = 0.719519, Final residual = 0.00370136, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 714
+
+DICPCG:  Solving for T, Initial residual = 0.719462, Final residual = 0.00370106, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 715
+
+DICPCG:  Solving for T, Initial residual = 0.719405, Final residual = 0.00370077, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 716
+
+DICPCG:  Solving for T, Initial residual = 0.719348, Final residual = 0.00370048, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 717
+
+DICPCG:  Solving for T, Initial residual = 0.719291, Final residual = 0.00370018, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 718
+
+DICPCG:  Solving for T, Initial residual = 0.719235, Final residual = 0.00369989, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 719
+
+DICPCG:  Solving for T, Initial residual = 0.719179, Final residual = 0.0036996, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 720
+
+DICPCG:  Solving for T, Initial residual = 0.719122, Final residual = 0.00369931, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 721
+
+DICPCG:  Solving for T, Initial residual = 0.719067, Final residual = 0.00369902, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 722
+
+DICPCG:  Solving for T, Initial residual = 0.719011, Final residual = 0.00369873, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 723
+
+DICPCG:  Solving for T, Initial residual = 0.718955, Final residual = 0.00369845, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 724
+
+DICPCG:  Solving for T, Initial residual = 0.7189, Final residual = 0.00369816, No Iterations 1
+ExecutionTime = 0.29 s  ClockTime = 1 s
+
+Time = 725
+
+DICPCG:  Solving for T, Initial residual = 0.718844, Final residual = 0.00369788, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 726
+
+DICPCG:  Solving for T, Initial residual = 0.718789, Final residual = 0.00369759, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 727
+
+DICPCG:  Solving for T, Initial residual = 0.718734, Final residual = 0.00369731, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 728
+
+DICPCG:  Solving for T, Initial residual = 0.71868, Final residual = 0.00369702, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 729
+
+DICPCG:  Solving for T, Initial residual = 0.718625, Final residual = 0.00369674, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 730
+
+DICPCG:  Solving for T, Initial residual = 0.718571, Final residual = 0.00369646, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 731
+
+DICPCG:  Solving for T, Initial residual = 0.718516, Final residual = 0.00369618, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 732
+
+DICPCG:  Solving for T, Initial residual = 0.718462, Final residual = 0.0036959, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 733
+
+DICPCG:  Solving for T, Initial residual = 0.718408, Final residual = 0.00369562, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 734
+
+DICPCG:  Solving for T, Initial residual = 0.718355, Final residual = 0.00369535, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 735
+
+DICPCG:  Solving for T, Initial residual = 0.718301, Final residual = 0.00369507, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 736
+
+DICPCG:  Solving for T, Initial residual = 0.718248, Final residual = 0.00369479, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 737
+
+DICPCG:  Solving for T, Initial residual = 0.718195, Final residual = 0.00369452, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 738
+
+DICPCG:  Solving for T, Initial residual = 0.718141, Final residual = 0.00369424, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 739
+
+DICPCG:  Solving for T, Initial residual = 0.718088, Final residual = 0.00369397, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 740
+
+DICPCG:  Solving for T, Initial residual = 0.718036, Final residual = 0.0036937, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 741
+
+DICPCG:  Solving for T, Initial residual = 0.717983, Final residual = 0.00369343, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 742
+
+DICPCG:  Solving for T, Initial residual = 0.71793, Final residual = 0.00369315, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 743
+
+DICPCG:  Solving for T, Initial residual = 0.717878, Final residual = 0.00369288, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 744
+
+DICPCG:  Solving for T, Initial residual = 0.717826, Final residual = 0.00369261, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 745
+
+DICPCG:  Solving for T, Initial residual = 0.717774, Final residual = 0.00369234, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 746
+
+DICPCG:  Solving for T, Initial residual = 0.717722, Final residual = 0.00369208, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 747
+
+DICPCG:  Solving for T, Initial residual = 0.71767, Final residual = 0.00369181, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 748
+
+DICPCG:  Solving for T, Initial residual = 0.717618, Final residual = 0.00369154, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 749
+
+DICPCG:  Solving for T, Initial residual = 0.717567, Final residual = 0.00369128, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 750
+
+DICPCG:  Solving for T, Initial residual = 0.717515, Final residual = 0.00369101, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 751
+
+DICPCG:  Solving for T, Initial residual = 0.717464, Final residual = 0.00369075, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 752
+
+DICPCG:  Solving for T, Initial residual = 0.717413, Final residual = 0.00369048, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 753
+
+DICPCG:  Solving for T, Initial residual = 0.717362, Final residual = 0.00369022, No Iterations 1
+ExecutionTime = 0.3 s  ClockTime = 1 s
+
+Time = 754
+
+DICPCG:  Solving for T, Initial residual = 0.717312, Final residual = 0.00368996, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 755
+
+DICPCG:  Solving for T, Initial residual = 0.717261, Final residual = 0.0036897, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 756
+
+DICPCG:  Solving for T, Initial residual = 0.717211, Final residual = 0.00368944, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 757
+
+DICPCG:  Solving for T, Initial residual = 0.71716, Final residual = 0.00368918, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 758
+
+DICPCG:  Solving for T, Initial residual = 0.71711, Final residual = 0.00368892, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 759
+
+DICPCG:  Solving for T, Initial residual = 0.71706, Final residual = 0.00368866, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 760
+
+DICPCG:  Solving for T, Initial residual = 0.717011, Final residual = 0.0036884, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 761
+
+DICPCG:  Solving for T, Initial residual = 0.716961, Final residual = 0.00368815, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 762
+
+DICPCG:  Solving for T, Initial residual = 0.716912, Final residual = 0.00368789, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 763
+
+DICPCG:  Solving for T, Initial residual = 0.716862, Final residual = 0.00368764, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 764
+
+DICPCG:  Solving for T, Initial residual = 0.716813, Final residual = 0.00368738, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 765
+
+DICPCG:  Solving for T, Initial residual = 0.716764, Final residual = 0.00368713, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 766
+
+DICPCG:  Solving for T, Initial residual = 0.716715, Final residual = 0.00368688, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 767
+
+DICPCG:  Solving for T, Initial residual = 0.716667, Final residual = 0.00368663, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 768
+
+DICPCG:  Solving for T, Initial residual = 0.716618, Final residual = 0.00368638, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 769
+
+DICPCG:  Solving for T, Initial residual = 0.71657, Final residual = 0.00368613, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 770
+
+DICPCG:  Solving for T, Initial residual = 0.716522, Final residual = 0.00368588, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 771
+
+DICPCG:  Solving for T, Initial residual = 0.716473, Final residual = 0.00368563, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 772
+
+DICPCG:  Solving for T, Initial residual = 0.716426, Final residual = 0.00368538, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 773
+
+DICPCG:  Solving for T, Initial residual = 0.716378, Final residual = 0.00368514, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 774
+
+DICPCG:  Solving for T, Initial residual = 0.71633, Final residual = 0.00368489, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 775
+
+DICPCG:  Solving for T, Initial residual = 0.716283, Final residual = 0.00368464, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 776
+
+DICPCG:  Solving for T, Initial residual = 0.716235, Final residual = 0.0036844, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 777
+
+DICPCG:  Solving for T, Initial residual = 0.716188, Final residual = 0.00368416, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 778
+
+DICPCG:  Solving for T, Initial residual = 0.716141, Final residual = 0.00368391, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 779
+
+DICPCG:  Solving for T, Initial residual = 0.716094, Final residual = 0.00368367, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 780
+
+DICPCG:  Solving for T, Initial residual = 0.716048, Final residual = 0.00368343, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 781
+
+DICPCG:  Solving for T, Initial residual = 0.716001, Final residual = 0.00368319, No Iterations 1
+ExecutionTime = 0.31 s  ClockTime = 1 s
+
+Time = 782
+
+DICPCG:  Solving for T, Initial residual = 0.715955, Final residual = 0.00368295, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 783
+
+DICPCG:  Solving for T, Initial residual = 0.715908, Final residual = 0.00368271, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 784
+
+DICPCG:  Solving for T, Initial residual = 0.715862, Final residual = 0.00368247, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 785
+
+DICPCG:  Solving for T, Initial residual = 0.715816, Final residual = 0.00368224, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 786
+
+DICPCG:  Solving for T, Initial residual = 0.71577, Final residual = 0.003682, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 787
+
+DICPCG:  Solving for T, Initial residual = 0.715725, Final residual = 0.00368176, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 788
+
+DICPCG:  Solving for T, Initial residual = 0.715679, Final residual = 0.00368153, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 789
+
+DICPCG:  Solving for T, Initial residual = 0.715634, Final residual = 0.00368129, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 790
+
+DICPCG:  Solving for T, Initial residual = 0.715588, Final residual = 0.00368106, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 791
+
+DICPCG:  Solving for T, Initial residual = 0.715543, Final residual = 0.00368083, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 792
+
+DICPCG:  Solving for T, Initial residual = 0.715498, Final residual = 0.00368059, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 793
+
+DICPCG:  Solving for T, Initial residual = 0.715453, Final residual = 0.00368036, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 794
+
+DICPCG:  Solving for T, Initial residual = 0.715408, Final residual = 0.00368013, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 795
+
+DICPCG:  Solving for T, Initial residual = 0.715364, Final residual = 0.0036799, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 796
+
+DICPCG:  Solving for T, Initial residual = 0.715319, Final residual = 0.00367967, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 797
+
+DICPCG:  Solving for T, Initial residual = 0.715275, Final residual = 0.00367944, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 798
+
+DICPCG:  Solving for T, Initial residual = 0.71523, Final residual = 0.00367921, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 799
+
+DICPCG:  Solving for T, Initial residual = 0.715186, Final residual = 0.00367898, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 800
+
+DICPCG:  Solving for T, Initial residual = 0.715142, Final residual = 0.00367875, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 801
+
+DICPCG:  Solving for T, Initial residual = 0.715098, Final residual = 0.00367853, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 802
+
+DICPCG:  Solving for T, Initial residual = 0.715054, Final residual = 0.0036783, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 803
+
+DICPCG:  Solving for T, Initial residual = 0.715011, Final residual = 0.00367807, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 804
+
+DICPCG:  Solving for T, Initial residual = 0.714967, Final residual = 0.00367785, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 805
+
+DICPCG:  Solving for T, Initial residual = 0.714924, Final residual = 0.00367763, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 806
+
+DICPCG:  Solving for T, Initial residual = 0.71488, Final residual = 0.0036774, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 807
+
+DICPCG:  Solving for T, Initial residual = 0.714837, Final residual = 0.00367718, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 808
+
+DICPCG:  Solving for T, Initial residual = 0.714794, Final residual = 0.00367696, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 809
+
+DICPCG:  Solving for T, Initial residual = 0.714751, Final residual = 0.00367674, No Iterations 1
+ExecutionTime = 0.32 s  ClockTime = 1 s
+
+Time = 810
+
+DICPCG:  Solving for T, Initial residual = 0.714708, Final residual = 0.00367651, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 811
+
+DICPCG:  Solving for T, Initial residual = 0.714666, Final residual = 0.00367629, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 812
+
+DICPCG:  Solving for T, Initial residual = 0.714623, Final residual = 0.00367608, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 813
+
+DICPCG:  Solving for T, Initial residual = 0.714581, Final residual = 0.00367586, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 814
+
+DICPCG:  Solving for T, Initial residual = 0.714538, Final residual = 0.00367564, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 815
+
+DICPCG:  Solving for T, Initial residual = 0.714496, Final residual = 0.00367542, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 816
+
+DICPCG:  Solving for T, Initial residual = 0.714454, Final residual = 0.0036752, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 817
+
+DICPCG:  Solving for T, Initial residual = 0.714412, Final residual = 0.00367498, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 818
+
+DICPCG:  Solving for T, Initial residual = 0.71437, Final residual = 0.00367477, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 819
+
+DICPCG:  Solving for T, Initial residual = 0.714328, Final residual = 0.00367455, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 820
+
+DICPCG:  Solving for T, Initial residual = 0.714287, Final residual = 0.00367434, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 821
+
+DICPCG:  Solving for T, Initial residual = 0.714245, Final residual = 0.00367412, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 822
+
+DICPCG:  Solving for T, Initial residual = 0.714204, Final residual = 0.00367391, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 823
+
+DICPCG:  Solving for T, Initial residual = 0.714163, Final residual = 0.0036737, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 824
+
+DICPCG:  Solving for T, Initial residual = 0.714122, Final residual = 0.00367348, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 825
+
+DICPCG:  Solving for T, Initial residual = 0.714081, Final residual = 0.00367327, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 826
+
+DICPCG:  Solving for T, Initial residual = 0.71404, Final residual = 0.00367306, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 827
+
+DICPCG:  Solving for T, Initial residual = 0.713999, Final residual = 0.00367285, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 828
+
+DICPCG:  Solving for T, Initial residual = 0.713958, Final residual = 0.00367264, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 829
+
+DICPCG:  Solving for T, Initial residual = 0.713918, Final residual = 0.00367243, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 830
+
+DICPCG:  Solving for T, Initial residual = 0.713877, Final residual = 0.00367222, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 831
+
+DICPCG:  Solving for T, Initial residual = 0.713837, Final residual = 0.00367201, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 832
+
+DICPCG:  Solving for T, Initial residual = 0.713797, Final residual = 0.00367181, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 833
+
+DICPCG:  Solving for T, Initial residual = 0.713757, Final residual = 0.0036716, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 834
+
+DICPCG:  Solving for T, Initial residual = 0.713717, Final residual = 0.00367139, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 835
+
+DICPCG:  Solving for T, Initial residual = 0.713677, Final residual = 0.00367119, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 836
+
+DICPCG:  Solving for T, Initial residual = 0.713637, Final residual = 0.00367098, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 837
+
+DICPCG:  Solving for T, Initial residual = 0.713598, Final residual = 0.00367078, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 838
+
+DICPCG:  Solving for T, Initial residual = 0.713558, Final residual = 0.00367057, No Iterations 1
+ExecutionTime = 0.33 s  ClockTime = 1 s
+
+Time = 839
+
+DICPCG:  Solving for T, Initial residual = 0.713519, Final residual = 0.00367037, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 840
+
+DICPCG:  Solving for T, Initial residual = 0.713479, Final residual = 0.00367017, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 841
+
+DICPCG:  Solving for T, Initial residual = 0.71344, Final residual = 0.00366997, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 842
+
+DICPCG:  Solving for T, Initial residual = 0.713401, Final residual = 0.00366976, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 843
+
+DICPCG:  Solving for T, Initial residual = 0.713362, Final residual = 0.00366956, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 844
+
+DICPCG:  Solving for T, Initial residual = 0.713324, Final residual = 0.00366936, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 845
+
+DICPCG:  Solving for T, Initial residual = 0.713285, Final residual = 0.00366916, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 846
+
+DICPCG:  Solving for T, Initial residual = 0.713246, Final residual = 0.00366897, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 847
+
+DICPCG:  Solving for T, Initial residual = 0.713208, Final residual = 0.00366877, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 848
+
+DICPCG:  Solving for T, Initial residual = 0.71317, Final residual = 0.00366857, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 849
+
+DICPCG:  Solving for T, Initial residual = 0.713131, Final residual = 0.00366837, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 850
+
+DICPCG:  Solving for T, Initial residual = 0.713093, Final residual = 0.00366817, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 851
+
+DICPCG:  Solving for T, Initial residual = 0.713055, Final residual = 0.00366798, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 852
+
+DICPCG:  Solving for T, Initial residual = 0.713017, Final residual = 0.00366778, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 853
+
+DICPCG:  Solving for T, Initial residual = 0.712979, Final residual = 0.00366759, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 854
+
+DICPCG:  Solving for T, Initial residual = 0.712942, Final residual = 0.00366739, No Iterations 1
+ExecutionTime = 0.34 s  ClockTime = 1 s
+
+Time = 855
+
+DICPCG:  Solving for T, Initial residual = 0.712904, Final residual = 0.0036672, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 856
+
+DICPCG:  Solving for T, Initial residual = 0.712867, Final residual = 0.003667, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 857
+
+DICPCG:  Solving for T, Initial residual = 0.712829, Final residual = 0.00366681, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 858
+
+DICPCG:  Solving for T, Initial residual = 0.712792, Final residual = 0.00366662, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 859
+
+DICPCG:  Solving for T, Initial residual = 0.712755, Final residual = 0.00366643, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 860
+
+DICPCG:  Solving for T, Initial residual = 0.712718, Final residual = 0.00366624, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 861
+
+DICPCG:  Solving for T, Initial residual = 0.712681, Final residual = 0.00366605, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 862
+
+DICPCG:  Solving for T, Initial residual = 0.712644, Final residual = 0.00366586, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 863
+
+DICPCG:  Solving for T, Initial residual = 0.712608, Final residual = 0.00366567, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 864
+
+DICPCG:  Solving for T, Initial residual = 0.712571, Final residual = 0.00366548, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 865
+
+DICPCG:  Solving for T, Initial residual = 0.712534, Final residual = 0.00366529, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 866
+
+DICPCG:  Solving for T, Initial residual = 0.712498, Final residual = 0.0036651, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 867
+
+DICPCG:  Solving for T, Initial residual = 0.712462, Final residual = 0.00366491, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 868
+
+DICPCG:  Solving for T, Initial residual = 0.712426, Final residual = 0.00366473, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 869
+
+DICPCG:  Solving for T, Initial residual = 0.71239, Final residual = 0.00366454, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 870
+
+DICPCG:  Solving for T, Initial residual = 0.712354, Final residual = 0.00366436, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 871
+
+DICPCG:  Solving for T, Initial residual = 0.712318, Final residual = 0.00366417, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 872
+
+DICPCG:  Solving for T, Initial residual = 0.712282, Final residual = 0.00366399, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 873
+
+DICPCG:  Solving for T, Initial residual = 0.712247, Final residual = 0.0036638, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 874
+
+DICPCG:  Solving for T, Initial residual = 0.712211, Final residual = 0.00366362, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 875
+
+DICPCG:  Solving for T, Initial residual = 0.712176, Final residual = 0.00366344, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 876
+
+DICPCG:  Solving for T, Initial residual = 0.71214, Final residual = 0.00366325, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 877
+
+DICPCG:  Solving for T, Initial residual = 0.712105, Final residual = 0.00366307, No Iterations 1
+ExecutionTime = 0.35 s  ClockTime = 1 s
+
+Time = 878
+
+DICPCG:  Solving for T, Initial residual = 0.71207, Final residual = 0.00366289, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 879
+
+DICPCG:  Solving for T, Initial residual = 0.712035, Final residual = 0.00366271, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 880
+
+DICPCG:  Solving for T, Initial residual = 0.712, Final residual = 0.00366253, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 881
+
+DICPCG:  Solving for T, Initial residual = 0.711965, Final residual = 0.00366235, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 882
+
+DICPCG:  Solving for T, Initial residual = 0.711931, Final residual = 0.00366217, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 883
+
+DICPCG:  Solving for T, Initial residual = 0.711896, Final residual = 0.00366199, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 884
+
+DICPCG:  Solving for T, Initial residual = 0.711862, Final residual = 0.00366181, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 885
+
+DICPCG:  Solving for T, Initial residual = 0.711827, Final residual = 0.00366164, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 886
+
+DICPCG:  Solving for T, Initial residual = 0.711793, Final residual = 0.00366146, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 887
+
+DICPCG:  Solving for T, Initial residual = 0.711759, Final residual = 0.00366128, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 888
+
+DICPCG:  Solving for T, Initial residual = 0.711724, Final residual = 0.00366111, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 889
+
+DICPCG:  Solving for T, Initial residual = 0.71169, Final residual = 0.00366093, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 890
+
+DICPCG:  Solving for T, Initial residual = 0.711657, Final residual = 0.00366076, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 891
+
+DICPCG:  Solving for T, Initial residual = 0.711623, Final residual = 0.00366058, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 892
+
+DICPCG:  Solving for T, Initial residual = 0.711589, Final residual = 0.00366041, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 893
+
+DICPCG:  Solving for T, Initial residual = 0.711555, Final residual = 0.00366023, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 894
+
+DICPCG:  Solving for T, Initial residual = 0.711522, Final residual = 0.00366006, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 895
+
+DICPCG:  Solving for T, Initial residual = 0.711488, Final residual = 0.00365989, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 896
+
+DICPCG:  Solving for T, Initial residual = 0.711455, Final residual = 0.00365971, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 897
+
+DICPCG:  Solving for T, Initial residual = 0.711421, Final residual = 0.00365954, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 898
+
+DICPCG:  Solving for T, Initial residual = 0.711388, Final residual = 0.00365937, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 899
+
+DICPCG:  Solving for T, Initial residual = 0.711355, Final residual = 0.0036592, No Iterations 1
+ExecutionTime = 0.36 s  ClockTime = 1 s
+
+Time = 900
+
+DICPCG:  Solving for T, Initial residual = 0.711322, Final residual = 0.00365903, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 901
+
+DICPCG:  Solving for T, Initial residual = 0.711289, Final residual = 0.00365886, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 902
+
+DICPCG:  Solving for T, Initial residual = 0.711256, Final residual = 0.00365869, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 903
+
+DICPCG:  Solving for T, Initial residual = 0.711223, Final residual = 0.00365852, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 904
+
+DICPCG:  Solving for T, Initial residual = 0.711191, Final residual = 0.00365835, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 905
+
+DICPCG:  Solving for T, Initial residual = 0.711158, Final residual = 0.00365818, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 906
+
+DICPCG:  Solving for T, Initial residual = 0.711126, Final residual = 0.00365801, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 907
+
+DICPCG:  Solving for T, Initial residual = 0.711093, Final residual = 0.00365785, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 908
+
+DICPCG:  Solving for T, Initial residual = 0.711061, Final residual = 0.00365768, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 909
+
+DICPCG:  Solving for T, Initial residual = 0.711029, Final residual = 0.00365751, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 910
+
+DICPCG:  Solving for T, Initial residual = 0.710996, Final residual = 0.00365735, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 911
+
+DICPCG:  Solving for T, Initial residual = 0.710964, Final residual = 0.00365718, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 912
+
+DICPCG:  Solving for T, Initial residual = 0.710932, Final residual = 0.00365702, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 913
+
+DICPCG:  Solving for T, Initial residual = 0.7109, Final residual = 0.00365685, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 914
+
+DICPCG:  Solving for T, Initial residual = 0.710869, Final residual = 0.00365669, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 915
+
+DICPCG:  Solving for T, Initial residual = 0.710837, Final residual = 0.00365652, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 916
+
+DICPCG:  Solving for T, Initial residual = 0.710805, Final residual = 0.00365636, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 917
+
+DICPCG:  Solving for T, Initial residual = 0.710774, Final residual = 0.0036562, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 918
+
+DICPCG:  Solving for T, Initial residual = 0.710742, Final residual = 0.00365604, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 919
+
+DICPCG:  Solving for T, Initial residual = 0.710711, Final residual = 0.00365587, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 920
+
+DICPCG:  Solving for T, Initial residual = 0.71068, Final residual = 0.00365571, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 921
+
+DICPCG:  Solving for T, Initial residual = 0.710649, Final residual = 0.00365555, No Iterations 1
+ExecutionTime = 0.37 s  ClockTime = 1 s
+
+Time = 922
+
+DICPCG:  Solving for T, Initial residual = 0.710618, Final residual = 0.00365539, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 923
+
+DICPCG:  Solving for T, Initial residual = 0.710587, Final residual = 0.00365523, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 924
+
+DICPCG:  Solving for T, Initial residual = 0.710556, Final residual = 0.00365507, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 925
+
+DICPCG:  Solving for T, Initial residual = 0.710525, Final residual = 0.00365491, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 926
+
+DICPCG:  Solving for T, Initial residual = 0.710494, Final residual = 0.00365476, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 927
+
+DICPCG:  Solving for T, Initial residual = 0.710464, Final residual = 0.0036546, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 928
+
+DICPCG:  Solving for T, Initial residual = 0.710433, Final residual = 0.00365444, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 929
+
+DICPCG:  Solving for T, Initial residual = 0.710403, Final residual = 0.00365428, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 930
+
+DICPCG:  Solving for T, Initial residual = 0.710372, Final residual = 0.00365413, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 931
+
+DICPCG:  Solving for T, Initial residual = 0.710342, Final residual = 0.00365397, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 932
+
+DICPCG:  Solving for T, Initial residual = 0.710312, Final residual = 0.00365381, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 933
+
+DICPCG:  Solving for T, Initial residual = 0.710282, Final residual = 0.00365366, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 934
+
+DICPCG:  Solving for T, Initial residual = 0.710252, Final residual = 0.0036535, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 935
+
+DICPCG:  Solving for T, Initial residual = 0.710222, Final residual = 0.00365335, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 936
+
+DICPCG:  Solving for T, Initial residual = 0.710192, Final residual = 0.00365319, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 937
+
+DICPCG:  Solving for T, Initial residual = 0.710162, Final residual = 0.00365304, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 938
+
+DICPCG:  Solving for T, Initial residual = 0.710132, Final residual = 0.00365289, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 939
+
+DICPCG:  Solving for T, Initial residual = 0.710103, Final residual = 0.00365273, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 940
+
+DICPCG:  Solving for T, Initial residual = 0.710073, Final residual = 0.00365258, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 941
+
+DICPCG:  Solving for T, Initial residual = 0.710044, Final residual = 0.00365243, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 942
+
+DICPCG:  Solving for T, Initial residual = 0.710014, Final residual = 0.00365228, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 943
+
+DICPCG:  Solving for T, Initial residual = 0.709985, Final residual = 0.00365213, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 944
+
+DICPCG:  Solving for T, Initial residual = 0.709956, Final residual = 0.00365198, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 945
+
+DICPCG:  Solving for T, Initial residual = 0.709927, Final residual = 0.00365182, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 946
+
+DICPCG:  Solving for T, Initial residual = 0.709898, Final residual = 0.00365167, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 947
+
+DICPCG:  Solving for T, Initial residual = 0.709869, Final residual = 0.00365153, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 948
+
+DICPCG:  Solving for T, Initial residual = 0.70984, Final residual = 0.00365138, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 949
+
+DICPCG:  Solving for T, Initial residual = 0.709811, Final residual = 0.00365123, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 950
+
+DICPCG:  Solving for T, Initial residual = 0.709782, Final residual = 0.00365108, No Iterations 1
+ExecutionTime = 0.38 s  ClockTime = 1 s
+
+Time = 951
+
+DICPCG:  Solving for T, Initial residual = 0.709754, Final residual = 0.00365093, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 952
+
+DICPCG:  Solving for T, Initial residual = 0.709725, Final residual = 0.00365078, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 953
+
+DICPCG:  Solving for T, Initial residual = 0.709697, Final residual = 0.00365064, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 954
+
+DICPCG:  Solving for T, Initial residual = 0.709668, Final residual = 0.00365049, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 955
+
+DICPCG:  Solving for T, Initial residual = 0.70964, Final residual = 0.00365034, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 956
+
+DICPCG:  Solving for T, Initial residual = 0.709612, Final residual = 0.0036502, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 957
+
+DICPCG:  Solving for T, Initial residual = 0.709584, Final residual = 0.00365005, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 958
+
+DICPCG:  Solving for T, Initial residual = 0.709555, Final residual = 0.00364991, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 959
+
+DICPCG:  Solving for T, Initial residual = 0.709527, Final residual = 0.00364976, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 960
+
+DICPCG:  Solving for T, Initial residual = 0.709499, Final residual = 0.00364962, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 961
+
+DICPCG:  Solving for T, Initial residual = 0.709472, Final residual = 0.00364948, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 962
+
+DICPCG:  Solving for T, Initial residual = 0.709444, Final residual = 0.00364933, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 963
+
+DICPCG:  Solving for T, Initial residual = 0.709416, Final residual = 0.00364919, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 964
+
+DICPCG:  Solving for T, Initial residual = 0.709388, Final residual = 0.00364905, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 965
+
+DICPCG:  Solving for T, Initial residual = 0.709361, Final residual = 0.0036489, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 966
+
+DICPCG:  Solving for T, Initial residual = 0.709333, Final residual = 0.00364876, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 967
+
+DICPCG:  Solving for T, Initial residual = 0.709306, Final residual = 0.00364862, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 968
+
+DICPCG:  Solving for T, Initial residual = 0.709279, Final residual = 0.00364848, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 969
+
+DICPCG:  Solving for T, Initial residual = 0.709251, Final residual = 0.00364834, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 970
+
+DICPCG:  Solving for T, Initial residual = 0.709224, Final residual = 0.0036482, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 971
+
+DICPCG:  Solving for T, Initial residual = 0.709197, Final residual = 0.00364806, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 972
+
+DICPCG:  Solving for T, Initial residual = 0.70917, Final residual = 0.00364792, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 973
+
+DICPCG:  Solving for T, Initial residual = 0.709143, Final residual = 0.00364778, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 974
+
+DICPCG:  Solving for T, Initial residual = 0.709116, Final residual = 0.00364764, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 975
+
+DICPCG:  Solving for T, Initial residual = 0.70909, Final residual = 0.0036475, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 976
+
+DICPCG:  Solving for T, Initial residual = 0.709063, Final residual = 0.00364737, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 977
+
+DICPCG:  Solving for T, Initial residual = 0.709036, Final residual = 0.00364723, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 978
+
+DICPCG:  Solving for T, Initial residual = 0.70901, Final residual = 0.00364709, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 979
+
+DICPCG:  Solving for T, Initial residual = 0.708983, Final residual = 0.00364696, No Iterations 1
+ExecutionTime = 0.39 s  ClockTime = 1 s
+
+Time = 980
+
+DICPCG:  Solving for T, Initial residual = 0.708957, Final residual = 0.00364682, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 981
+
+DICPCG:  Solving for T, Initial residual = 0.708931, Final residual = 0.00364668, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 982
+
+DICPCG:  Solving for T, Initial residual = 0.708904, Final residual = 0.00364655, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 983
+
+DICPCG:  Solving for T, Initial residual = 0.708878, Final residual = 0.00364641, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 984
+
+DICPCG:  Solving for T, Initial residual = 0.708852, Final residual = 0.00364628, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 985
+
+DICPCG:  Solving for T, Initial residual = 0.708826, Final residual = 0.00364614, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 986
+
+DICPCG:  Solving for T, Initial residual = 0.7088, Final residual = 0.00364601, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 987
+
+DICPCG:  Solving for T, Initial residual = 0.708774, Final residual = 0.00364588, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 988
+
+DICPCG:  Solving for T, Initial residual = 0.708748, Final residual = 0.00364574, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 989
+
+DICPCG:  Solving for T, Initial residual = 0.708723, Final residual = 0.00364561, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 990
+
+DICPCG:  Solving for T, Initial residual = 0.708697, Final residual = 0.00364548, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 991
+
+DICPCG:  Solving for T, Initial residual = 0.708672, Final residual = 0.00364535, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 992
+
+DICPCG:  Solving for T, Initial residual = 0.708646, Final residual = 0.00364521, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 993
+
+DICPCG:  Solving for T, Initial residual = 0.708621, Final residual = 0.00364508, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 994
+
+DICPCG:  Solving for T, Initial residual = 0.708595, Final residual = 0.00364495, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 995
+
+DICPCG:  Solving for T, Initial residual = 0.70857, Final residual = 0.00364482, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 996
+
+DICPCG:  Solving for T, Initial residual = 0.708545, Final residual = 0.00364469, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 997
+
+DICPCG:  Solving for T, Initial residual = 0.70852, Final residual = 0.00364456, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 998
+
+DICPCG:  Solving for T, Initial residual = 0.708494, Final residual = 0.00364443, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 999
+
+DICPCG:  Solving for T, Initial residual = 0.708469, Final residual = 0.0036443, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1000
+
+DICPCG:  Solving for T, Initial residual = 0.708445, Final residual = 0.00364417, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1001
+
+DICPCG:  Solving for T, Initial residual = 0.70842, Final residual = 0.00364405, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1002
+
+DICPCG:  Solving for T, Initial residual = 0.708395, Final residual = 0.00364392, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1003
+
+DICPCG:  Solving for T, Initial residual = 0.70837, Final residual = 0.00364379, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1004
+
+DICPCG:  Solving for T, Initial residual = 0.708345, Final residual = 0.00364366, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1005
+
+DICPCG:  Solving for T, Initial residual = 0.708321, Final residual = 0.00364354, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1006
+
+DICPCG:  Solving for T, Initial residual = 0.708296, Final residual = 0.00364341, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1007
+
+DICPCG:  Solving for T, Initial residual = 0.708272, Final residual = 0.00364328, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1008
+
+DICPCG:  Solving for T, Initial residual = 0.708248, Final residual = 0.00364316, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1009
+
+DICPCG:  Solving for T, Initial residual = 0.708223, Final residual = 0.00364303, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1010
+
+DICPCG:  Solving for T, Initial residual = 0.708199, Final residual = 0.00364291, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1011
+
+DICPCG:  Solving for T, Initial residual = 0.708175, Final residual = 0.00364278, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1012
+
+DICPCG:  Solving for T, Initial residual = 0.708151, Final residual = 0.00364266, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1013
+
+DICPCG:  Solving for T, Initial residual = 0.708127, Final residual = 0.00364253, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1014
+
+DICPCG:  Solving for T, Initial residual = 0.708103, Final residual = 0.00364241, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1015
+
+DICPCG:  Solving for T, Initial residual = 0.708079, Final residual = 0.00364229, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1016
+
+DICPCG:  Solving for T, Initial residual = 0.708055, Final residual = 0.00364216, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1017
+
+DICPCG:  Solving for T, Initial residual = 0.708031, Final residual = 0.00364204, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1018
+
+DICPCG:  Solving for T, Initial residual = 0.708007, Final residual = 0.00364192, No Iterations 1
+ExecutionTime = 0.4 s  ClockTime = 1 s
+
+Time = 1019
+
+DICPCG:  Solving for T, Initial residual = 0.707984, Final residual = 0.0036418, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1020
+
+DICPCG:  Solving for T, Initial residual = 0.70796, Final residual = 0.00364167, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1021
+
+DICPCG:  Solving for T, Initial residual = 0.707937, Final residual = 0.00364155, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1022
+
+DICPCG:  Solving for T, Initial residual = 0.707913, Final residual = 0.00364143, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1023
+
+DICPCG:  Solving for T, Initial residual = 0.70789, Final residual = 0.00364131, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1024
+
+DICPCG:  Solving for T, Initial residual = 0.707866, Final residual = 0.00364119, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1025
+
+DICPCG:  Solving for T, Initial residual = 0.707843, Final residual = 0.00364107, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1026
+
+DICPCG:  Solving for T, Initial residual = 0.70782, Final residual = 0.00364095, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1027
+
+DICPCG:  Solving for T, Initial residual = 0.707797, Final residual = 0.00364083, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1028
+
+DICPCG:  Solving for T, Initial residual = 0.707774, Final residual = 0.00364071, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1029
+
+DICPCG:  Solving for T, Initial residual = 0.707751, Final residual = 0.00364059, No Iterations 1
+ExecutionTime = 0.41 s  ClockTime = 1 s
+
+Time = 1030
+
+DICPCG:  Solving for T, Initial residual = 0.707728, Final residual = 0.00364048, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1031
+
+DICPCG:  Solving for T, Initial residual = 0.707705, Final residual = 0.00364036, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1032
+
+DICPCG:  Solving for T, Initial residual = 0.707682, Final residual = 0.00364024, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1033
+
+DICPCG:  Solving for T, Initial residual = 0.707659, Final residual = 0.00364012, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1034
+
+DICPCG:  Solving for T, Initial residual = 0.707636, Final residual = 0.00364, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1035
+
+DICPCG:  Solving for T, Initial residual = 0.707614, Final residual = 0.00363989, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1036
+
+DICPCG:  Solving for T, Initial residual = 0.707591, Final residual = 0.00363977, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1037
+
+DICPCG:  Solving for T, Initial residual = 0.707569, Final residual = 0.00363965, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1038
+
+DICPCG:  Solving for T, Initial residual = 0.707546, Final residual = 0.00363954, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1039
+
+DICPCG:  Solving for T, Initial residual = 0.707524, Final residual = 0.00363942, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1040
+
+DICPCG:  Solving for T, Initial residual = 0.707501, Final residual = 0.00363931, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1041
+
+DICPCG:  Solving for T, Initial residual = 0.707479, Final residual = 0.00363919, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1042
+
+DICPCG:  Solving for T, Initial residual = 0.707457, Final residual = 0.00363908, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1043
+
+DICPCG:  Solving for T, Initial residual = 0.707434, Final residual = 0.00363896, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1044
+
+DICPCG:  Solving for T, Initial residual = 0.707412, Final residual = 0.00363885, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1045
+
+DICPCG:  Solving for T, Initial residual = 0.70739, Final residual = 0.00363873, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1046
+
+DICPCG:  Solving for T, Initial residual = 0.707368, Final residual = 0.00363862, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1047
+
+DICPCG:  Solving for T, Initial residual = 0.707346, Final residual = 0.0036385, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1048
+
+DICPCG:  Solving for T, Initial residual = 0.707324, Final residual = 0.00363839, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1049
+
+DICPCG:  Solving for T, Initial residual = 0.707302, Final residual = 0.00363828, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1050
+
+DICPCG:  Solving for T, Initial residual = 0.70728, Final residual = 0.00363817, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1051
+
+DICPCG:  Solving for T, Initial residual = 0.707259, Final residual = 0.00363805, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1052
+
+DICPCG:  Solving for T, Initial residual = 0.707237, Final residual = 0.00363794, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1053
+
+DICPCG:  Solving for T, Initial residual = 0.707215, Final residual = 0.00363783, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1054
+
+DICPCG:  Solving for T, Initial residual = 0.707194, Final residual = 0.00363772, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1055
+
+DICPCG:  Solving for T, Initial residual = 0.707172, Final residual = 0.00363761, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1056
+
+DICPCG:  Solving for T, Initial residual = 0.707151, Final residual = 0.0036375, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1057
+
+DICPCG:  Solving for T, Initial residual = 0.707129, Final residual = 0.00363739, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1058
+
+DICPCG:  Solving for T, Initial residual = 0.707108, Final residual = 0.00363728, No Iterations 1
+ExecutionTime = 0.42 s  ClockTime = 1 s
+
+Time = 1059
+
+DICPCG:  Solving for T, Initial residual = 0.707087, Final residual = 0.00363717, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1060
+
+DICPCG:  Solving for T, Initial residual = 0.707066, Final residual = 0.00363706, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1061
+
+DICPCG:  Solving for T, Initial residual = 0.707044, Final residual = 0.00363695, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1062
+
+DICPCG:  Solving for T, Initial residual = 0.707023, Final residual = 0.00363684, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1063
+
+DICPCG:  Solving for T, Initial residual = 0.707002, Final residual = 0.00363673, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1064
+
+DICPCG:  Solving for T, Initial residual = 0.706981, Final residual = 0.00363662, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1065
+
+DICPCG:  Solving for T, Initial residual = 0.70696, Final residual = 0.00363651, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1066
+
+DICPCG:  Solving for T, Initial residual = 0.706939, Final residual = 0.00363641, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1067
+
+DICPCG:  Solving for T, Initial residual = 0.706919, Final residual = 0.0036363, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1068
+
+DICPCG:  Solving for T, Initial residual = 0.706898, Final residual = 0.00363619, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1069
+
+DICPCG:  Solving for T, Initial residual = 0.706877, Final residual = 0.00363608, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1070
+
+DICPCG:  Solving for T, Initial residual = 0.706856, Final residual = 0.00363598, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1071
+
+DICPCG:  Solving for T, Initial residual = 0.706836, Final residual = 0.00363587, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1072
+
+DICPCG:  Solving for T, Initial residual = 0.706815, Final residual = 0.00363576, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1073
+
+DICPCG:  Solving for T, Initial residual = 0.706794, Final residual = 0.00363566, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1074
+
+DICPCG:  Solving for T, Initial residual = 0.706774, Final residual = 0.00363555, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1075
+
+DICPCG:  Solving for T, Initial residual = 0.706754, Final residual = 0.00363545, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1076
+
+DICPCG:  Solving for T, Initial residual = 0.706733, Final residual = 0.00363534, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1077
+
+DICPCG:  Solving for T, Initial residual = 0.706713, Final residual = 0.00363524, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1078
+
+DICPCG:  Solving for T, Initial residual = 0.706693, Final residual = 0.00363513, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1079
+
+DICPCG:  Solving for T, Initial residual = 0.706672, Final residual = 0.00363503, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1080
+
+DICPCG:  Solving for T, Initial residual = 0.706652, Final residual = 0.00363492, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1081
+
+DICPCG:  Solving for T, Initial residual = 0.706632, Final residual = 0.00363482, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1082
+
+DICPCG:  Solving for T, Initial residual = 0.706612, Final residual = 0.00363472, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1083
+
+DICPCG:  Solving for T, Initial residual = 0.706592, Final residual = 0.00363461, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1084
+
+DICPCG:  Solving for T, Initial residual = 0.706572, Final residual = 0.00363451, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1085
+
+DICPCG:  Solving for T, Initial residual = 0.706552, Final residual = 0.00363441, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1086
+
+DICPCG:  Solving for T, Initial residual = 0.706532, Final residual = 0.0036343, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1087
+
+DICPCG:  Solving for T, Initial residual = 0.706513, Final residual = 0.0036342, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1088
+
+DICPCG:  Solving for T, Initial residual = 0.706493, Final residual = 0.0036341, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1089
+
+DICPCG:  Solving for T, Initial residual = 0.706473, Final residual = 0.003634, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1090
+
+DICPCG:  Solving for T, Initial residual = 0.706453, Final residual = 0.0036339, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1091
+
+DICPCG:  Solving for T, Initial residual = 0.706434, Final residual = 0.0036338, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1092
+
+DICPCG:  Solving for T, Initial residual = 0.706414, Final residual = 0.0036337, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1093
+
+DICPCG:  Solving for T, Initial residual = 0.706395, Final residual = 0.0036336, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1094
+
+DICPCG:  Solving for T, Initial residual = 0.706375, Final residual = 0.0036335, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1095
+
+DICPCG:  Solving for T, Initial residual = 0.706356, Final residual = 0.0036334, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1096
+
+DICPCG:  Solving for T, Initial residual = 0.706337, Final residual = 0.0036333, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1097
+
+DICPCG:  Solving for T, Initial residual = 0.706317, Final residual = 0.0036332, No Iterations 1
+ExecutionTime = 0.43 s  ClockTime = 1 s
+
+Time = 1098
+
+DICPCG:  Solving for T, Initial residual = 0.706298, Final residual = 0.0036331, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1099
+
+DICPCG:  Solving for T, Initial residual = 0.706279, Final residual = 0.003633, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1100
+
+DICPCG:  Solving for T, Initial residual = 0.70626, Final residual = 0.0036329, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1101
+
+DICPCG:  Solving for T, Initial residual = 0.706241, Final residual = 0.0036328, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1102
+
+DICPCG:  Solving for T, Initial residual = 0.706222, Final residual = 0.0036327, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1103
+
+DICPCG:  Solving for T, Initial residual = 0.706203, Final residual = 0.00363261, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1104
+
+DICPCG:  Solving for T, Initial residual = 0.706184, Final residual = 0.00363251, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1105
+
+DICPCG:  Solving for T, Initial residual = 0.706165, Final residual = 0.00363241, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1106
+
+DICPCG:  Solving for T, Initial residual = 0.706146, Final residual = 0.00363231, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1107
+
+DICPCG:  Solving for T, Initial residual = 0.706128, Final residual = 0.00363222, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1108
+
+DICPCG:  Solving for T, Initial residual = 0.706109, Final residual = 0.00363212, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1109
+
+DICPCG:  Solving for T, Initial residual = 0.70609, Final residual = 0.00363202, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1110
+
+DICPCG:  Solving for T, Initial residual = 0.706072, Final residual = 0.00363193, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1111
+
+DICPCG:  Solving for T, Initial residual = 0.706053, Final residual = 0.00363183, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1112
+
+DICPCG:  Solving for T, Initial residual = 0.706035, Final residual = 0.00363174, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1113
+
+DICPCG:  Solving for T, Initial residual = 0.706016, Final residual = 0.00363164, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1114
+
+DICPCG:  Solving for T, Initial residual = 0.705998, Final residual = 0.00363155, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1115
+
+DICPCG:  Solving for T, Initial residual = 0.705979, Final residual = 0.00363145, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1116
+
+DICPCG:  Solving for T, Initial residual = 0.705961, Final residual = 0.00363136, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1117
+
+DICPCG:  Solving for T, Initial residual = 0.705943, Final residual = 0.00363126, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1118
+
+DICPCG:  Solving for T, Initial residual = 0.705924, Final residual = 0.00363117, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1119
+
+DICPCG:  Solving for T, Initial residual = 0.705906, Final residual = 0.00363107, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1120
+
+DICPCG:  Solving for T, Initial residual = 0.705888, Final residual = 0.00363098, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1121
+
+DICPCG:  Solving for T, Initial residual = 0.70587, Final residual = 0.00363089, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1122
+
+DICPCG:  Solving for T, Initial residual = 0.705852, Final residual = 0.00363079, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1123
+
+DICPCG:  Solving for T, Initial residual = 0.705834, Final residual = 0.0036307, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1124
+
+DICPCG:  Solving for T, Initial residual = 0.705816, Final residual = 0.00363061, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1125
+
+DICPCG:  Solving for T, Initial residual = 0.705798, Final residual = 0.00363051, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1126
+
+DICPCG:  Solving for T, Initial residual = 0.70578, Final residual = 0.00363042, No Iterations 1
+ExecutionTime = 0.44 s  ClockTime = 1 s
+
+Time = 1127
+
+DICPCG:  Solving for T, Initial residual = 0.705762, Final residual = 0.00363033, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1128
+
+DICPCG:  Solving for T, Initial residual = 0.705744, Final residual = 0.00363024, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1129
+
+DICPCG:  Solving for T, Initial residual = 0.705727, Final residual = 0.00363015, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1130
+
+DICPCG:  Solving for T, Initial residual = 0.705709, Final residual = 0.00363006, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1131
+
+DICPCG:  Solving for T, Initial residual = 0.705691, Final residual = 0.00362996, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1132
+
+DICPCG:  Solving for T, Initial residual = 0.705674, Final residual = 0.00362987, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1133
+
+DICPCG:  Solving for T, Initial residual = 0.705656, Final residual = 0.00362978, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1134
+
+DICPCG:  Solving for T, Initial residual = 0.705639, Final residual = 0.00362969, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1135
+
+DICPCG:  Solving for T, Initial residual = 0.705621, Final residual = 0.0036296, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1136
+
+DICPCG:  Solving for T, Initial residual = 0.705604, Final residual = 0.00362951, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1137
+
+DICPCG:  Solving for T, Initial residual = 0.705586, Final residual = 0.00362942, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1138
+
+DICPCG:  Solving for T, Initial residual = 0.705569, Final residual = 0.00362933, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1139
+
+DICPCG:  Solving for T, Initial residual = 0.705552, Final residual = 0.00362924, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1140
+
+DICPCG:  Solving for T, Initial residual = 0.705534, Final residual = 0.00362916, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1141
+
+DICPCG:  Solving for T, Initial residual = 0.705517, Final residual = 0.00362907, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1142
+
+DICPCG:  Solving for T, Initial residual = 0.7055, Final residual = 0.00362898, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1143
+
+DICPCG:  Solving for T, Initial residual = 0.705483, Final residual = 0.00362889, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1144
+
+DICPCG:  Solving for T, Initial residual = 0.705466, Final residual = 0.0036288, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1145
+
+DICPCG:  Solving for T, Initial residual = 0.705449, Final residual = 0.00362871, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1146
+
+DICPCG:  Solving for T, Initial residual = 0.705432, Final residual = 0.00362863, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1147
+
+DICPCG:  Solving for T, Initial residual = 0.705415, Final residual = 0.00362854, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1148
+
+DICPCG:  Solving for T, Initial residual = 0.705398, Final residual = 0.00362845, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1149
+
+DICPCG:  Solving for T, Initial residual = 0.705381, Final residual = 0.00362837, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1150
+
+DICPCG:  Solving for T, Initial residual = 0.705365, Final residual = 0.00362828, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1151
+
+DICPCG:  Solving for T, Initial residual = 0.705348, Final residual = 0.00362819, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1152
+
+DICPCG:  Solving for T, Initial residual = 0.705331, Final residual = 0.00362811, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1153
+
+DICPCG:  Solving for T, Initial residual = 0.705314, Final residual = 0.00362802, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1154
+
+DICPCG:  Solving for T, Initial residual = 0.705298, Final residual = 0.00362793, No Iterations 1
+ExecutionTime = 0.45 s  ClockTime = 1 s
+
+Time = 1155
+
+DICPCG:  Solving for T, Initial residual = 0.705281, Final residual = 0.00362785, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1156
+
+DICPCG:  Solving for T, Initial residual = 0.705264, Final residual = 0.00362776, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1157
+
+DICPCG:  Solving for T, Initial residual = 0.705248, Final residual = 0.00362768, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1158
+
+DICPCG:  Solving for T, Initial residual = 0.705231, Final residual = 0.00362759, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1159
+
+DICPCG:  Solving for T, Initial residual = 0.705215, Final residual = 0.00362751, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1160
+
+DICPCG:  Solving for T, Initial residual = 0.705199, Final residual = 0.00362742, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1161
+
+DICPCG:  Solving for T, Initial residual = 0.705182, Final residual = 0.00362734, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1162
+
+DICPCG:  Solving for T, Initial residual = 0.705166, Final residual = 0.00362725, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1163
+
+DICPCG:  Solving for T, Initial residual = 0.705149, Final residual = 0.00362717, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1164
+
+DICPCG:  Solving for T, Initial residual = 0.705133, Final residual = 0.00362708, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1165
+
+DICPCG:  Solving for T, Initial residual = 0.705117, Final residual = 0.003627, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1166
+
+DICPCG:  Solving for T, Initial residual = 0.705101, Final residual = 0.00362692, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1167
+
+DICPCG:  Solving for T, Initial residual = 0.705084, Final residual = 0.00362683, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1168
+
+DICPCG:  Solving for T, Initial residual = 0.705068, Final residual = 0.00362675, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1169
+
+DICPCG:  Solving for T, Initial residual = 0.705052, Final residual = 0.00362667, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1170
+
+DICPCG:  Solving for T, Initial residual = 0.705036, Final residual = 0.00362658, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1171
+
+DICPCG:  Solving for T, Initial residual = 0.70502, Final residual = 0.0036265, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1172
+
+DICPCG:  Solving for T, Initial residual = 0.705004, Final residual = 0.00362642, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1173
+
+DICPCG:  Solving for T, Initial residual = 0.704988, Final residual = 0.00362634, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1174
+
+DICPCG:  Solving for T, Initial residual = 0.704972, Final residual = 0.00362626, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1175
+
+DICPCG:  Solving for T, Initial residual = 0.704957, Final residual = 0.00362617, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1176
+
+DICPCG:  Solving for T, Initial residual = 0.704941, Final residual = 0.00362609, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1177
+
+DICPCG:  Solving for T, Initial residual = 0.704925, Final residual = 0.00362601, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1178
+
+DICPCG:  Solving for T, Initial residual = 0.704909, Final residual = 0.00362593, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1179
+
+DICPCG:  Solving for T, Initial residual = 0.704894, Final residual = 0.00362585, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1180
+
+DICPCG:  Solving for T, Initial residual = 0.704878, Final residual = 0.00362577, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1181
+
+DICPCG:  Solving for T, Initial residual = 0.704862, Final residual = 0.00362569, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1182
+
+DICPCG:  Solving for T, Initial residual = 0.704847, Final residual = 0.00362561, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1183
+
+DICPCG:  Solving for T, Initial residual = 0.704831, Final residual = 0.00362553, No Iterations 1
+ExecutionTime = 0.46 s  ClockTime = 1 s
+
+Time = 1184
+
+DICPCG:  Solving for T, Initial residual = 0.704816, Final residual = 0.00362545, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1185
+
+DICPCG:  Solving for T, Initial residual = 0.7048, Final residual = 0.00362537, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1186
+
+DICPCG:  Solving for T, Initial residual = 0.704785, Final residual = 0.00362529, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1187
+
+DICPCG:  Solving for T, Initial residual = 0.70477, Final residual = 0.00362521, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1188
+
+DICPCG:  Solving for T, Initial residual = 0.704754, Final residual = 0.00362513, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1189
+
+DICPCG:  Solving for T, Initial residual = 0.704739, Final residual = 0.00362505, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1190
+
+DICPCG:  Solving for T, Initial residual = 0.704724, Final residual = 0.00362497, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1191
+
+DICPCG:  Solving for T, Initial residual = 0.704708, Final residual = 0.00362489, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1192
+
+DICPCG:  Solving for T, Initial residual = 0.704693, Final residual = 0.00362482, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1193
+
+DICPCG:  Solving for T, Initial residual = 0.704678, Final residual = 0.00362474, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1194
+
+DICPCG:  Solving for T, Initial residual = 0.704663, Final residual = 0.00362466, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1195
+
+DICPCG:  Solving for T, Initial residual = 0.704648, Final residual = 0.00362458, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1196
+
+DICPCG:  Solving for T, Initial residual = 0.704633, Final residual = 0.0036245, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1197
+
+DICPCG:  Solving for T, Initial residual = 0.704618, Final residual = 0.00362443, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1198
+
+DICPCG:  Solving for T, Initial residual = 0.704603, Final residual = 0.00362435, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1199
+
+DICPCG:  Solving for T, Initial residual = 0.704588, Final residual = 0.00362427, No Iterations 1
+ExecutionTime = 0.47 s  ClockTime = 1 s
+
+Time = 1200
+
+DICPCG:  Solving for T, Initial residual = 0.704573, Final residual = 0.00362419, No Iterations 1
+ExecutionTime = 0.48 s  ClockTime = 1 s
+
+End
+

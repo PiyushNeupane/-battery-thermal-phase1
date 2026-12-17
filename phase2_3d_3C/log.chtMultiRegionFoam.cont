@@ -1,0 +1,3915 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : chtMultiRegionFoam
+Date   : Dec 17 2026
+Time   : 17:36:33
+Host   : DESKTOP-ON5BKVJ
+PID    : 1164
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_3d_3C
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create solid mesh for region battery_cells for time = 1050
+
+Create solid mesh for region tab_pos for time = 1050
+
+Create solid mesh for region tab_neg for time = 1050
+
+*** Reading solid mesh thermophysical properties for region battery_cells
+
+    Adding to thermos
+
+Selecting thermodynamics package 
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to radiations
+
+Selecting radiationModel none
+    Adding fvOptions
+
+Creating finite volume options from "constant/fvOptions"
+
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: energySource
+    - selecting all cells
+    - selected 105982 cell(s) with volume 0.0011664
+*** Reading solid mesh thermophysical properties for region tab_pos
+
+    Adding to thermos
+
+Selecting thermodynamics package 
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to radiations
+
+Selecting radiationModel none
+    Adding fvOptions
+
+Creating finite volume options from "constant/fvOptions"
+
+*** Reading solid mesh thermophysical properties for region tab_neg
+
+    Adding to thermos
+
+Selecting thermodynamics package 
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to radiations
+
+Selecting radiationModel none
+    Adding fvOptions
+
+Creating finite volume options from "constant/fvOptions"
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1055
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38864908, Final residual = 0.0027031232, No Iterations 6
+Min/max T:334.8833 337.89045
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12460776, Final residual = 0.0011712484, No Iterations 29
+Min/max T:335.60257 335.70827
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14200737, Final residual = 0.0013401831, No Iterations 29
+Min/max T:334.8835 334.9992
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0047332677, Final residual = 4.1049284e-05, No Iterations 8
+Min/max T:334.99614 337.88616
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90901597, Final residual = 0.0074564317, No Iterations 26
+Min/max T:335.70372 335.80856
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92846859, Final residual = 0.0070094099, No Iterations 29
+Min/max T:334.99656 335.1439
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010709316, Final residual = 5.4307325e-06, No Iterations 8
+Min/max T:335.00166 337.88596
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41452807, Final residual = 0.003366378, No Iterations 25
+Min/max T:335.71924 335.80947
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49309805, Final residual = 0.0046359189, No Iterations 7
+Min/max T:335.00172 335.1444
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023897957, Final residual = 2.2301406e-06, No Iterations 7
+Min/max T:335.02678 337.88565
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36564512, Final residual = 0.0031633101, No Iterations 26
+Min/max T:335.75404 335.80173
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011519, Final residual = 0.0047178971, No Iterations 29
+Min/max T:335.02468 335.10585
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.0873434e-05, Final residual = 5.3142334e-07, No Iterations 9
+Min/max T:335.02544 337.88564
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32715591, Final residual = 0.0027162049, No Iterations 26
+Min/max T:335.76 335.7831
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742292, Final residual = 0.0021787949, No Iterations 28
+Min/max T:335.02539 335.06527
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.3218716e-05, Final residual = 4.0428047e-07, No Iterations 8
+Min/max T:335.0422 337.88563
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25979632, Final residual = 0.0020950218, No Iterations 28
+Min/max T:335.7613 335.78483
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620411, Final residual = 0.0043518872, No Iterations 7
+Min/max T:335.04221 335.07372
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7857916e-05, Final residual = 1.4729628e-07, No Iterations 8
+Min/max T:335.05531 337.88562
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15594302, Final residual = 0.0012144297, No Iterations 28
+Min/max T:335.76205 335.78556
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849972, Final residual = 0.0027685009, No Iterations 30
+Min/max T:335.04713 335.07435
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.8391573e-06, Final residual = 7.0748373e-08, No Iterations 9
+Min/max T:335.05872 337.88562
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093804596, Final residual = 0.00089672214, No Iterations 28
+Min/max T:335.76243 335.78638
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550422, Final residual = 0.0014405934, No Iterations 9
+Min/max T:335.04718 335.0701
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 5.0220653e-06, Final residual = 6.1548257e-08, No Iterations 7
+Min/max T:335.05897 337.88562
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047794085, Final residual = 0.00045610122, No Iterations 27
+Min/max T:335.7626 335.78608
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532581, Final residual = 0.001319105, No Iterations 29
+Min/max T:335.04778 335.06433
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.9341125e-06, Final residual = 7.6606702e-08, No Iterations 7
+Min/max T:335.05947 337.88562
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026696269, Final residual = 8.7812219e-08, No Iterations 51
+Min/max T:335.7627 335.78625
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468069, Final residual = 8.8906356e-08, No Iterations 53
+Min/max T:335.04804 335.0645
+ExecutionTime = 1.14 s  ClockTime = 1 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1060
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38809149, Final residual = 0.0026993419, No Iterations 6
+Min/max T:335.06052 338.07
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443823, Final residual = 0.0011649276, No Iterations 29
+Min/max T:335.78018 335.88588
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175017, Final residual = 0.0013362042, No Iterations 29
+Min/max T:335.06072 335.17643
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0047220637, Final residual = 4.0951545e-05, No Iterations 8
+Min/max T:335.17336 338.06571
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900288, Final residual = 0.0074560769, No Iterations 26
+Min/max T:335.88133 335.98618
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845747, Final residual = 0.0070086498, No Iterations 29
+Min/max T:335.17379 335.32114
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010683746, Final residual = 5.4177151e-06, No Iterations 8
+Min/max T:335.17889 338.06552
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453018, Final residual = 0.0033499744, No Iterations 25
+Min/max T:335.89685 335.98708
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49309868, Final residual = 0.0046357746, No Iterations 7
+Min/max T:335.17894 335.32163
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023840702, Final residual = 2.2246568e-06, No Iterations 7
+Min/max T:335.204 338.06521
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566281, Final residual = 0.0031561484, No Iterations 26
+Min/max T:335.93165 335.97935
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011383, Final residual = 0.0047179334, No Iterations 29
+Min/max T:335.2019 335.28308
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.0656593e-05, Final residual = 5.3016996e-07, No Iterations 9
+Min/max T:335.20266 338.06519
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713245, Final residual = 0.0027098015, No Iterations 26
+Min/max T:335.93761 335.96071
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742528, Final residual = 0.0021786983, No Iterations 28
+Min/max T:335.20262 335.2425
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.3117123e-05, Final residual = 4.0333002e-07, No Iterations 8
+Min/max T:335.21942 338.06518
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984904, Final residual = 0.0021022599, No Iterations 28
+Min/max T:335.93892 335.96245
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620229, Final residual = 0.0043518907, No Iterations 7
+Min/max T:335.21943 335.25095
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7815683e-05, Final residual = 1.4694844e-07, No Iterations 8
+Min/max T:335.23254 338.06518
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591807, Final residual = 0.0012176455, No Iterations 28
+Min/max T:335.93966 335.96318
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27850057, Final residual = 0.0027684911, No Iterations 30
+Min/max T:335.22435 335.25158
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.8159844e-06, Final residual = 7.0579605e-08, No Iterations 9
+Min/max T:335.23595 338.06518
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093821518, Final residual = 0.00089866125, No Iterations 28
+Min/max T:335.94004 335.96399
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550564, Final residual = 0.0014405888, No Iterations 9
+Min/max T:335.22441 335.24732
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 5.0100859e-06, Final residual = 6.1401852e-08, No Iterations 7
+Min/max T:335.2362 338.06518
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790867, Final residual = 0.00045527611, No Iterations 27
+Min/max T:335.94021 335.96369
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532651, Final residual = 0.0013190664, No Iterations 29
+Min/max T:335.22501 335.24155
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.9272314e-06, Final residual = 7.642547e-08, No Iterations 7
+Min/max T:335.2367 338.06518
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700703, Final residual = 8.7832999e-08, No Iterations 51
+Min/max T:335.94031 335.96386
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.07346898, Final residual = 8.8904757e-08, No Iterations 53
+Min/max T:335.22527 335.24173
+ExecutionTime = 1.69 s  ClockTime = 2 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1065
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.3875367, Final residual = 0.002695578, No Iterations 6
+Min/max T:335.23775 338.24956
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443902, Final residual = 0.0011649898, No Iterations 29
+Min/max T:335.95779 336.0635
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175058, Final residual = 0.0013361714, No Iterations 29
+Min/max T:335.23794 335.35366
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0047109407, Final residual = 4.085529e-05, No Iterations 8
+Min/max T:335.3506 338.24527
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900258, Final residual = 0.0074560862, No Iterations 26
+Min/max T:336.05895 336.1638
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845741, Final residual = 0.0070086464, No Iterations 29
+Min/max T:335.35102 335.49838
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010658374, Final residual = 5.4048602e-06, No Iterations 8
+Min/max T:335.35612 338.24507
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453063, Final residual = 0.0033502189, No Iterations 25
+Min/max T:336.07446 336.1647
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4930992, Final residual = 0.0046357765, No Iterations 7
+Min/max T:335.35617 335.49887
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023784018, Final residual = 2.2193646e-06, No Iterations 7
+Min/max T:335.38124 338.24476
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566264, Final residual = 0.0031562338, No Iterations 26
+Min/max T:336.10926 336.15697
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011364, Final residual = 0.0047179331, No Iterations 29
+Min/max T:335.37914 335.46032
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.0441303e-05, Final residual = 5.2891243e-07, No Iterations 9
+Min/max T:335.3799 338.24475
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713269, Final residual = 0.0027099801, No Iterations 26
+Min/max T:336.11523 336.13833
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742517, Final residual = 0.0021786998, No Iterations 28
+Min/max T:335.37985 335.41973
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.3014752e-05, Final residual = 4.0237264e-07, No Iterations 8
+Min/max T:335.39666 338.24473
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984815, Final residual = 0.002102274, No Iterations 28
+Min/max T:336.11653 336.14007
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620209, Final residual = 0.0043518898, No Iterations 7
+Min/max T:335.39667 335.42819
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7773374e-05, Final residual = 1.4659906e-07, No Iterations 8
+Min/max T:335.40978 338.24473
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591809, Final residual = 0.0012176613, No Iterations 28
+Min/max T:336.11727 336.1408
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27850044, Final residual = 0.0027684894, No Iterations 30
+Min/max T:335.40159 335.42882
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.7926808e-06, Final residual = 7.0412173e-08, No Iterations 9
+Min/max T:335.41319 338.24473
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093821097, Final residual = 0.00089866826, No Iterations 28
+Min/max T:336.11765 336.1416
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550557, Final residual = 0.0014405874, No Iterations 9
+Min/max T:335.40164 335.42456
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9981929e-06, Final residual = 6.1255776e-08, No Iterations 7
+Min/max T:335.41343 338.24473
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790908, Final residual = 0.00045532651, No Iterations 27
+Min/max T:336.11783 336.14131
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1553264, Final residual = 0.0013190654, No Iterations 29
+Min/max T:335.40225 335.41879
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.920284e-06, Final residual = 7.6244252e-08, No Iterations 7
+Min/max T:335.41393 338.24473
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700605, Final residual = 8.7833988e-08, No Iterations 51
+Min/max T:336.11793 336.14148
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468982, Final residual = 8.8904805e-08, No Iterations 53
+Min/max T:335.4025 335.41897
+ExecutionTime = 2.24 s  ClockTime = 2 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1070
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38698479, Final residual = 0.0026918329, No Iterations 6
+Min/max T:335.41498 338.42911
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443883, Final residual = 0.0011649808, No Iterations 29
+Min/max T:336.13541 336.24112
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175052, Final residual = 0.0013361694, No Iterations 29
+Min/max T:335.41518 335.5309
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046998965, Final residual = 4.0759703e-05, No Iterations 8
+Min/max T:335.52784 338.42482
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900224, Final residual = 0.0074560789, No Iterations 26
+Min/max T:336.23657 336.34142
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845737, Final residual = 0.0070086453, No Iterations 29
+Min/max T:335.52826 335.67563
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010633179, Final residual = 5.3920948e-06, No Iterations 8
+Min/max T:335.53336 338.42462
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453105, Final residual = 0.0033502003, No Iterations 25
+Min/max T:336.25209 336.34233
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49309971, Final residual = 0.004635779, No Iterations 7
+Min/max T:335.53342 335.67612
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0002372772, Final residual = 2.2141067e-06, No Iterations 7
+Min/max T:335.55848 338.42431
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566265, Final residual = 0.0031562301, No Iterations 26
+Min/max T:336.28689 336.33459
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011346, Final residual = 0.0047179325, No Iterations 29
+Min/max T:335.55638 335.63757
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.0227467e-05, Final residual = 5.2766359e-07, No Iterations 9
+Min/max T:335.55714 338.4243
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713264, Final residual = 0.0027099682, No Iterations 26
+Min/max T:336.29285 336.31596
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742505, Final residual = 0.0021787017, No Iterations 28
+Min/max T:335.5571 335.59698
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2913087e-05, Final residual = 4.0142189e-07, No Iterations 8
+Min/max T:335.57391 338.42428
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984796, Final residual = 0.0021022709, No Iterations 28
+Min/max T:336.29416 336.31769
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4562019, Final residual = 0.0043518887, No Iterations 7
+Min/max T:335.57391 335.60544
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7731355e-05, Final residual = 1.4625207e-07, No Iterations 8
+Min/max T:335.58702 338.42428
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591772, Final residual = 0.0012176575, No Iterations 28
+Min/max T:336.2949 336.31842
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27850029, Final residual = 0.0027684881, No Iterations 30
+Min/max T:335.57884 335.60607
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.7695359e-06, Final residual = 7.0245856e-08, No Iterations 9
+Min/max T:335.59043 338.42428
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093820893, Final residual = 0.00089866587, No Iterations 28
+Min/max T:336.29528 336.31923
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550549, Final residual = 0.0014405859, No Iterations 9
+Min/max T:335.57889 335.60181
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9863794e-06, Final residual = 6.11107e-08, No Iterations 7
+Min/max T:335.59068 338.42428
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790839, Final residual = 0.00045532246, No Iterations 27
+Min/max T:336.29545 336.31894
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532629, Final residual = 0.0013190649, No Iterations 29
+Min/max T:335.57949 335.59604
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.9133844e-06, Final residual = 7.6064255e-08, No Iterations 7
+Min/max T:335.59118 338.42428
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700574, Final residual = 8.7833942e-08, No Iterations 51
+Min/max T:336.29555 336.31911
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468981, Final residual = 8.8904865e-08, No Iterations 53
+Min/max T:335.57975 335.59621
+ExecutionTime = 2.8 s  ClockTime = 3 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1075
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38643569, Final residual = 0.0026881062, No Iterations 6
+Min/max T:335.59223 338.60866
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443865, Final residual = 0.0011649757, No Iterations 29
+Min/max T:336.31304 336.41875
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175046, Final residual = 0.0013361679, No Iterations 29
+Min/max T:335.59243 335.70816
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046889292, Final residual = 4.0664776e-05, No Iterations 8
+Min/max T:335.70509 338.60437
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.9090019, Final residual = 0.0074560726, No Iterations 26
+Min/max T:336.4142 336.51906
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845733, Final residual = 0.0070086444, No Iterations 29
+Min/max T:335.70552 335.85289
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.001060815, Final residual = 5.3794128e-06, No Iterations 8
+Min/max T:335.71062 338.60418
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453148, Final residual = 0.0033501993, No Iterations 25
+Min/max T:336.42972 336.51996
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310021, Final residual = 0.0046357815, No Iterations 7
+Min/max T:335.71067 335.85338
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023671788, Final residual = 2.2088831e-06, No Iterations 7
+Min/max T:335.73574 338.60387
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566264, Final residual = 0.0031562322, No Iterations 26
+Min/max T:336.46452 336.51222
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011327, Final residual = 0.0047179319, No Iterations 29
+Min/max T:335.73363 335.81483
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.0015013e-05, Final residual = 5.2642277e-07, No Iterations 9
+Min/max T:335.7344 338.60385
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.3271326, Final residual = 0.0027099691, No Iterations 26
+Min/max T:336.47048 336.49359
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742492, Final residual = 0.0021787037, No Iterations 28
+Min/max T:335.73435 335.77424
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2812075e-05, Final residual = 4.0047724e-07, No Iterations 8
+Min/max T:335.75116 338.60384
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984771, Final residual = 0.0021022689, No Iterations 28
+Min/max T:336.47179 336.49533
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620171, Final residual = 0.0043518875, No Iterations 7
+Min/max T:335.75117 335.78269
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7689606e-05, Final residual = 1.4590733e-07, No Iterations 8
+Min/max T:335.76428 338.60383
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591738, Final residual = 0.0012176549, No Iterations 28
+Min/max T:336.47253 336.49606
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27850015, Final residual = 0.0027684868, No Iterations 30
+Min/max T:335.75609 335.78332
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.7465397e-06, Final residual = 7.0080609e-08, No Iterations 9
+Min/max T:335.76769 338.60383
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093820673, Final residual = 0.0008986641, No Iterations 28
+Min/max T:336.47291 336.49686
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550541, Final residual = 0.0014405844, No Iterations 9
+Min/max T:335.75614 335.77906
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.974642e-06, Final residual = 6.0966564e-08, No Iterations 7
+Min/max T:335.76794 338.60383
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790774, Final residual = 0.00045532198, No Iterations 27
+Min/max T:336.47308 336.49657
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532618, Final residual = 0.0013190644, No Iterations 29
+Min/max T:335.75675 335.77329
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.9065291e-06, Final residual = 7.5885412e-08, No Iterations 7
+Min/max T:335.76844 338.60383
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700536, Final residual = 8.7833922e-08, No Iterations 51
+Min/max T:336.47318 336.49674
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.07346898, Final residual = 8.8904925e-08, No Iterations 53
+Min/max T:335.757 335.77347
+ExecutionTime = 3.35 s  ClockTime = 4 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1080
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38588915, Final residual = 0.0026843961, No Iterations 6
+Min/max T:335.76949 338.78822
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443847, Final residual = 0.0011649705, No Iterations 29
+Min/max T:336.49067 336.59639
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175039, Final residual = 0.0013361665, No Iterations 29
+Min/max T:335.76968 335.88542
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046780352, Final residual = 4.0570481e-05, No Iterations 8
+Min/max T:335.88235 338.78392
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900156, Final residual = 0.0074560663, No Iterations 26
+Min/max T:336.59184 336.6967
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845729, Final residual = 0.0070086435, No Iterations 29
+Min/max T:335.88278 336.03016
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010583285, Final residual = 5.3668136e-06, No Iterations 8
+Min/max T:335.88788 338.78373
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453189, Final residual = 0.0033501971, No Iterations 25
+Min/max T:336.60735 336.6976
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310071, Final residual = 0.004635784, No Iterations 7
+Min/max T:335.88793 336.03065
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023616226, Final residual = 2.2036942e-06, No Iterations 7
+Min/max T:335.913 338.78342
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566264, Final residual = 0.0031562339, No Iterations 26
+Min/max T:336.64216 336.68986
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011309, Final residual = 0.0047179313, No Iterations 29
+Min/max T:335.9109 335.9921
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.9803958e-05, Final residual = 5.2519011e-07, No Iterations 9
+Min/max T:335.91166 338.78341
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713256, Final residual = 0.0027099692, No Iterations 26
+Min/max T:336.64812 336.67124
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.3074248, Final residual = 0.0021787055, No Iterations 28
+Min/max T:335.91161 335.9515
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2711729e-05, Final residual = 3.9953881e-07, No Iterations 8
+Min/max T:335.92843 338.78339
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984747, Final residual = 0.0021022669, No Iterations 28
+Min/max T:336.64943 336.67297
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620153, Final residual = 0.0043518864, No Iterations 7
+Min/max T:335.92843 335.95996
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7648133e-05, Final residual = 1.4556486e-07, No Iterations 8
+Min/max T:335.94154 338.78339
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591703, Final residual = 0.0012176522, No Iterations 28
+Min/max T:336.65017 336.6737
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27850001, Final residual = 0.0027684855, No Iterations 30
+Min/max T:335.93336 335.96059
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.7236951e-06, Final residual = 6.9916449e-08, No Iterations 9
+Min/max T:335.94496 338.78339
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093820455, Final residual = 0.00089866229, No Iterations 28
+Min/max T:336.65055 336.6745
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550533, Final residual = 0.001440583, No Iterations 9
+Min/max T:335.93341 335.95633
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9629819e-06, Final residual = 6.0823382e-08, No Iterations 7
+Min/max T:335.9452 338.78339
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790709, Final residual = 0.00045532126, No Iterations 27
+Min/max T:336.65072 336.67421
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532607, Final residual = 0.0013190639, No Iterations 29
+Min/max T:335.93401 335.95056
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.899719e-06, Final residual = 7.5707745e-08, No Iterations 7
+Min/max T:335.9457 338.78339
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700499, Final residual = 8.7833898e-08, No Iterations 51
+Min/max T:336.65082 336.67438
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468978, Final residual = 8.8904984e-08, No Iterations 53
+Min/max T:335.93427 335.95074
+ExecutionTime = 3.89 s  ClockTime = 4 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1085
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38534514, Final residual = 0.0026807024, No Iterations 6
+Min/max T:335.94675 338.96777
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443828, Final residual = 0.0011649654, No Iterations 29
+Min/max T:336.66831 336.77403
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175033, Final residual = 0.001336165, No Iterations 29
+Min/max T:335.94695 336.06269
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046672118, Final residual = 4.0476793e-05, No Iterations 8
+Min/max T:336.05963 338.96348
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900122, Final residual = 0.00745606, No Iterations 26
+Min/max T:336.76948 336.87435
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845725, Final residual = 0.0070086425, No Iterations 29
+Min/max T:336.06005 336.20744
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010558582, Final residual = 5.354297e-06, No Iterations 8
+Min/max T:336.06515 338.96328
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.4145323, Final residual = 0.0033501951, No Iterations 25
+Min/max T:336.785 336.87525
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931012, Final residual = 0.0046357865, No Iterations 7
+Min/max T:336.06521 336.20793
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023561027, Final residual = 2.1985393e-06, No Iterations 7
+Min/max T:336.09028 338.96297
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566263, Final residual = 0.0031562357, No Iterations 26
+Min/max T:336.8198 336.86751
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011292, Final residual = 0.0047179307, No Iterations 29
+Min/max T:336.08817 336.16938
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.9594284e-05, Final residual = 5.2396549e-07, No Iterations 9
+Min/max T:336.08894 338.96296
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713252, Final residual = 0.0027099694, No Iterations 26
+Min/max T:336.82577 336.84888
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742467, Final residual = 0.0021787074, No Iterations 28
+Min/max T:336.08889 336.12878
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2612041e-05, Final residual = 3.9860655e-07, No Iterations 8
+Min/max T:336.1057 338.96294
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984723, Final residual = 0.0021022648, No Iterations 28
+Min/max T:336.82708 336.85062
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620135, Final residual = 0.0043518854, No Iterations 7
+Min/max T:336.10571 336.13724
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7606932e-05, Final residual = 1.4522466e-07, No Iterations 8
+Min/max T:336.11882 338.96294
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591669, Final residual = 0.0012176496, No Iterations 28
+Min/max T:336.82782 336.85135
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849987, Final residual = 0.0027684842, No Iterations 30
+Min/max T:336.11063 336.13787
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.7010008e-06, Final residual = 6.9753368e-08, No Iterations 9
+Min/max T:336.12223 338.96294
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093820238, Final residual = 0.00089866049, No Iterations 28
+Min/max T:336.8282 336.85215
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550525, Final residual = 0.0014405815, No Iterations 9
+Min/max T:336.11068 336.13361
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9513987e-06, Final residual = 6.0681148e-08, No Iterations 7
+Min/max T:336.12248 338.96294
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790644, Final residual = 0.00045532055, No Iterations 27
+Min/max T:336.82837 336.85186
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532596, Final residual = 0.0013190634, No Iterations 29
+Min/max T:336.11129 336.12784
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8929537e-06, Final residual = 7.5531246e-08, No Iterations 7
+Min/max T:336.12298 338.96294
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700463, Final residual = 8.7833873e-08, No Iterations 51
+Min/max T:336.82847 336.85203
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468977, Final residual = 8.8905041e-08, No Iterations 53
+Min/max T:336.11154 336.12801
+ExecutionTime = 4.44 s  ClockTime = 5 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1090
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38480381, Final residual = 0.0026770263, No Iterations 6
+Min/max T:336.12403 339.14732
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.1244381, Final residual = 0.0011649603, No Iterations 29
+Min/max T:336.84596 336.95169
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175027, Final residual = 0.0013361635, No Iterations 29
+Min/max T:336.12422 336.23997
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046564595, Final residual = 4.0383719e-05, No Iterations 8
+Min/max T:336.23691 339.14303
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900088, Final residual = 0.0074560537, No Iterations 26
+Min/max T:336.94713 337.052
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845721, Final residual = 0.0070086416, No Iterations 29
+Min/max T:336.23733 336.38473
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010534049, Final residual = 5.3418656e-06, No Iterations 8
+Min/max T:336.24243 339.14283
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453271, Final residual = 0.003350193, No Iterations 25
+Min/max T:336.96265 337.05291
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310168, Final residual = 0.0046357889, No Iterations 7
+Min/max T:336.24249 336.38522
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023506218, Final residual = 2.1934208e-06, No Iterations 7
+Min/max T:336.26756 339.14252
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566263, Final residual = 0.0031562374, No Iterations 26
+Min/max T:336.99746 337.04516
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011274, Final residual = 0.0047179301, No Iterations 29
+Min/max T:336.26546 336.34667
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.9386091e-05, Final residual = 5.227495e-07, No Iterations 9
+Min/max T:336.26622 339.14251
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713249, Final residual = 0.0027099695, No Iterations 26
+Min/max T:337.00342 337.02654
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742455, Final residual = 0.0021787092, No Iterations 28
+Min/max T:336.26617 336.30607
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2513058e-05, Final residual = 3.9768087e-07, No Iterations 8
+Min/max T:336.28299 339.14249
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984699, Final residual = 0.0021022628, No Iterations 28
+Min/max T:337.00473 337.02827
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620116, Final residual = 0.0043518843, No Iterations 7
+Min/max T:336.28299 336.31452
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7566023e-05, Final residual = 1.4488687e-07, No Iterations 8
+Min/max T:336.29611 339.14249
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591634, Final residual = 0.001217647, No Iterations 28
+Min/max T:337.00547 337.029
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849973, Final residual = 0.0027684829, No Iterations 30
+Min/max T:336.28792 336.31515
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.6784675e-06, Final residual = 6.9591443e-08, No Iterations 9
+Min/max T:336.29952 339.14249
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093820022, Final residual = 0.00089865869, No Iterations 28
+Min/max T:337.00585 337.0298
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550518, Final residual = 0.0014405801, No Iterations 9
+Min/max T:336.28797 336.31089
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9398976e-06, Final residual = 6.0539928e-08, No Iterations 7
+Min/max T:336.29976 339.14249
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.04779058, Final residual = 0.00045531985, No Iterations 27
+Min/max T:337.00602 337.02952
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532585, Final residual = 0.001319063, No Iterations 29
+Min/max T:336.28857 336.30512
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8862364e-06, Final residual = 7.5355996e-08, No Iterations 7
+Min/max T:336.30026 339.14249
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700426, Final residual = 8.7833848e-08, No Iterations 51
+Min/max T:337.00612 337.02969
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468975, Final residual = 8.8905098e-08, No Iterations 53
+Min/max T:336.28883 336.3053
+ExecutionTime = 4.97 s  ClockTime = 5 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1095
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38426529, Final residual = 0.0026733687, No Iterations 6
+Min/max T:336.30131 339.32687
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443792, Final residual = 0.0011649552, No Iterations 29
+Min/max T:337.02361 337.12935
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175021, Final residual = 0.001336162, No Iterations 29
+Min/max T:336.30151 336.41727
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046457759, Final residual = 4.0291238e-05, No Iterations 8
+Min/max T:336.4142 339.32258
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900055, Final residual = 0.0074560474, No Iterations 26
+Min/max T:337.12479 337.22966
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845717, Final residual = 0.0070086407, No Iterations 29
+Min/max T:336.41462 336.56203
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.001050969, Final residual = 5.3295225e-06, No Iterations 8
+Min/max T:336.41973 339.32239
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453311, Final residual = 0.0033501909, No Iterations 25
+Min/max T:337.14031 337.23057
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310216, Final residual = 0.0046357913, No Iterations 7
+Min/max T:336.41978 336.56252
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023451793, Final residual = 2.1883384e-06, No Iterations 7
+Min/max T:336.44485 339.32208
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566262, Final residual = 0.0031562391, No Iterations 26
+Min/max T:337.17512 337.22283
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011257, Final residual = 0.0047179295, No Iterations 29
+Min/max T:336.44275 336.52396
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.9179349e-05, Final residual = 5.2154195e-07, No Iterations 9
+Min/max T:336.44351 339.32206
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713245, Final residual = 0.0027099697, No Iterations 26
+Min/max T:337.18108 337.2042
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742443, Final residual = 0.002178711, No Iterations 28
+Min/max T:336.44346 336.48336
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2414762e-05, Final residual = 3.9676161e-07, No Iterations 8
+Min/max T:336.46028 339.32205
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984676, Final residual = 0.0021022608, No Iterations 28
+Min/max T:337.18239 337.20593
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620098, Final residual = 0.0043518832, No Iterations 7
+Min/max T:336.46028 336.49182
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7525398e-05, Final residual = 1.4455143e-07, No Iterations 8
+Min/max T:336.4734 339.32205
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.155916, Final residual = 0.0012176443, No Iterations 28
+Min/max T:337.18313 337.20666
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849959, Final residual = 0.0027684816, No Iterations 30
+Min/max T:336.46521 336.49245
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.6560898e-06, Final residual = 6.9430634e-08, No Iterations 9
+Min/max T:336.47681 339.32204
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093819806, Final residual = 0.0008986569, No Iterations 28
+Min/max T:337.18351 337.20746
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1655051, Final residual = 0.0014405787, No Iterations 9
+Min/max T:336.46526 336.48819
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.928476e-06, Final residual = 6.0399687e-08, No Iterations 7
+Min/max T:336.47706 339.32204
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790516, Final residual = 0.00045531915, No Iterations 27
+Min/max T:337.18368 337.20718
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532575, Final residual = 0.0013190625, No Iterations 29
+Min/max T:336.46587 336.48242
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8795654e-06, Final residual = 7.5181952e-08, No Iterations 7
+Min/max T:336.47756 339.32204
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700389, Final residual = 8.7833821e-08, No Iterations 51
+Min/max T:337.18378 337.20735
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468973, Final residual = 8.8905154e-08, No Iterations 53
+Min/max T:336.46612 336.48259
+ExecutionTime = 5.51 s  ClockTime = 6 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1100
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38372954, Final residual = 0.0026697292, No Iterations 6
+Min/max T:336.47861 339.50643
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443774, Final residual = 0.0011649501, No Iterations 29
+Min/max T:337.20127 337.30701
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175015, Final residual = 0.0013361605, No Iterations 29
+Min/max T:336.4788 336.59457
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.004635164, Final residual = 4.0199374e-05, No Iterations 8
+Min/max T:336.5915 339.50213
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90900021, Final residual = 0.0074560412, No Iterations 26
+Min/max T:337.30245 337.40733
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845713, Final residual = 0.0070086398, No Iterations 29
+Min/max T:336.59192 336.73934
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010485494, Final residual = 5.3172621e-06, No Iterations 8
+Min/max T:336.59703 339.50194
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.4145335, Final residual = 0.0033501889, No Iterations 25
+Min/max T:337.31797 337.40824
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310263, Final residual = 0.0046357936, No Iterations 7
+Min/max T:336.59708 336.73983
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023397724, Final residual = 2.1832892e-06, No Iterations 7
+Min/max T:336.62216 339.50163
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566262, Final residual = 0.0031562407, No Iterations 26
+Min/max T:337.35278 337.40049
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011239, Final residual = 0.0047179289, No Iterations 29
+Min/max T:336.62005 336.70127
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.8973952e-05, Final residual = 5.2034224e-07, No Iterations 9
+Min/max T:336.62081 339.50162
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713241, Final residual = 0.0027099699, No Iterations 26
+Min/max T:337.35875 337.38187
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742431, Final residual = 0.0021787128, No Iterations 28
+Min/max T:336.62077 336.66067
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2317101e-05, Final residual = 3.9584829e-07, No Iterations 8
+Min/max T:336.63758 339.5016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984652, Final residual = 0.0021022588, No Iterations 28
+Min/max T:337.36006 337.3836
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620081, Final residual = 0.0043518821, No Iterations 7
+Min/max T:336.63759 336.66912
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7485035e-05, Final residual = 1.4421816e-07, No Iterations 8
+Min/max T:336.6507 339.5016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591566, Final residual = 0.0012176417, No Iterations 28
+Min/max T:337.3608 337.38433
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849945, Final residual = 0.0027684803, No Iterations 30
+Min/max T:336.64251 336.66975
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.6338566e-06, Final residual = 6.9270862e-08, No Iterations 9
+Min/max T:336.65412 339.5016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093819591, Final residual = 0.00089865511, No Iterations 28
+Min/max T:337.36118 337.38513
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550502, Final residual = 0.0014405773, No Iterations 9
+Min/max T:336.64257 336.66549
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9171279e-06, Final residual = 6.0260354e-08, No Iterations 7
+Min/max T:336.65436 339.5016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790451, Final residual = 0.00045531846, No Iterations 27
+Min/max T:337.36135 337.38485
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532564, Final residual = 0.001319062, No Iterations 29
+Min/max T:336.64317 336.65972
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8729373e-06, Final residual = 7.5009028e-08, No Iterations 7
+Min/max T:336.65486 339.5016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700352, Final residual = 8.7833794e-08, No Iterations 51
+Min/max T:337.36145 337.38502
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.07346897, Final residual = 8.8905208e-08, No Iterations 53
+Min/max T:336.64343 336.6599
+ExecutionTime = 6.07 s  ClockTime = 6 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1105
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.3831964, Final residual = 0.0026661068, No Iterations 6
+Min/max T:336.65591 339.68598
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443756, Final residual = 0.001164945, No Iterations 29
+Min/max T:337.37894 337.48468
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175009, Final residual = 0.0013361591, No Iterations 29
+Min/max T:336.65611 336.77188
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046246239, Final residual = 4.0108131e-05, No Iterations 8
+Min/max T:336.76881 339.68169
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899988, Final residual = 0.007456035, No Iterations 26
+Min/max T:337.48012 337.58501
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845709, Final residual = 0.007008639, No Iterations 29
+Min/max T:336.76923 336.91666
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010461455, Final residual = 5.3050812e-06, No Iterations 8
+Min/max T:336.77434 339.68149
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453389, Final residual = 0.0033501869, No Iterations 25
+Min/max T:337.49564 337.58591
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931031, Final residual = 0.0046357959, No Iterations 7
+Min/max T:336.77439 336.91715
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023344009, Final residual = 2.1782731e-06, No Iterations 7
+Min/max T:336.79947 339.68118
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566261, Final residual = 0.0031562424, No Iterations 26
+Min/max T:337.53045 337.57817
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011222, Final residual = 0.0047179283, No Iterations 29
+Min/max T:336.79736 336.87859
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.8769893e-05, Final residual = 5.1915033e-07, No Iterations 9
+Min/max T:336.79813 339.68117
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713238, Final residual = 0.0027099701, No Iterations 26
+Min/max T:337.53642 337.55954
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742419, Final residual = 0.0021787145, No Iterations 28
+Min/max T:336.79808 336.83798
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2220077e-05, Final residual = 3.9494092e-07, No Iterations 8
+Min/max T:336.81489 339.68115
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984629, Final residual = 0.0021022568, No Iterations 28
+Min/max T:337.53773 337.56128
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620063, Final residual = 0.004351881, No Iterations 7
+Min/max T:336.8149 336.84644
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7444935e-05, Final residual = 1.4388707e-07, No Iterations 8
+Min/max T:336.82802 339.68115
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591533, Final residual = 0.0012176391, No Iterations 28
+Min/max T:337.53847 337.56201
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849931, Final residual = 0.0027684791, No Iterations 30
+Min/max T:336.81983 336.84707
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.6117683e-06, Final residual = 6.911213e-08, No Iterations 9
+Min/max T:336.83143 339.68115
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093819377, Final residual = 0.00089865333, No Iterations 28
+Min/max T:337.53885 337.5628
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550495, Final residual = 0.0014405759, No Iterations 9
+Min/max T:336.81988 336.84281
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.9058539e-06, Final residual = 6.0121935e-08, No Iterations 7
+Min/max T:336.83167 339.68115
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790387, Final residual = 0.00045531777, No Iterations 27
+Min/max T:337.53902 337.56252
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532554, Final residual = 0.0013190615, No Iterations 29
+Min/max T:336.82048 336.83703
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8663525e-06, Final residual = 7.4837228e-08, No Iterations 7
+Min/max T:336.83218 339.68115
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700316, Final residual = 8.7833766e-08, No Iterations 51
+Min/max T:337.53912 337.56269
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468968, Final residual = 8.8905262e-08, No Iterations 53
+Min/max T:336.82074 336.83721
+ExecutionTime = 6.61 s  ClockTime = 7 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1110
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38266584, Final residual = 0.0026625014, No Iterations 6
+Min/max T:336.83322 339.86553
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443738, Final residual = 0.0011649399, No Iterations 29
+Min/max T:337.55661 337.66236
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14175003, Final residual = 0.0013361577, No Iterations 29
+Min/max T:336.83342 336.9492
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046141539, Final residual = 4.0017492e-05, No Iterations 8
+Min/max T:336.94613 339.86124
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899955, Final residual = 0.0074560288, No Iterations 26
+Min/max T:337.6578 337.76269
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845705, Final residual = 0.0070086381, No Iterations 29
+Min/max T:336.94655 337.09398
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010437575, Final residual = 5.2929803e-06, No Iterations 8
+Min/max T:336.95166 339.86104
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453427, Final residual = 0.0033501849, No Iterations 25
+Min/max T:337.67332 337.76359
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310356, Final residual = 0.0046357982, No Iterations 7
+Min/max T:336.95171 337.09448
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0002329065, Final residual = 2.1732903e-06, No Iterations 7
+Min/max T:336.97679 339.86073
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566261, Final residual = 0.003156244, No Iterations 26
+Min/max T:337.70813 337.75585
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011205, Final residual = 0.0047179277, No Iterations 29
+Min/max T:336.97468 337.05591
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.8567187e-05, Final residual = 5.179663e-07, No Iterations 9
+Min/max T:336.97545 339.86072
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713234, Final residual = 0.0027099702, No Iterations 26
+Min/max T:337.7141 337.73723
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742407, Final residual = 0.0021787162, No Iterations 28
+Min/max T:336.9754 337.0153
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2123697e-05, Final residual = 3.9403957e-07, No Iterations 8
+Min/max T:336.99222 339.86071
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984606, Final residual = 0.0021022549, No Iterations 28
+Min/max T:337.71541 337.73896
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620045, Final residual = 0.00435188, No Iterations 7
+Min/max T:336.99222 337.02376
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7405102e-05, Final residual = 1.4355818e-07, No Iterations 8
+Min/max T:337.00534 339.8607
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591499, Final residual = 0.0012176366, No Iterations 28
+Min/max T:337.71615 337.73969
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849918, Final residual = 0.0027684778, No Iterations 30
+Min/max T:336.99715 337.02439
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.5898268e-06, Final residual = 6.8954451e-08, No Iterations 9
+Min/max T:337.00875 339.8607
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093819164, Final residual = 0.00089865155, No Iterations 28
+Min/max T:337.71653 337.74048
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550487, Final residual = 0.0014405745, No Iterations 9
+Min/max T:336.9972 337.02013
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8946549e-06, Final residual = 5.998444e-08, No Iterations 7
+Min/max T:337.009 339.8607
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790323, Final residual = 0.00045531708, No Iterations 27
+Min/max T:337.7167 337.7402
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532543, Final residual = 0.0013190611, No Iterations 29
+Min/max T:336.9978 337.01436
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8598114e-06, Final residual = 7.4666568e-08, No Iterations 7
+Min/max T:337.0095 339.8607
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700279, Final residual = 8.7833737e-08, No Iterations 51
+Min/max T:337.7168 337.74037
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468965, Final residual = 8.8905314e-08, No Iterations 53
+Min/max T:336.99806 337.01453
+ExecutionTime = 7.15 s  ClockTime = 7 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1115
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38213795, Final residual = 0.0026589133, No Iterations 6
+Min/max T:337.01055 340.04508
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.1244372, Final residual = 0.0011649347, No Iterations 29
+Min/max T:337.73429 337.84005
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14174997, Final residual = 0.0013361564, No Iterations 29
+Min/max T:337.01074 337.12652
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0046037518, Final residual = 3.9927439e-05, No Iterations 8
+Min/max T:337.12346 340.04079
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899922, Final residual = 0.0074560226, No Iterations 26
+Min/max T:337.83549 337.94038
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845701, Final residual = 0.0070086372, No Iterations 29
+Min/max T:337.12388 337.27132
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010413851, Final residual = 5.280959e-06, No Iterations 8
+Min/max T:337.12898 340.0406
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453465, Final residual = 0.0033501829, No Iterations 25
+Min/max T:337.851 337.94128
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310401, Final residual = 0.0046358005, No Iterations 7
+Min/max T:337.12904 337.27181
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023237638, Final residual = 2.1683401e-06, No Iterations 7
+Min/max T:337.15412 340.04029
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.3656626, Final residual = 0.0031562456, No Iterations 26
+Min/max T:337.88582 337.93353
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011188, Final residual = 0.0047179271, No Iterations 29
+Min/max T:337.15201 337.23324
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.8365796e-05, Final residual = 5.1678991e-07, No Iterations 9
+Min/max T:337.15278 340.04027
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713231, Final residual = 0.0027099704, No Iterations 26
+Min/max T:337.89179 337.91491
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742396, Final residual = 0.0021787179, No Iterations 28
+Min/max T:337.15273 337.19263
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.2027938e-05, Final residual = 3.9314403e-07, No Iterations 8
+Min/max T:337.16955 340.04026
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984583, Final residual = 0.0021022529, No Iterations 28
+Min/max T:337.89309 337.91665
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620028, Final residual = 0.0043518789, No Iterations 7
+Min/max T:337.16955 337.20109
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7365525e-05, Final residual = 1.4323142e-07, No Iterations 8
+Min/max T:337.18267 340.04026
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591466, Final residual = 0.001217634, No Iterations 28
+Min/max T:337.89384 337.91738
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849904, Final residual = 0.0027684766, No Iterations 30
+Min/max T:337.17448 337.20172
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.5680264e-06, Final residual = 6.8797785e-08, No Iterations 9
+Min/max T:337.18608 340.04026
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093818952, Final residual = 0.00089864978, No Iterations 28
+Min/max T:337.89422 337.91817
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1655048, Final residual = 0.0014405732, No Iterations 9
+Min/max T:337.17453 337.19746
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8835278e-06, Final residual = 5.9847832e-08, No Iterations 7
+Min/max T:337.18633 340.04026
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790259, Final residual = 0.00045531639, No Iterations 27
+Min/max T:337.89439 337.91789
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532533, Final residual = 0.0013190606, No Iterations 29
+Min/max T:337.17514 337.19169
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8533123e-06, Final residual = 7.4497001e-08, No Iterations 7
+Min/max T:337.18683 340.04026
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700243, Final residual = 8.7833708e-08, No Iterations 51
+Min/max T:337.89449 337.91806
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468962, Final residual = 8.8905366e-08, No Iterations 53
+Min/max T:337.17539 337.19187
+ExecutionTime = 7.7 s  ClockTime = 8 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1120
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.3816126, Final residual = 0.0026553421, No Iterations 6
+Min/max T:337.18788 340.22464
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443702, Final residual = 0.0011649295, No Iterations 29
+Min/max T:337.91198 338.01774
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14174991, Final residual = 0.0013361551, No Iterations 29
+Min/max T:337.18807 337.30386
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045934159, Final residual = 3.9837958e-05, No Iterations 8
+Min/max T:337.30079 340.22034
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899889, Final residual = 0.0074560165, No Iterations 26
+Min/max T:338.01318 338.11807
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845697, Final residual = 0.0070086364, No Iterations 29
+Min/max T:337.30122 337.44866
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010390278, Final residual = 5.2690137e-06, No Iterations 8
+Min/max T:337.30632 340.22015
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453502, Final residual = 0.0033501809, No Iterations 25
+Min/max T:338.02869 338.11898
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310446, Final residual = 0.0046358027, No Iterations 7
+Min/max T:337.30638 337.44915
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023184965, Final residual = 2.1634215e-06, No Iterations 7
+Min/max T:337.33146 340.21984
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.3656626, Final residual = 0.0031562472, No Iterations 26
+Min/max T:338.06351 338.11123
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011172, Final residual = 0.0047179265, No Iterations 29
+Min/max T:337.32935 337.41059
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.8165688e-05, Final residual = 5.1562101e-07, No Iterations 9
+Min/max T:337.33011 340.21983
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713227, Final residual = 0.0027099706, No Iterations 26
+Min/max T:338.06948 338.09261
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742384, Final residual = 0.0021787196, No Iterations 28
+Min/max T:337.33007 337.36997
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.193279e-05, Final residual = 3.922542e-07, No Iterations 8
+Min/max T:337.34689 340.21981
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.2598456, Final residual = 0.002102251, No Iterations 28
+Min/max T:338.07079 338.09434
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45620011, Final residual = 0.0043518779, No Iterations 7
+Min/max T:337.34689 337.37843
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7326201e-05, Final residual = 1.4290676e-07, No Iterations 8
+Min/max T:337.36001 340.21981
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591432, Final residual = 0.0012176314, No Iterations 28
+Min/max T:338.07153 338.09507
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849891, Final residual = 0.0027684753, No Iterations 30
+Min/max T:337.35182 337.37906
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.5463652e-06, Final residual = 6.8642118e-08, No Iterations 9
+Min/max T:337.36342 340.21981
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.09381874, Final residual = 0.00089864801, No Iterations 28
+Min/max T:338.07191 338.09586
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550472, Final residual = 0.0014405718, No Iterations 9
+Min/max T:337.35187 337.3748
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8724718e-06, Final residual = 5.9712101e-08, No Iterations 7
+Min/max T:337.36367 340.21981
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790195, Final residual = 0.00045531571, No Iterations 27
+Min/max T:338.07208 338.09559
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532523, Final residual = 0.0013190601, No Iterations 29
+Min/max T:337.35247 337.36903
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8468546e-06, Final residual = 7.4328514e-08, No Iterations 7
+Min/max T:337.36417 340.21981
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700207, Final residual = 8.7833676e-08, No Iterations 51
+Min/max T:338.07218 338.09576
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468959, Final residual = 8.8905417e-08, No Iterations 53
+Min/max T:337.35273 337.36921
+ExecutionTime = 8.25 s  ClockTime = 8 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1125
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38108972, Final residual = 0.002651787, No Iterations 6
+Min/max T:337.36522 340.40419
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443685, Final residual = 0.0011649244, No Iterations 29
+Min/max T:338.08967 338.19544
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14174985, Final residual = 0.0013361538, No Iterations 29
+Min/max T:337.36541 337.48121
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045831462, Final residual = 3.9749048e-05, No Iterations 8
+Min/max T:337.47814 340.3999
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899856, Final residual = 0.0074560103, No Iterations 26
+Min/max T:338.19087 338.29577
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845693, Final residual = 0.0070086355, No Iterations 29
+Min/max T:337.47856 337.62602
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010366857, Final residual = 5.2571452e-06, No Iterations 8
+Min/max T:337.48367 340.3997
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453539, Final residual = 0.003350179, No Iterations 25
+Min/max T:338.20639 338.29668
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931049, Final residual = 0.0046358049, No Iterations 7
+Min/max T:337.48372 337.62651
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023132631, Final residual = 2.1585346e-06, No Iterations 7
+Min/max T:337.5088 340.39939
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566259, Final residual = 0.0031562488, No Iterations 26
+Min/max T:338.24121 338.28893
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011155, Final residual = 0.0047179259, No Iterations 29
+Min/max T:337.5067 337.58794
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.7966864e-05, Final residual = 5.1445959e-07, No Iterations 9
+Min/max T:337.50746 340.39938
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713224, Final residual = 0.0027099708, No Iterations 26
+Min/max T:338.24718 338.27031
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742373, Final residual = 0.0021787213, No Iterations 28
+Min/max T:337.50741 337.54732
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1838253e-05, Final residual = 3.9137008e-07, No Iterations 8
+Min/max T:337.52423 340.39936
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984537, Final residual = 0.0021022491, No Iterations 28
+Min/max T:338.24849 338.27204
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619994, Final residual = 0.0043518769, No Iterations 7
+Min/max T:337.52424 337.55578
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.728713e-05, Final residual = 1.4258418e-07, No Iterations 8
+Min/max T:337.53736 340.39936
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591399, Final residual = 0.0012176289, No Iterations 28
+Min/max T:338.24923 338.27277
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849877, Final residual = 0.0027684741, No Iterations 30
+Min/max T:337.52917 337.55641
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.5248432e-06, Final residual = 6.848745e-08, No Iterations 9
+Min/max T:337.54077 340.39936
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.09381853, Final residual = 0.00089864625, No Iterations 28
+Min/max T:338.24961 338.27356
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550465, Final residual = 0.0014405705, No Iterations 9
+Min/max T:337.52922 337.55215
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8614868e-06, Final residual = 5.9577246e-08, No Iterations 7
+Min/max T:337.54102 340.39936
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790132, Final residual = 0.00045531503, No Iterations 27
+Min/max T:338.24978 338.27329
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532513, Final residual = 0.0013190597, No Iterations 29
+Min/max T:337.52982 337.54638
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8404385e-06, Final residual = 7.4161108e-08, No Iterations 7
+Min/max T:337.54152 340.39936
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700171, Final residual = 8.7833645e-08, No Iterations 51
+Min/max T:338.24988 338.27346
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468955, Final residual = 8.8905466e-08, No Iterations 53
+Min/max T:337.53008 337.54656
+ExecutionTime = 8.79 s  ClockTime = 9 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1130
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38056935, Final residual = 0.0026482483, No Iterations 6
+Min/max T:337.54257 340.58374
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443667, Final residual = 0.0011649192, No Iterations 29
+Min/max T:338.26737 338.37314
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14174979, Final residual = 0.0013361525, No Iterations 29
+Min/max T:337.54276 337.65856
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045729426, Final residual = 3.9660708e-05, No Iterations 8
+Min/max T:337.65549 340.57945
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899824, Final residual = 0.0074560042, No Iterations 26
+Min/max T:338.36858 338.47348
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.9284569, Final residual = 0.0070086347, No Iterations 29
+Min/max T:337.65592 337.80338
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010343589, Final residual = 5.2453543e-06, No Iterations 8
+Min/max T:337.66102 340.57926
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453575, Final residual = 0.003350177, No Iterations 25
+Min/max T:338.3841 338.47438
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310533, Final residual = 0.004635807, No Iterations 7
+Min/max T:337.66108 337.80387
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023080644, Final residual = 2.1536803e-06, No Iterations 7
+Min/max T:337.68616 340.57895
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566258, Final residual = 0.0031562503, No Iterations 26
+Min/max T:338.41891 338.46663
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011139, Final residual = 0.0047179253, No Iterations 29
+Min/max T:337.68405 337.7653
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.776936e-05, Final residual = 5.1330586e-07, No Iterations 9
+Min/max T:337.68482 340.57893
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713221, Final residual = 0.002709971, No Iterations 26
+Min/max T:338.42488 338.44802
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742361, Final residual = 0.0021787229, No Iterations 28
+Min/max T:337.68477 337.72468
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1744343e-05, Final residual = 3.9049182e-07, No Iterations 8
+Min/max T:337.70159 340.57892
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984514, Final residual = 0.0021022472, No Iterations 28
+Min/max T:338.42619 338.44975
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619977, Final residual = 0.0043518758, No Iterations 7
+Min/max T:337.70159 337.73314
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7248318e-05, Final residual = 1.4226375e-07, No Iterations 8
+Min/max T:337.71471 340.57891
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591366, Final residual = 0.0012176264, No Iterations 28
+Min/max T:338.42693 338.45048
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849864, Final residual = 0.0027684729, No Iterations 30
+Min/max T:337.70652 337.73377
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.5034637e-06, Final residual = 6.8333805e-08, No Iterations 9
+Min/max T:337.71813 340.57891
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.09381832, Final residual = 0.00089864449, No Iterations 28
+Min/max T:338.42731 338.45127
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550457, Final residual = 0.0014405691, No Iterations 9
+Min/max T:337.70657 337.72951
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8505746e-06, Final residual = 5.9443288e-08, No Iterations 7
+Min/max T:337.71837 340.57891
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790068, Final residual = 0.00045531435, No Iterations 27
+Min/max T:338.42749 338.451
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532503, Final residual = 0.0013190592, No Iterations 29
+Min/max T:337.70718 337.72374
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8340648e-06, Final residual = 7.3994807e-08, No Iterations 7
+Min/max T:337.71887 340.57891
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026700134, Final residual = 8.7833613e-08, No Iterations 51
+Min/max T:338.42759 338.45116
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073468952, Final residual = 8.8905515e-08, No Iterations 53
+Min/max T:337.70743 337.72391
+ExecutionTime = 9.33 s  ClockTime = 10 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1135
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.38005152, Final residual = 0.0026447264, No Iterations 6
+Min/max T:337.71992 340.76329
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443649, Final residual = 0.001164914, No Iterations 29
+Min/max T:338.44508 338.55085
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14174974, Final residual = 0.0013361513, No Iterations 29
+Min/max T:337.72012 337.83593
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045628045, Final residual = 3.9572934e-05, No Iterations 8
+Min/max T:337.83286 340.759
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899791, Final residual = 0.0074559981, No Iterations 26
+Min/max T:338.54629 338.65119
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845686, Final residual = 0.0070086339, No Iterations 29
+Min/max T:337.83328 337.98075
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.001032047, Final residual = 5.2336385e-06, No Iterations 8
+Min/max T:337.83839 340.75881
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453611, Final residual = 0.0033501751, No Iterations 25
+Min/max T:338.56181 338.6521
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310576, Final residual = 0.0046358092, No Iterations 7
+Min/max T:337.83844 337.98124
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00023028982, Final residual = 2.1488563e-06, No Iterations 7
+Min/max T:337.86352 340.7585
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566257, Final residual = 0.0031562518, No Iterations 26
+Min/max T:338.59663 338.64435
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011122, Final residual = 0.0047179248, No Iterations 29
+Min/max T:337.86142 337.94266
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.757308e-05, Final residual = 5.1215925e-07, No Iterations 9
+Min/max T:337.86218 340.75848
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713217, Final residual = 0.0027099712, No Iterations 26
+Min/max T:338.60259 338.62573
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.3074235, Final residual = 0.0021787245, No Iterations 28
+Min/max T:337.86213 337.90205
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1651011e-05, Final residual = 3.8961897e-07, No Iterations 8
+Min/max T:337.87895 340.75847
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984492, Final residual = 0.0021022453, No Iterations 28
+Min/max T:338.6039 338.62746
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4561996, Final residual = 0.0043518748, No Iterations 7
+Min/max T:337.87896 337.91051
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7209745e-05, Final residual = 1.419453e-07, No Iterations 8
+Min/max T:337.89208 340.75847
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591333, Final residual = 0.0012176238, No Iterations 28
+Min/max T:338.60465 338.62819
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849851, Final residual = 0.0027684717, No Iterations 30
+Min/max T:337.88389 337.91114
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.4822159e-06, Final residual = 6.8181104e-08, No Iterations 9
+Min/max T:337.89549 340.75847
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093818111, Final residual = 0.00089864274, No Iterations 28
+Min/max T:338.60503 338.62898
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1655045, Final residual = 0.0014405678, No Iterations 9
+Min/max T:337.88394 337.90688
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8397295e-06, Final residual = 9.9902643e-08, No Iterations 6
+Min/max T:337.89574 340.75847
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790151, Final residual = 0.00045550201, No Iterations 27
+Min/max T:338.6052 338.62871
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532493, Final residual = 0.0013191427, No Iterations 29
+Min/max T:337.88455 337.9011
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8338461e-06, Final residual = 7.4769735e-08, No Iterations 7
+Min/max T:337.89624 340.75847
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026695061, Final residual = 8.7946765e-08, No Iterations 51
+Min/max T:338.6053 338.62888
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478762, Final residual = 8.8846844e-08, No Iterations 53
+Min/max T:337.8848 337.90128
+ExecutionTime = 9.89 s  ClockTime = 10 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1140
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37953616, Final residual = 0.0026412212, No Iterations 6
+Min/max T:337.89729 340.94284
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443932, Final residual = 0.0011649225, No Iterations 29
+Min/max T:338.62279 338.72857
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176261, Final residual = 0.0013361531, No Iterations 29
+Min/max T:337.89749 338.0133
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045527316, Final residual = 3.9487064e-05, No Iterations 8
+Min/max T:338.01023 340.93855
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899811, Final residual = 0.0074559864, No Iterations 26
+Min/max T:338.724 338.82891
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845751, Final residual = 0.0070086427, No Iterations 29
+Min/max T:338.01065 338.15813
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010297495, Final residual = 5.2220629e-06, No Iterations 8
+Min/max T:338.01576 340.93836
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453655, Final residual = 0.0033501887, No Iterations 25
+Min/max T:338.73952 338.82982
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310636, Final residual = 0.0046358131, No Iterations 7
+Min/max T:338.01581 338.15862
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022977642, Final residual = 2.1440688e-06, No Iterations 7
+Min/max T:338.0409 340.93805
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566268, Final residual = 0.003156258, No Iterations 26
+Min/max T:338.77434 338.82206
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011113, Final residual = 0.0047179243, No Iterations 29
+Min/max T:338.03879 338.12004
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.7377967e-05, Final residual = 5.1102256e-07, No Iterations 9
+Min/max T:338.03955 340.93804
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713222, Final residual = 0.0027099798, No Iterations 26
+Min/max T:338.78031 338.80345
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742343, Final residual = 0.0021787283, No Iterations 28
+Min/max T:338.03951 338.07942
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1558248e-05, Final residual = 3.8875101e-07, No Iterations 8
+Min/max T:338.05633 340.93802
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984474, Final residual = 0.0021022458, No Iterations 28
+Min/max T:338.78162 338.80518
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619939, Final residual = 0.0043518729, No Iterations 7
+Min/max T:338.05633 338.08788
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.71714e-05, Final residual = 1.4162862e-07, No Iterations 8
+Min/max T:338.06945 340.93802
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591307, Final residual = 0.001217622, No Iterations 28
+Min/max T:338.78236 338.80591
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849844, Final residual = 0.0027684722, No Iterations 30
+Min/max T:338.06126 338.08851
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.4610941e-06, Final residual = 6.8029462e-08, No Iterations 9
+Min/max T:338.07287 340.93802
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.09381793, Final residual = 0.00089864229, No Iterations 28
+Min/max T:338.78274 338.8067
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550448, Final residual = 0.0014405665, No Iterations 9
+Min/max T:338.06131 338.08425
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8289484e-06, Final residual = 9.967979e-08, No Iterations 6
+Min/max T:338.07311 340.93802
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790122, Final residual = 0.00045550353, No Iterations 27
+Min/max T:338.78292 338.80643
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532486, Final residual = 0.001319143, No Iterations 29
+Min/max T:338.06192 338.07848
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8275355e-06, Final residual = 7.4603336e-08, No Iterations 7
+Min/max T:338.07361 340.93802
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026695042, Final residual = 8.7946927e-08, No Iterations 51
+Min/max T:338.78302 338.8066
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478782, Final residual = 8.8847001e-08, No Iterations 53
+Min/max T:338.06217 338.07865
+ExecutionTime = 10.44 s  ClockTime = 11 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1145
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37902319, Final residual = 0.0026377312, No Iterations 6
+Min/max T:338.07466 341.1224
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443916, Final residual = 0.0011649171, No Iterations 29
+Min/max T:338.80051 338.90629
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176258, Final residual = 0.0013361534, No Iterations 29
+Min/max T:338.07486 338.19068
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045427205, Final residual = 3.9400417e-05, No Iterations 8
+Min/max T:338.18761 341.1181
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899779, Final residual = 0.0074559802, No Iterations 26
+Min/max T:338.90173 339.00664
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845747, Final residual = 0.0070086419, No Iterations 29
+Min/max T:338.18803 338.33551
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010274658, Final residual = 5.2104919e-06, No Iterations 8
+Min/max T:338.19314 341.11791
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.4145369, Final residual = 0.0033501862, No Iterations 25
+Min/max T:338.91724 339.00754
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310678, Final residual = 0.0046358152, No Iterations 7
+Min/max T:338.19319 338.336
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022926618, Final residual = 2.1393045e-06, No Iterations 7
+Min/max T:338.21828 341.1176
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566267, Final residual = 0.0031562592, No Iterations 26
+Min/max T:338.95207 338.99979
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011097, Final residual = 0.0047179237, No Iterations 29
+Min/max T:338.21617 338.29743
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.7184102e-05, Final residual = 5.0989012e-07, No Iterations 9
+Min/max T:338.21693 341.11759
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713219, Final residual = 0.0027099795, No Iterations 26
+Min/max T:338.95804 338.98118
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742332, Final residual = 0.0021787299, No Iterations 28
+Min/max T:338.21689 338.2568
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1466065e-05, Final residual = 3.8788889e-07, No Iterations 8
+Min/max T:338.23371 341.11757
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984452, Final residual = 0.0021022439, No Iterations 28
+Min/max T:338.95935 338.98291
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619922, Final residual = 0.0043518719, No Iterations 7
+Min/max T:338.23372 338.26527
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7133302e-05, Final residual = 1.4131409e-07, No Iterations 8
+Min/max T:338.24684 341.11757
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591274, Final residual = 0.0012176195, No Iterations 28
+Min/max T:338.96009 338.98364
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849831, Final residual = 0.002768471, No Iterations 30
+Min/max T:338.23864 338.26589
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.4401078e-06, Final residual = 6.7878643e-08, No Iterations 9
+Min/max T:338.25025 341.11757
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093817724, Final residual = 0.00089864053, No Iterations 28
+Min/max T:338.96047 338.98442
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550441, Final residual = 0.0014405652, No Iterations 9
+Min/max T:338.2387 338.26163
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8182368e-06, Final residual = 9.9458355e-08, No Iterations 6
+Min/max T:338.2505 341.11757
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047790059, Final residual = 0.00045550272, No Iterations 27
+Min/max T:338.96064 338.98416
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532476, Final residual = 0.0013191426, No Iterations 29
+Min/max T:338.2393 338.25586
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8212653e-06, Final residual = 7.4438001e-08, No Iterations 7
+Min/max T:338.251 341.11757
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026695006, Final residual = 8.7946893e-08, No Iterations 51
+Min/max T:338.96074 338.98433
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478779, Final residual = 8.884705e-08, No Iterations 53
+Min/max T:338.23956 338.25604
+ExecutionTime = 10.98 s  ClockTime = 11 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1150
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37851268, Final residual = 0.0026342575, No Iterations 6
+Min/max T:338.25205 341.30195
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443899, Final residual = 0.0011649118, No Iterations 29
+Min/max T:338.97823 339.08402
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176252, Final residual = 0.0013361525, No Iterations 29
+Min/max T:338.25224 338.36807
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045327697, Final residual = 3.9314257e-05, No Iterations 8
+Min/max T:338.365 341.29766
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899746, Final residual = 0.0074559742, No Iterations 26
+Min/max T:339.07945 339.18437
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845743, Final residual = 0.0070086412, No Iterations 29
+Min/max T:338.36542 338.51291
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010251964, Final residual = 5.198991e-06, No Iterations 8
+Min/max T:338.37053 341.29747
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453724, Final residual = 0.0033501843, No Iterations 25
+Min/max T:339.09497 339.18528
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310719, Final residual = 0.0046358172, No Iterations 7
+Min/max T:338.37058 338.5134
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.000228759, Final residual = 2.1345689e-06, No Iterations 7
+Min/max T:338.39567 341.29716
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566267, Final residual = 0.0031562607, No Iterations 26
+Min/max T:339.1298 339.17752
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011081, Final residual = 0.0047179231, No Iterations 29
+Min/max T:338.39356 338.47482
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.69914e-05, Final residual = 5.0876435e-07, No Iterations 9
+Min/max T:338.39432 341.29714
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713216, Final residual = 0.0027099797, No Iterations 26
+Min/max T:339.13577 339.15891
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742321, Final residual = 0.0021787315, No Iterations 28
+Min/max T:338.39428 338.4342
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1374433e-05, Final residual = 3.8703192e-07, No Iterations 8
+Min/max T:338.4111 341.29713
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.2598443, Final residual = 0.0021022421, No Iterations 28
+Min/max T:339.13708 339.16064
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619906, Final residual = 0.0043518709, No Iterations 7
+Min/max T:338.41111 338.44266
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7095431e-05, Final residual = 1.4100145e-07, No Iterations 8
+Min/max T:338.42423 341.29713
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591242, Final residual = 0.001217617, No Iterations 28
+Min/max T:339.13782 339.16137
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849818, Final residual = 0.0027684698, No Iterations 30
+Min/max T:338.41603 338.44329
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.4192467e-06, Final residual = 6.7728718e-08, No Iterations 9
+Min/max T:338.42764 341.29712
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093817517, Final residual = 0.00089863879, No Iterations 28
+Min/max T:339.1382 339.16215
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550434, Final residual = 0.0014405639, No Iterations 9
+Min/max T:338.41609 338.43902
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.8075891e-06, Final residual = 9.9238247e-08, No Iterations 6
+Min/max T:338.42789 341.29712
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789996, Final residual = 0.00045550207, No Iterations 27
+Min/max T:339.13837 339.16189
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532466, Final residual = 0.0013191422, No Iterations 29
+Min/max T:338.41669 338.43325
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8150325e-06, Final residual = 7.4273648e-08, No Iterations 7
+Min/max T:338.42839 341.29712
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.02669497, Final residual = 8.7946859e-08, No Iterations 51
+Min/max T:339.13847 339.16206
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478775, Final residual = 8.8847095e-08, No Iterations 53
+Min/max T:338.41695 338.43343
+ExecutionTime = 11.53 s  ClockTime = 12 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1155
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37800456, Final residual = 0.0026307994, No Iterations 6
+Min/max T:338.42944 341.4815
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443882, Final residual = 0.0011649066, No Iterations 29
+Min/max T:339.15597 339.26176
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176247, Final residual = 0.0013361515, No Iterations 29
+Min/max T:338.42963 338.54546
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045228795, Final residual = 3.9228619e-05, No Iterations 8
+Min/max T:338.54239 341.47721
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899714, Final residual = 0.0074559682, No Iterations 26
+Min/max T:339.25719 339.36211
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845739, Final residual = 0.0070086404, No Iterations 29
+Min/max T:338.54282 338.69031
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010229409, Final residual = 5.1875607e-06, No Iterations 8
+Min/max T:338.54792 341.47702
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453758, Final residual = 0.0033501824, No Iterations 25
+Min/max T:339.27271 339.36301
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931076, Final residual = 0.0046358192, No Iterations 7
+Min/max T:338.54798 338.6908
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022825503, Final residual = 2.1298632e-06, No Iterations 7
+Min/max T:338.57307 341.47671
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566266, Final residual = 0.0031562621, No Iterations 26
+Min/max T:339.30753 339.35526
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011065, Final residual = 0.0047179226, No Iterations 29
+Min/max T:338.57096 338.65222
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.6799912e-05, Final residual = 5.0764566e-07, No Iterations 9
+Min/max T:338.57172 341.4767
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713213, Final residual = 0.0027099799, No Iterations 26
+Min/max T:339.3135 339.33665
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.3074231, Final residual = 0.002178733, No Iterations 28
+Min/max T:338.57167 338.6116
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1283375e-05, Final residual = 3.8618033e-07, No Iterations 8
+Min/max T:338.5885 341.47668
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984408, Final residual = 0.0021022402, No Iterations 28
+Min/max T:339.31481 339.33838
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4561989, Final residual = 0.0043518699, No Iterations 7
+Min/max T:338.5885 338.62006
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7057798e-05, Final residual = 1.4069078e-07, No Iterations 8
+Min/max T:338.60163 341.47668
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591209, Final residual = 0.0012176145, No Iterations 28
+Min/max T:339.31556 339.33911
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849805, Final residual = 0.0027684686, No Iterations 30
+Min/max T:338.59343 338.62069
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.3985162e-06, Final residual = 6.757973e-08, No Iterations 9
+Min/max T:338.60504 341.47668
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093817311, Final residual = 0.00089863706, No Iterations 28
+Min/max T:339.31594 339.33989
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550426, Final residual = 0.0014405626, No Iterations 9
+Min/max T:338.59348 338.61642
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.797008e-06, Final residual = 9.9019522e-08, No Iterations 6
+Min/max T:338.60529 341.47668
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789933, Final residual = 0.00045550141, No Iterations 27
+Min/max T:339.31611 339.33963
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532456, Final residual = 0.0013191417, No Iterations 29
+Min/max T:338.59409 338.61065
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8088386e-06, Final residual = 7.4110322e-08, No Iterations 7
+Min/max T:338.60579 341.47668
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694935, Final residual = 8.7946823e-08, No Iterations 51
+Min/max T:339.31621 339.3398
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.07347877, Final residual = 8.884714e-08, No Iterations 53
+Min/max T:338.59435 338.61083
+ExecutionTime = 12.07 s  ClockTime = 12 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1160
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.3774988, Final residual = 0.0026273568, No Iterations 6
+Min/max T:338.60684 341.66105
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443865, Final residual = 0.0011649014, No Iterations 29
+Min/max T:339.3337 339.4395
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176241, Final residual = 0.0013361505, No Iterations 29
+Min/max T:338.60703 338.72287
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045130492, Final residual = 3.9143499e-05, No Iterations 8
+Min/max T:338.7198 341.65676
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899681, Final residual = 0.0074559621, No Iterations 26
+Min/max T:339.43493 339.53985
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845736, Final residual = 0.0070086396, No Iterations 29
+Min/max T:338.72022 338.86772
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010206991, Final residual = 5.1761997e-06, No Iterations 8
+Min/max T:338.72533 341.65657
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453791, Final residual = 0.0033501806, No Iterations 25
+Min/max T:339.45045 339.54076
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310801, Final residual = 0.0046358212, No Iterations 7
+Min/max T:338.72538 338.86821
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022775409, Final residual = 2.1251859e-06, No Iterations 7
+Min/max T:338.75047 341.65626
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566265, Final residual = 0.0031562635, No Iterations 26
+Min/max T:339.48528 339.533
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.5701105, Final residual = 0.004717922, No Iterations 29
+Min/max T:338.74836 338.82963
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.6609575e-05, Final residual = 5.0653367e-07, No Iterations 9
+Min/max T:338.74913 341.65625
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.3271321, Final residual = 0.0027099802, No Iterations 26
+Min/max T:339.49125 339.51439
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742299, Final residual = 0.0021787345, No Iterations 28
+Min/max T:338.74908 338.789
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1192868e-05, Final residual = 3.8533388e-07, No Iterations 8
+Min/max T:338.76591 341.65623
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984386, Final residual = 0.0021022384, No Iterations 28
+Min/max T:339.49256 339.51612
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619873, Final residual = 0.0043518689, No Iterations 7
+Min/max T:338.76591 338.79746
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.7020393e-05, Final residual = 1.40382e-07, No Iterations 8
+Min/max T:338.77903 341.65623
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591177, Final residual = 0.0012176121, No Iterations 28
+Min/max T:339.4933 339.51686
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849792, Final residual = 0.0027684674, No Iterations 30
+Min/max T:338.77084 338.79809
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.3779113e-06, Final residual = 6.7431644e-08, No Iterations 9
+Min/max T:338.78245 341.65623
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093817106, Final residual = 0.00089863533, No Iterations 28
+Min/max T:339.49368 339.51763
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550419, Final residual = 0.0014405614, No Iterations 9
+Min/max T:338.77089 338.79383
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7864911e-06, Final residual = 9.8802128e-08, No Iterations 6
+Min/max T:338.78269 341.65623
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789871, Final residual = 0.00045550075, No Iterations 27
+Min/max T:339.49385 339.51737
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532447, Final residual = 0.0013191412, No Iterations 29
+Min/max T:338.7715 338.78806
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.8026823e-06, Final residual = 7.3947983e-08, No Iterations 7
+Min/max T:338.7832 341.65623
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694899, Final residual = 8.7946787e-08, No Iterations 51
+Min/max T:339.49395 339.51754
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478766, Final residual = 8.8847184e-08, No Iterations 53
+Min/max T:338.77175 338.78824
+ExecutionTime = 12.64 s  ClockTime = 13 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1165
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37699509, Final residual = 0.0026239276, No Iterations 6
+Min/max T:338.78424 341.84061
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443847, Final residual = 0.0011648961, No Iterations 29
+Min/max T:339.51145 339.61725
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176236, Final residual = 0.0013361496, No Iterations 29
+Min/max T:338.78444 338.90028
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0045032795, Final residual = 3.9058901e-05, No Iterations 8
+Min/max T:338.89721 341.83631
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899649, Final residual = 0.0074559561, No Iterations 26
+Min/max T:339.61268 339.7176
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845732, Final residual = 0.0070086388, No Iterations 29
+Min/max T:338.89763 339.04514
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010184714, Final residual = 5.1649102e-06, No Iterations 8
+Min/max T:338.90274 341.83612
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453824, Final residual = 0.0033501787, No Iterations 25
+Min/max T:339.62819 339.71851
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931084, Final residual = 0.0046358232, No Iterations 7
+Min/max T:338.90279 339.04563
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022725636, Final residual = 2.1205387e-06, No Iterations 7
+Min/max T:338.92788 341.83581
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566264, Final residual = 0.0031562649, No Iterations 26
+Min/max T:339.66302 339.71075
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011034, Final residual = 0.0047179214, No Iterations 29
+Min/max T:338.92578 339.00705
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.6420457e-05, Final residual = 5.0542879e-07, No Iterations 9
+Min/max T:338.92654 341.8358
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713206, Final residual = 0.0027099804, No Iterations 26
+Min/max T:339.66899 339.69214
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742289, Final residual = 0.0021787359, No Iterations 28
+Min/max T:338.92649 338.96642
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.110294e-05, Final residual = 3.8449285e-07, No Iterations 8
+Min/max T:338.94332 341.83579
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984365, Final residual = 0.0021022366, No Iterations 28
+Min/max T:339.6703 339.69387
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619858, Final residual = 0.0043518679, No Iterations 7
+Min/max T:338.94333 338.97488
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6983228e-05, Final residual = 1.400752e-07, No Iterations 8
+Min/max T:338.95645 341.83578
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591146, Final residual = 0.0012176096, No Iterations 28
+Min/max T:339.67105 339.69461
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849779, Final residual = 0.0027684662, No Iterations 30
+Min/max T:338.94825 338.97551
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.3574382e-06, Final residual = 6.7284504e-08, No Iterations 9
+Min/max T:338.95986 341.83578
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093816902, Final residual = 0.00089863361, No Iterations 28
+Min/max T:339.67143 339.69538
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550412, Final residual = 0.0014405601, No Iterations 9
+Min/max T:338.94831 338.97125
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7760415e-06, Final residual = 9.858613e-08, No Iterations 6
+Min/max T:338.96011 341.83578
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789809, Final residual = 0.00045550009, No Iterations 27
+Min/max T:339.6716 339.69512
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532437, Final residual = 0.0013191408, No Iterations 29
+Min/max T:338.94891 338.96547
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7965653e-06, Final residual = 7.3786681e-08, No Iterations 7
+Min/max T:338.96061 341.83578
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694863, Final residual = 8.794675e-08, No Iterations 51
+Min/max T:339.6717 339.69529
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478761, Final residual = 8.8847227e-08, No Iterations 53
+Min/max T:338.94917 338.96565
+ExecutionTime = 13.19 s  ClockTime = 13 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1170
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37649373, Final residual = 0.0026205139, No Iterations 6
+Min/max T:338.96166 342.02016
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.1244383, Final residual = 0.0011648909, No Iterations 29
+Min/max T:339.68919 339.795
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1417623, Final residual = 0.0013361486, No Iterations 29
+Min/max T:338.96186 339.0777
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044935687, Final residual = 3.8974812e-05, No Iterations 8
+Min/max T:339.07463 342.01586
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899617, Final residual = 0.0074559501, No Iterations 26
+Min/max T:339.79043 339.89536
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845728, Final residual = 0.0070086381, No Iterations 29
+Min/max T:339.07505 339.22257
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010162578, Final residual = 5.1536917e-06, No Iterations 8
+Min/max T:339.08016 342.01568
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453857, Final residual = 0.0033501769, No Iterations 25
+Min/max T:339.80595 339.89627
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4931088, Final residual = 0.0046358252, No Iterations 7
+Min/max T:339.08021 339.22306
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022676172, Final residual = 2.1159204e-06, No Iterations 7
+Min/max T:339.10531 342.01537
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566263, Final residual = 0.0031562663, No Iterations 26
+Min/max T:339.84078 339.8885
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011019, Final residual = 0.0047179208, No Iterations 29
+Min/max T:339.1032 339.18447
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.6232507e-05, Final residual = 5.0433071e-07, No Iterations 9
+Min/max T:339.10396 342.01535
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713203, Final residual = 0.0027099806, No Iterations 26
+Min/max T:339.84675 339.8699
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742278, Final residual = 0.0021787374, No Iterations 28
+Min/max T:339.10391 339.14384
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.1013564e-05, Final residual = 3.8365698e-07, No Iterations 8
+Min/max T:339.12074 342.01534
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984343, Final residual = 0.0021022348, No Iterations 28
+Min/max T:339.84806 339.87163
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619842, Final residual = 0.0043518669, No Iterations 7
+Min/max T:339.12075 339.1523
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.694629e-05, Final residual = 1.3977028e-07, No Iterations 8
+Min/max T:339.13387 342.01534
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591114, Final residual = 0.0012176072, No Iterations 28
+Min/max T:339.8488 339.87236
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849767, Final residual = 0.0027684651, No Iterations 30
+Min/max T:339.12568 339.15293
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.3370907e-06, Final residual = 6.7138264e-08, No Iterations 9
+Min/max T:339.13729 342.01534
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093816699, Final residual = 0.00089863189, No Iterations 28
+Min/max T:339.84918 339.87313
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550405, Final residual = 0.0014405589, No Iterations 9
+Min/max T:339.12573 339.14867
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7656559e-06, Final residual = 9.8371461e-08, No Iterations 6
+Min/max T:339.13753 342.01534
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789746, Final residual = 0.00045549944, No Iterations 27
+Min/max T:339.84935 339.87288
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532428, Final residual = 0.0013191403, No Iterations 29
+Min/max T:339.12633 339.1429
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7904857e-06, Final residual = 7.3626364e-08, No Iterations 7
+Min/max T:339.13803 342.01534
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694828, Final residual = 8.7946713e-08, No Iterations 51
+Min/max T:339.84945 339.87305
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478756, Final residual = 8.884727e-08, No Iterations 53
+Min/max T:339.12659 339.14308
+ExecutionTime = 13.74 s  ClockTime = 14 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1175
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37599453, Final residual = 0.0026171143, No Iterations 6
+Min/max T:339.13908 342.19971
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443813, Final residual = 0.0011648857, No Iterations 29
+Min/max T:339.86695 339.97276
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176225, Final residual = 0.0013361477, No Iterations 29
+Min/max T:339.13928 339.25513
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044839187, Final residual = 3.8891247e-05, No Iterations 8
+Min/max T:339.25206 342.19542
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899585, Final residual = 0.0074559442, No Iterations 26
+Min/max T:339.96819 340.07312
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845725, Final residual = 0.0070086373, No Iterations 29
+Min/max T:339.25248 339.4
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010140576, Final residual = 5.1425415e-06, No Iterations 8
+Min/max T:339.25759 342.19523
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453889, Final residual = 0.0033501751, No Iterations 25
+Min/max T:339.98371 340.07403
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310918, Final residual = 0.0046358271, No Iterations 7
+Min/max T:339.25764 339.4005
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022627009, Final residual = 2.1113302e-06, No Iterations 7
+Min/max T:339.28274 342.19492
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566263, Final residual = 0.0031562676, No Iterations 26
+Min/max T:340.01854 340.06627
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57011004, Final residual = 0.0047179203, No Iterations 29
+Min/max T:339.28063 339.36191
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.6045694e-05, Final residual = 5.0323926e-07, No Iterations 9
+Min/max T:339.28139 342.19491
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.327132, Final residual = 0.0027099809, No Iterations 26
+Min/max T:340.02451 340.04766
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742268, Final residual = 0.0021787388, No Iterations 28
+Min/max T:339.28134 339.32127
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.0924728e-05, Final residual = 3.8282615e-07, No Iterations 8
+Min/max T:339.29817 342.19489
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984322, Final residual = 0.002102233, No Iterations 28
+Min/max T:340.02582 340.04939
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619826, Final residual = 0.0043518659, No Iterations 7
+Min/max T:339.29818 339.32974
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6909576e-05, Final residual = 1.3946721e-07, No Iterations 8
+Min/max T:339.3113 342.19489
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591082, Final residual = 0.0012176048, No Iterations 28
+Min/max T:340.02656 340.05012
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849754, Final residual = 0.0027684639, No Iterations 30
+Min/max T:339.30311 339.33037
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.3168656e-06, Final residual = 6.6992905e-08, No Iterations 9
+Min/max T:339.31472 342.19489
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093816497, Final residual = 0.00089863017, No Iterations 28
+Min/max T:340.02694 340.05089
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550398, Final residual = 0.0014405577, No Iterations 9
+Min/max T:339.30316 339.3261
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7553329e-06, Final residual = 9.815809e-08, No Iterations 6
+Min/max T:339.31496 342.19489
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789684, Final residual = 0.00045549878, No Iterations 27
+Min/max T:340.02711 340.05064
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532418, Final residual = 0.0013191399, No Iterations 29
+Min/max T:339.30377 339.32033
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7844427e-06, Final residual = 7.346701e-08, No Iterations 7
+Min/max T:339.31546 342.19489
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694792, Final residual = 8.7946675e-08, No Iterations 51
+Min/max T:340.02721 340.05081
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478751, Final residual = 8.8847311e-08, No Iterations 53
+Min/max T:339.30402 339.32051
+ExecutionTime = 14.28 s  ClockTime = 15 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1180
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37549749, Final residual = 0.0026137289, No Iterations 6
+Min/max T:339.31651 342.37926
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443796, Final residual = 0.0011648805, No Iterations 29
+Min/max T:340.04471 340.15053
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176219, Final residual = 0.0013361468, No Iterations 29
+Min/max T:339.31671 339.43256
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044743285, Final residual = 3.8808199e-05, No Iterations 8
+Min/max T:339.42949 342.37497
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899553, Final residual = 0.0074559382, No Iterations 26
+Min/max T:340.14595 340.25089
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845721, Final residual = 0.0070086366, No Iterations 29
+Min/max T:339.42992 339.57745
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010118705, Final residual = 5.1314573e-06, No Iterations 8
+Min/max T:339.43502 342.37478
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453921, Final residual = 0.0033501733, No Iterations 25
+Min/max T:340.16147 340.2518
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310957, Final residual = 0.004635829, No Iterations 7
+Min/max T:339.43508 339.57794
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022578134, Final residual = 2.1067669e-06, No Iterations 7
+Min/max T:339.46017 342.37447
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566262, Final residual = 0.0031562689, No Iterations 26
+Min/max T:340.1963 340.24403
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57010989, Final residual = 0.0047179197, No Iterations 29
+Min/max T:339.45807 339.53935
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.5859977e-05, Final residual = 5.0215419e-07, No Iterations 9
+Min/max T:339.45883 342.37446
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713197, Final residual = 0.0027099811, No Iterations 26
+Min/max T:340.20228 340.22543
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742257, Final residual = 0.0021787402, No Iterations 28
+Min/max T:339.45878 339.49871
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.0836414e-05, Final residual = 3.820002e-07, No Iterations 8
+Min/max T:339.47561 342.37444
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.259843, Final residual = 0.0021022312, No Iterations 28
+Min/max T:340.20358 340.22716
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619811, Final residual = 0.004351865, No Iterations 7
+Min/max T:339.47562 339.50718
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6873077e-05, Final residual = 1.3916592e-07, No Iterations 8
+Min/max T:339.48874 342.37444
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591051, Final residual = 0.0012176024, No Iterations 28
+Min/max T:340.20433 340.22789
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849741, Final residual = 0.0027684627, No Iterations 30
+Min/max T:339.48055 339.5078
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.2967597e-06, Final residual = 6.68484e-08, No Iterations 9
+Min/max T:339.49216 342.37444
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093816295, Final residual = 0.00089862847, No Iterations 28
+Min/max T:340.20471 340.22866
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550391, Final residual = 0.0014405565, No Iterations 9
+Min/max T:339.4806 339.50354
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7450706e-06, Final residual = 9.7945979e-08, No Iterations 6
+Min/max T:339.4924 342.37444
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789623, Final residual = 0.00045549813, No Iterations 27
+Min/max T:340.20488 340.22841
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532409, Final residual = 0.0013191394, No Iterations 29
+Min/max T:339.4812 339.49777
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7784353e-06, Final residual = 7.3308593e-08, No Iterations 7
+Min/max T:339.4929 342.37444
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694757, Final residual = 8.7946636e-08, No Iterations 51
+Min/max T:340.20498 340.22858
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478746, Final residual = 8.8847353e-08, No Iterations 53
+Min/max T:339.48146 339.49795
+ExecutionTime = 14.82 s  ClockTime = 15 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1185
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37500263, Final residual = 0.0026103579, No Iterations 6
+Min/max T:339.49395 342.55881
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443779, Final residual = 0.0011648752, No Iterations 29
+Min/max T:340.22248 340.3283
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176214, Final residual = 0.0013361459, No Iterations 29
+Min/max T:339.49415 339.61001
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044647955, Final residual = 3.8725645e-05, No Iterations 8
+Min/max T:339.60694 342.55452
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899521, Final residual = 0.0074559323, No Iterations 26
+Min/max T:340.32372 340.42866
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845717, Final residual = 0.0070086358, No Iterations 29
+Min/max T:339.60736 339.7549
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010096964, Final residual = 5.120439e-06, No Iterations 8
+Min/max T:339.61247 342.55433
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453952, Final residual = 0.0033501715, No Iterations 25
+Min/max T:340.33924 340.42957
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49310995, Final residual = 0.0046358308, No Iterations 7
+Min/max T:339.61252 339.75539
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022529555, Final residual = 2.1022314e-06, No Iterations 7
+Min/max T:339.63762 342.55402
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566261, Final residual = 0.0031562703, No Iterations 26
+Min/max T:340.37407 340.4218
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57010974, Final residual = 0.0047179192, No Iterations 29
+Min/max T:339.63551 339.71679
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.5675384e-05, Final residual = 5.0107567e-07, No Iterations 9
+Min/max T:339.63627 342.55401
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713195, Final residual = 0.0027099814, No Iterations 26
+Min/max T:340.38005 340.4032
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742247, Final residual = 0.0021787416, No Iterations 28
+Min/max T:339.63623 339.67616
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.0748633e-05, Final residual = 3.8117924e-07, No Iterations 8
+Min/max T:339.65306 342.554
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984279, Final residual = 0.0021022294, No Iterations 28
+Min/max T:340.38136 340.40493
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619795, Final residual = 0.004351864, No Iterations 7
+Min/max T:339.65306 339.68462
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6836799e-05, Final residual = 1.3886647e-07, No Iterations 8
+Min/max T:339.66619 342.55399
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15591019, Final residual = 0.0012176, No Iterations 28
+Min/max T:340.3821 340.40567
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849729, Final residual = 0.0027684616, No Iterations 30
+Min/max T:339.65799 339.68525
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.2767752e-06, Final residual = 6.6704767e-08, No Iterations 9
+Min/max T:339.6696 342.55399
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093816094, Final residual = 0.00089862676, No Iterations 28
+Min/max T:340.38248 340.40643
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550384, Final residual = 0.0014405552, No Iterations 9
+Min/max T:339.65804 339.68099
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7348703e-06, Final residual = 9.7735155e-08, No Iterations 6
+Min/max T:339.66985 342.55399
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789561, Final residual = 0.00045549749, No Iterations 27
+Min/max T:340.38265 340.40618
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.155324, Final residual = 0.001319139, No Iterations 29
+Min/max T:339.65865 339.67521
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7724642e-06, Final residual = 7.3151131e-08, No Iterations 7
+Min/max T:339.67035 342.55399
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694722, Final residual = 8.7946597e-08, No Iterations 51
+Min/max T:340.38275 340.40635
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.07347874, Final residual = 8.8847393e-08, No Iterations 53
+Min/max T:339.6589 339.67539
+ExecutionTime = 15.37 s  ClockTime = 16 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1190
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37450991, Final residual = 0.002607001, No Iterations 6
+Min/max T:339.6714 342.73837
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443763, Final residual = 0.00116487, No Iterations 29
+Min/max T:340.40025 340.50607
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176209, Final residual = 0.0013361451, No Iterations 29
+Min/max T:339.6716 339.78746
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.004455319, Final residual = 3.8643579e-05, No Iterations 8
+Min/max T:339.78439 342.73407
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.9089949, Final residual = 0.0074559264, No Iterations 26
+Min/max T:340.5015 340.60644
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845714, Final residual = 0.0070086351, No Iterations 29
+Min/max T:339.78481 339.93235
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010075353, Final residual = 5.1094865e-06, No Iterations 8
+Min/max T:339.78992 342.73389
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41453983, Final residual = 0.0033501697, No Iterations 25
+Min/max T:340.51702 340.60735
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49311032, Final residual = 0.0046358327, No Iterations 7
+Min/max T:339.78997 339.93285
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022481267, Final residual = 2.0977231e-06, No Iterations 7
+Min/max T:339.81507 342.73358
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566261, Final residual = 0.0031562716, No Iterations 26
+Min/max T:340.55185 340.59958
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57010959, Final residual = 0.0047179186, No Iterations 29
+Min/max T:339.81296 339.89425
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.549189e-05, Final residual = 5.0000356e-07, No Iterations 9
+Min/max T:339.81373 342.73356
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713192, Final residual = 0.0027099816, No Iterations 26
+Min/max T:340.55782 340.58098
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742237, Final residual = 0.002178743, No Iterations 28
+Min/max T:339.81368 339.85361
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.0661376e-05, Final residual = 3.8036317e-07, No Iterations 8
+Min/max T:339.83051 342.73355
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984258, Final residual = 0.0021022276, No Iterations 28
+Min/max T:340.55913 340.58271
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4561978, Final residual = 0.004351863, No Iterations 7
+Min/max T:339.83051 339.86208
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6800737e-05, Final residual = 1.385688e-07, No Iterations 8
+Min/max T:339.84364 342.73355
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15590988, Final residual = 0.0012175976, No Iterations 28
+Min/max T:340.55988 340.58345
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849717, Final residual = 0.0027684605, No Iterations 30
+Min/max T:339.83545 339.86271
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.2569098e-06, Final residual = 6.6561988e-08, No Iterations 9
+Min/max T:339.84706 342.73355
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093815894, Final residual = 0.00089862507, No Iterations 28
+Min/max T:340.56026 340.58421
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550377, Final residual = 0.001440554, No Iterations 9
+Min/max T:339.8355 339.85844
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7247309e-06, Final residual = 9.7525592e-08, No Iterations 6
+Min/max T:339.8473 342.73355
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789499, Final residual = 0.00045549684, No Iterations 27
+Min/max T:340.56043 340.58396
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1553239, Final residual = 0.0013191385, No Iterations 29
+Min/max T:339.8361 339.85267
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7665286e-06, Final residual = 7.2994605e-08, No Iterations 7
+Min/max T:339.8478 342.73355
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694687, Final residual = 8.7946558e-08, No Iterations 51
+Min/max T:340.56053 340.58413
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478735, Final residual = 8.8847432e-08, No Iterations 53
+Min/max T:339.83636 339.85285
+ExecutionTime = 15.94 s  ClockTime = 16 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1195
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.37401932, Final residual = 0.002603658, No Iterations 6
+Min/max T:339.84885 342.91792
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443746, Final residual = 0.0011648648, No Iterations 29
+Min/max T:340.57803 340.68386
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176204, Final residual = 0.0013361443, No Iterations 29
+Min/max T:339.84905 339.96492
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044458987, Final residual = 3.8561998e-05, No Iterations 8
+Min/max T:339.96185 342.91362
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899458, Final residual = 0.0074559206, No Iterations 26
+Min/max T:340.67928 340.78423
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.9284571, Final residual = 0.0070086344, No Iterations 29
+Min/max T:339.96227 340.10982
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010053873, Final residual = 5.0986006e-06, No Iterations 8
+Min/max T:339.96738 342.91344
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41454014, Final residual = 0.0033501679, No Iterations 25
+Min/max T:340.6948 340.78513
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49311069, Final residual = 0.0046358345, No Iterations 7
+Min/max T:339.96743 340.11031
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022433274, Final residual = 2.0932423e-06, No Iterations 7
+Min/max T:339.99253 342.91313
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.3656626, Final residual = 0.0031562728, No Iterations 26
+Min/max T:340.72963 340.77737
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57010944, Final residual = 0.004717918, No Iterations 29
+Min/max T:339.99042 340.07171
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.5309514e-05, Final residual = 4.9893797e-07, No Iterations 9
+Min/max T:339.99119 342.91312
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713189, Final residual = 0.0027099819, No Iterations 26
+Min/max T:340.73561 340.75877
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742226, Final residual = 0.0021787443, No Iterations 28
+Min/max T:339.99114 340.03108
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.0574649e-05, Final residual = 3.7955206e-07, No Iterations 8
+Min/max T:340.00797 342.9131
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984237, Final residual = 0.0021022259, No Iterations 28
+Min/max T:340.73692 340.7605
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.45619765, Final residual = 0.0043518621, No Iterations 7
+Min/max T:340.00798 340.03954
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6764895e-05, Final residual = 1.3827294e-07, No Iterations 8
+Min/max T:340.0211 342.9131
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15590957, Final residual = 0.0012175952, No Iterations 28
+Min/max T:340.73766 340.76123
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849704, Final residual = 0.0027684593, No Iterations 30
+Min/max T:340.01291 340.04017
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.2371649e-06, Final residual = 6.6420075e-08, No Iterations 9
+Min/max T:340.02452 342.9131
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093815695, Final residual = 0.00089862337, No Iterations 28
+Min/max T:340.73804 340.76199
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.1655037, Final residual = 0.0014405529, No Iterations 9
+Min/max T:340.01296 340.03591
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7146529e-06, Final residual = 9.7317305e-08, No Iterations 6
+Min/max T:340.02476 342.9131
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789438, Final residual = 0.0004554962, No Iterations 27
+Min/max T:340.73821 340.76175
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532381, Final residual = 0.0013191381, No Iterations 29
+Min/max T:340.01356 340.03013
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.760629e-06, Final residual = 7.2839025e-08, No Iterations 7
+Min/max T:340.02526 342.9131
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694652, Final residual = 8.7946518e-08, No Iterations 51
+Min/max T:340.73831 340.76192
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478729, Final residual = 8.8847471e-08, No Iterations 53
+Min/max T:340.01382 340.03031
+ExecutionTime = 16.5 s  ClockTime = 17 s
+
+Region: battery_cells Diffusion Number mean: 1.3584505 max: 89.866414
+Region: tab_pos Diffusion Number mean: 1456.2088 max: 13007.137
+Region: tab_neg Diffusion Number mean: 2033.3697 max: 20230.123
+Time = 1200
+
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.3735309, Final residual = 0.0026003293, No Iterations 6
+Min/max T:340.02631 343.09747
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.12443729, Final residual = 0.0011648596, No Iterations 29
+Min/max T:340.75581 340.86164
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.14176198, Final residual = 0.0013361435, No Iterations 29
+Min/max T:340.02651 340.14239
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0044365339, Final residual = 3.8480896e-05, No Iterations 8
+Min/max T:340.13931 343.09318
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.90899427, Final residual = 0.0074559147, No Iterations 26
+Min/max T:340.85706 340.96202
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.92845707, Final residual = 0.0070086337, No Iterations 29
+Min/max T:340.13974 340.28729
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.0010032523, Final residual = 5.0877803e-06, No Iterations 8
+Min/max T:340.14485 343.09299
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.41454044, Final residual = 0.0033501662, No Iterations 25
+Min/max T:340.87258 340.96292
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.49311105, Final residual = 0.0046358363, No Iterations 7
+Min/max T:340.1449 340.28778
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 0.00022385567, Final residual = 2.0887884e-06, No Iterations 7
+Min/max T:340.17 343.09268
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.36566259, Final residual = 0.0031562741, No Iterations 26
+Min/max T:340.90742 340.95516
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.57010929, Final residual = 0.0047179175, No Iterations 29
+Min/max T:340.16789 340.24918
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 8.5128229e-05, Final residual = 4.9787873e-07, No Iterations 9
+Min/max T:340.16865 343.09267
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.32713186, Final residual = 0.0027099821, No Iterations 26
+Min/max T:340.9134 340.93656
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.30742216, Final residual = 0.0021787457, No Iterations 28
+Min/max T:340.16861 340.20854
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.048844e-05, Final residual = 3.787458e-07, No Iterations 8
+Min/max T:340.18544 343.09265
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.25984216, Final residual = 0.0021022242, No Iterations 28
+Min/max T:340.91471 340.93829
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.4561975, Final residual = 0.0043518612, No Iterations 7
+Min/max T:340.18544 340.21701
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 1.6729267e-05, Final residual = 1.3797886e-07, No Iterations 8
+Min/max T:340.19857 343.09265
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.15590926, Final residual = 0.0012175928, No Iterations 28
+Min/max T:340.91545 340.93902
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.27849692, Final residual = 0.0027684582, No Iterations 30
+Min/max T:340.19037 340.21764
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 9.2175384e-06, Final residual = 6.6279012e-08, No Iterations 9
+Min/max T:340.20199 343.09265
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.093815496, Final residual = 0.00089862169, No Iterations 28
+Min/max T:340.91583 340.93978
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.16550363, Final residual = 0.0014405517, No Iterations 9
+Min/max T:340.19043 340.21337
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 4.7046353e-06, Final residual = 9.7110271e-08, No Iterations 6
+Min/max T:340.20223 343.09265
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.047789377, Final residual = 0.00045549556, No Iterations 27
+Min/max T:340.916 340.93954
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.15532372, Final residual = 0.0013191377, No Iterations 29
+Min/max T:340.19103 340.2076
+
+Solving for solid region battery_cells
+DICPCG:  Solving for h, Initial residual = 2.7547647e-06, Final residual = 7.2684378e-08, No Iterations 7
+Min/max T:340.20273 343.09265
+
+Solving for solid region tab_pos
+DICPCG:  Solving for h, Initial residual = 0.026694617, Final residual = 8.7946478e-08, No Iterations 51
+Min/max T:340.9161 340.93971
+
+Solving for solid region tab_neg
+DICPCG:  Solving for h, Initial residual = 0.073478723, Final residual = 8.8847508e-08, No Iterations 53
+Min/max T:340.19129 340.20778
+ExecutionTime = 17.09 s  ClockTime = 17 s
+
+End
+

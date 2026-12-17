@@ -1,0 +1,36 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : postProcess -region tab_neg -time 0 -func writeCellVolumes
+Date   : Dec 17 2026
+Time   : 17:41:54
+Host   : DESKTOP-ON5BKVJ
+PID    : 2142
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_3d_3C
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh tab_neg for time = 0
+
+Time = 0
+
+Reading fields:
+
+Executing functionObjects
+writeCellVolumes writeCellVolumes write:
+    writing cell-volumes field V to 0
+
+End
+

@@ -11,3 +11,12 @@
 Thumbs.db
 .vscode/
 **/*.save
+
+# Phase 2 generated run outputs and post-processing fields (keep 0/, system/, constant/, logs)
+phase2_3d_*/[1-9]*/
+phase2_3d_*/0/*/C
+phase2_3d_*/0/*/Cx
+phase2_3d_*/0/*/Cy
+phase2_3d_*/0/*/Cz
+phase2_3d_*/0/*/V
+phase2_3d_*/blade.msh

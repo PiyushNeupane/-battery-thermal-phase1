@@ -1,0 +1,96 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : foamToVTK -region battery_cells -fields T
+Date   : Dec 17 2026
+Time   : 17:41:54
+Host   : DESKTOP-ON5BKVJ
+PID    : 2146
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_3d_3C
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Including fields (T)
+
+Create time
+
+Initial memory 219032 kB
+Create mesh for time = 0
+
+VTK mesh topology: 0.31 s, 232436 kB
+Time: 0
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_0/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_0/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_0/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_0/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.43 s, 277228 kB
+Time: 150
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_30/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_30/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_30/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_30/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.14 s, 277228 kB
+Time: 300
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_60/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_60/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_60/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_60/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.14 s, 277228 kB
+Time: 450
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_90/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_90/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_90/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_90/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.15 s, 277228 kB
+Time: 600
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_120/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_120/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_120/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_120/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.13 s, 277228 kB
+Time: 750
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_150/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_150/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_150/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_150/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.15 s, 277228 kB
+Time: 900
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_180/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_180/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_180/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_180/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.14 s, 277228 kB
+Time: 1050
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_210/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_210/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_210/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_210/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.14 s, 277228 kB
+Time: 1200
+    volScalar    : T
+    Internal  : "VTK/battery_cells/phase2_3d_3C_240/internal.vtu"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_240/boundary/body_wall.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_240/boundary/battery_cells_to_tab_neg.vtp"
+    Boundary  : "VTK/battery_cells/phase2_3d_3C_240/boundary/battery_cells_to_tab_pos.vtp"
+Wrote in 0.14 s, 277228 kB
+
+End: 1.87 s, 281004 kB (peak)
+

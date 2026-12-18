@@ -42,3 +42,15 @@ python plot_phase2_slices.py
 
 The scripts contain the WSL case paths and the Windows output folder at the top;
 edit `WSL_ROOT`, `CASES` and `OUT_DIR` if the project moves.
+
+## Combined ParaView series
+
+After `foamToVTK` has written the three region folders, run:
+
+```bash
+python3 make_combined_vtk.py
+```
+
+This creates `VTK/phase2_3d_1C_all.vtm.series` and
+`VTK/phase2_3d_3C_all.vtm.series`. Open the `_all.vtm.series` file in ParaView
+to load the body and both tabs together as one multiblock time series.

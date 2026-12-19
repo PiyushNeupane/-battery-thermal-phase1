@@ -144,3 +144,46 @@ Same commands in `phase2_3d_3C`.
   conditions for a cooled-cell hotspot study.
 - Constant properties and a uniform body heat source are used; local current collection
   and tab Joule heating are neglected.
+
+---
+
+## Phase 2 redo: 3D 400 Ah energy-storage Blade cell (Wang et al. 2026)
+
+The 202 Ah baseline above is superseded for Phase 2 by the 400 Ah
+960 x 27 x 122 mm energy-storage Blade cell from:
+
+> Wang et al., *Batteries* 2026, 12, 412. https://doi.org/10.3390/batteries12100412
+
+Three `chtMultiRegionFoam` solid-only cases were built with the paper's
+3-zone heat-source scheme (zones A 0-60 mm, B 60-890 mm, C 890-960 mm,
+digitised from Fig. 11) and `h = 13 W/m2K`, `Ta = T0 = 300.15 K` on all walls:
+
+| Case | Current | Duration | Heat source | Purpose |
+|---|---:|---:|---|---|
+| `phase2_400Ah_0p5C` | 200 A | 7200 s | digitised 3-zone q(t) + calibrated end-cover source | validation vs Tables 2-3 |
+| `phase2_400Ah_1C` | 400 A | 3600 s | q x 4, time x 0.5, cover x 4 | prediction |
+| `phase2_400Ah_3C` | 1200 A | 1200 s | q x 36, time / 6, cover x 36 | prediction |
+
+Key assumptions (all documented in `phase2_400Ah/README.md`):
+`rho = 3340 kg/m3`, `cp = 1050 J/kgK`, isotropic `k = 2 W/mK` for the body;
+Al positive and Cu negative tabs; the paper's cover heat source
+`P_cover = I_app^2 R_cover` is lumped into the end zones A and C, with the
+unpublished `R_cover` calibrated at 0.5C from a linear unit-response CFD run.
+
+Results and validation tables are in `phase2_400Ah/results/`.
+
+## Phase 3 CAD: 6-cell 400 Ah sub-pack + cold plate
+
+`phase3_cad/make_phase3_subpack.py` (gmsh 4.15 OCC) builds the Phase 3 CAD:
+
+- six 400 Ah Blade cells (960 x 27 x 122 mm, reference-style lugs) on a
+  30 mm pitch along Y (177 mm stack width, 3 mm gaps);
+- aluminium liquid cold plate 960 x 207 x 26 mm: 2 mm top wall, 160 x 20 mm
+  straight rectangular coolant channel, 4 mm base, 22 mm end headers with
+  dia. 14 mm ports and dia. 20 x 12 mm nozzles;
+- separate closed coolant fluid volume for conjugate heat transfer meshing;
+- two 4 mm side compression plates.
+
+Outputs in `phase3_cad/`: `phase3_6cell_subpack.step`,
+`phase3_6cell_subpack.stl`, `phase3_6cell_subpack_preview.png`,
+`phase3_6cell_subpack_meta.json` and `README.md`.

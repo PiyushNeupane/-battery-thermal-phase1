@@ -1,0 +1,298 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : chtMultiRegionFoam
+Date   : Dec 19 2026
+Time   : 13:35:28
+Host   : DESKTOP-ON5BKVJ
+PID    : 1162
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase3_sim/smoke_impl_nolayer
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create fluid mesh for region coolant for time = 0
+
+Create solid mesh for region cells for time = 0
+
+Create solid mesh for region plate for time = 0
+
+*** Reading fluid mesh thermophysical properties for region coolant
+
+    Adding to thermoFluid
+
+Selecting thermodynamics package 
+{
+    type            heRhoThermo;
+    mixture         pureMixture;
+    transport       const;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to rhoFluid
+
+    Adding to UFluid
+
+    Adding to phiFluid
+
+    Adding to hRefFluid
+
+    Adding to ghFluid
+
+    Adding to ghfFluid
+
+    Adding to turbulenceFluid
+
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+    Adding to reactionFluid
+
+Combustion model not active: combustionProperties not found
+Selecting combustion model none
+    Adding to radiationFluid
+
+Selecting radiationModel none
+    Adding to KFluid
+
+    Adding to dpdtFluid
+
+    Adding to fieldsFluid
+
+    Adding to QdotFluid
+
+    Adding MRF
+
+No MRF models present
+
+    Adding fvOptions
+
+*** Reading solid mesh thermophysical properties for region cells
+
+    Adding to thermos
+
+Selecting thermodynamics package 
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constAnIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to radiations
+
+Selecting radiationModel none
+    Adding fvOptions
+
+Creating finite volume options from "constant/fvOptions"
+
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: heatSource_zoneA
+    - selecting cells using cellZones (zoneA)
+    - selected 4608 cell(s) with volume 0.00118584
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: heatSource_zoneB
+    - selecting cells using cellZones (zoneB)
+    - selected 63744 cell(s) with volume 0.01640412
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: heatSource_zoneC
+    - selecting cells using cellZones (zoneC)
+    - selected 5376 cell(s) with volume 0.00138348
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: coverHeat_zoneA
+    - selecting cells using cellZones (zoneA)
+    - selected 4608 cell(s) with volume 0.00118584
+Selecting finite volume options type scalarSemiImplicitSource
+    Source: coverHeat_zoneC
+    - selecting cells using cellZones (zoneC)
+    - selected 5376 cell(s) with volume 0.00138348
+    Adding coordinateSystems
+
+*** Reading solid mesh thermophysical properties for region plate
+
+    Adding to thermos
+
+Selecting thermodynamics package 
+{
+    type            heSolidThermo;
+    mixture         pureMixture;
+    transport       constIso;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to radiations
+
+Selecting radiationModel none
+    Adding fvOptions
+
+Creating finite volume options from "constant/fvOptions"
+
+Region: coolant Courant Number mean: 1.0448169 max: 1.3020834
+Region: cells Diffusion Number mean: 0.26943321 max: 3.6279634
+Region: plate Diffusion Number mean: 16.704466 max: 341.85595
+Create fvMatrixAssembly.
+Region: coolant Courant Number mean: 1.0448169 max: 1.3020834
+Region: cells Diffusion Number mean: 0.26943321 max: 3.6279634
+Region: plate Diffusion Number mean: 16.704466 max: 341.85595
+Time = 1
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+
+Solving energy coupled regions 
+Creating lduPrimitiveAssembly: lduAssembly2
+DILUPBiCGStab:  Solving for h, Initial residual = 0.026359253, Final residual = 9.2036739e-11, No Iterations 27
+
+Solving for fluid region coolant
+GAMG:  Solving for p_rgh, Initial residual = 0.99923193, Final residual = 0.0051531792, No Iterations 3
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 41.486591, global = -0.04063036, cumulative = -0.04063036
+GAMG:  Solving for p_rgh, Initial residual = 0.9505349, Final residual = 0.0027800325, No Iterations 6
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.18534794, global = -0.0012305824, cumulative = -0.041860942
+Min/max T:298.15 300.14581
+ExecutionTime = 3.19 s  ClockTime = 4 s
+
+volFieldValue cellsTMean write:
+    volAverage(cells) of T = 300.15013
+
+volFieldValue cellsTMax write:
+    max(cells) of T = 300.16689
+
+volFieldValue cellsTMin write:
+    min(cells) of T = 300.07804
+
+volFieldValue plateTMean write:
+    volAverage(plate) of T = 299.89479
+
+volFieldValue plateTMax write:
+    max(plate) of T = 300.15
+
+volFieldValue plateTMin write:
+    min(plate) of T = 298.81819
+
+volFieldValue coolantTMean write:
+    volAverage(coolant) of T = 298.15502
+
+volFieldValue coolantTMax write:
+    max(coolant) of T = 298.19478
+
+volFieldValue coolantTMin write:
+    min(coolant) of T = 298.15
+
+Region: coolant Courant Number mean: 3.3677303 max: 34.626926
+Region: cells Diffusion Number mean: 0.26943321 max: 3.6279634
+Region: plate Diffusion Number mean: 16.704466 max: 341.85595
+Time = 2
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+
+Solving energy coupled regions 
+Using lduPrimitiveAssembly: lduAssembly2
+DILUPBiCGStab:  Solving for h, Initial residual = 0.021786094, Final residual = 7.9694302e-11, No Iterations 25
+
+Solving for fluid region coolant
+GAMG:  Solving for p_rgh, Initial residual = 0.92051325, Final residual = 0.0087099023, No Iterations 5
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.13813812, global = 0.016366741, cumulative = -0.025494202
+GAMG:  Solving for p_rgh, Initial residual = 0.39884456, Final residual = 0.0038111712, No Iterations 45
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.0055938901, global = -0.00086715682, cumulative = -0.026361358
+Min/max T:298.15 299.99393
+ExecutionTime = 4.73 s  ClockTime = 5 s
+
+volFieldValue cellsTMean write:
+    volAverage(cells) of T = 300.14875
+
+volFieldValue cellsTMax write:
+    max(cells) of T = 300.17175
+
+volFieldValue cellsTMin write:
+    min(cells) of T = 299.96724
+
+volFieldValue plateTMean write:
+    volAverage(plate) of T = 299.71319
+
+volFieldValue plateTMax write:
+    max(plate) of T = 300.15
+
+volFieldValue plateTMin write:
+    min(plate) of T = 297.87761
+
+volFieldValue coolantTMean write:
+    volAverage(coolant) of T = 298.19082
+
+volFieldValue coolantTMax write:
+    max(coolant) of T = 298.43453
+
+volFieldValue coolantTMin write:
+    min(coolant) of T = 298.15001
+
+Region: coolant Courant Number mean: 1.9055669 max: 23.502806
+Region: cells Diffusion Number mean: 0.26943321 max: 3.6279634
+Region: plate Diffusion Number mean: 16.704466 max: 341.85595
+Time = 3
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+
+Solving energy coupled regions 
+Using lduPrimitiveAssembly: lduAssembly2
+DILUPBiCGStab:  Solving for h, Initial residual = 0.015290794, Final residual = 9.02389e-11, No Iterations 25
+
+Solving for fluid region coolant
+GAMG:  Solving for p_rgh, Initial residual = 0.26245942, Final residual = 0.0024943342, No Iterations 51
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.0036111441, global = 0.0006310841, cumulative = -0.025730274
+GAMG:  Solving for p_rgh, Initial residual = 0.12242756, Final residual = 0.0012063847, No Iterations 80
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.00048686247, global = 8.8145854e-05, cumulative = -0.025642128
+Min/max T:297.87826 299.88755
+ExecutionTime = 6.99 s  ClockTime = 7 s
+
+volFieldValue cellsTMean write:
+    volAverage(cells) of T = 300.14753
+
+volFieldValue cellsTMax write:
+    max(cells) of T = 300.17465
+
+volFieldValue cellsTMin write:
+    min(cells) of T = 299.85817
+
+volFieldValue plateTMean write:
+    volAverage(plate) of T = 299.64325
+
+volFieldValue plateTMax write:
+    max(plate) of T = 300.14999
+
+volFieldValue plateTMin write:
+    min(plate) of T = 297.87304
+
+volFieldValue coolantTMean write:
+    volAverage(coolant) of T = 298.20931
+
+volFieldValue coolantTMax write:
+    max(coolant) of T = 298.582
+
+volFieldValue coolantTMin write:
+    min(coolant) of T = 298.15
+
+End
+

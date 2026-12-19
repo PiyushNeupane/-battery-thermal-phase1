@@ -1,0 +1,87 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "1100/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    cellsTMean
+    {
+        scalar
+        {
+            volAverage(cells,T) 331.3172483750483;
+        }
+    }
+    cellsTMax
+    {
+        scalar
+        {
+            max(cells,T)    354.26959734197;
+        }
+    }
+    cellsTMin
+    {
+        scalar
+        {
+            min(cells,T)    315.7766293388077;
+        }
+    }
+    plateTMean
+    {
+        scalar
+        {
+            volAverage(plate,T) 303.991501619748;
+        }
+    }
+    plateTMax
+    {
+        scalar
+        {
+            max(plate,T)    320.6799457663195;
+        }
+    }
+    plateTMin
+    {
+        scalar
+        {
+            min(plate,T)    298.218685601821;
+        }
+    }
+    coolantTMean
+    {
+        scalar
+        {
+            volAverage(coolant,T) 300.551404699519;
+        }
+    }
+    coolantTMax
+    {
+        scalar
+        {
+            max(coolant,T)  316.7554908167544;
+        }
+    }
+    coolantTMin
+    {
+        scalar
+        {
+            min(coolant,T)  298.1500019845039;
+        }
+    }
+}
+
+
+// ************************************************************************* //

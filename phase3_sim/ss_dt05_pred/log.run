@@ -1,0 +1,175 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : chtMultiRegionFoam
+Date   : Dec 19 2026
+Time   : 12:50:50
+Host   : DESKTOP-ON5BKVJ
+PID    : 1199
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase3_sim/ss_dt05_pred
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create fluid mesh for region coolant for time = 0
+
+*** Reading fluid mesh thermophysical properties for region coolant
+
+    Adding to thermoFluid
+
+Selecting thermodynamics package 
+{
+    type            heRhoThermo;
+    mixture         pureMixture;
+    transport       const;
+    thermo          hConst;
+    equationOfState rhoConst;
+    specie          specie;
+    energy          sensibleEnthalpy;
+}
+
+    Adding to rhoFluid
+
+    Adding to UFluid
+
+    Adding to phiFluid
+
+    Adding to hRefFluid
+
+    Adding to ghFluid
+
+    Adding to ghfFluid
+
+    Adding to turbulenceFluid
+
+Selecting turbulence model type laminar
+Selecting laminar stress model Stokes
+    Adding to reactionFluid
+
+Combustion model not active: combustionProperties not found
+Selecting combustion model none
+    Adding to radiationFluid
+
+Selecting radiationModel none
+    Adding to KFluid
+
+    Adding to dpdtFluid
+
+    Adding to fieldsFluid
+
+    Adding to QdotFluid
+
+    Adding MRF
+
+No MRF models present
+
+    Adding fvOptions
+
+Region: coolant Courant Number mean: 0.052240845 max: 0.065104169
+--> FOAM Warning : 
+
+    failed lookup of cells (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'cellsTMean'
+
+--> FOAM Warning : 
+
+    failed lookup of cells (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'cellsTMax'
+
+--> FOAM Warning : 
+
+    failed lookup of cells (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'cellsTMin'
+
+--> FOAM Warning : 
+
+    failed lookup of plate (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'plateTMean'
+
+--> FOAM Warning : 
+
+    failed lookup of plate (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'plateTMax'
+
+--> FOAM Warning : 
+
+    failed lookup of plate (objectRegistry ss_dt05_pred)
+    available objects of type objectRegistry:
+1(coolant)
+
+
+    From const Type& Foam::objectRegistry::lookupObject(const Foam::word&, bool) const [with Type = Foam::objectRegistry]
+    in file db/objectRegistry/objectRegistryTemplates.C at line 628.
+--> loading function object 'plateTMin'
+
+Region: coolant Courant Number mean: 0.052240845 max: 0.065104169
+Time = 0.05
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+DILUPBiCGStab:  Solving for Ux, Initial residual = 1, Final residual = 1.1718498e-12, No Iterations 2
+DILUPBiCGStab:  Solving for Uy, Initial residual = 1, Final residual = 2.6793545e-12, No Iterations 2
+DILUPBiCGStab:  Solving for Uz, Initial residual = 1, Final residual = 3.2360727e-10, No Iterations 2
+DILUPBiCGStab:  Solving for h, Initial residual = 1, Final residual = 1.9775992e-10, No Iterations 1
+Min/max T:295.62333 298.15006
+
+Solving for fluid region coolant
+GAMG:  Solving for p_rgh, Initial residual = 0.99894903, Final residual = 0.0053560588, No Iterations 3
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 0.31295381, global = 0.027385921, cumulative = 0.027385921
+GAMG:  Solving for p_rgh, Initial residual = 0.35588341, Final residual = 9.6879956e-09, No Iterations 247
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors (coolant): sum local = 4.4927912e-08, global = -1.088646e-08, cumulative = 0.02738591
+ExecutionTime = 5.95 s  ClockTime = 6 s
+
+volFieldValue coolantTMean write:
+    volAverage(coolant) of T = 298.12993
+
+volFieldValue coolantTMax write:
+    max(coolant) of T = 298.15006
+
+volFieldValue coolantTMin write:
+    min(coolant) of T = 295.62333
+
+End
+

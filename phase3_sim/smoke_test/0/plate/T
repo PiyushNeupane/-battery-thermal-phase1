@@ -1,0 +1,48 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Website:  https://openfoam.org                  |
+|   \\  /    A nd           | Version:  2412                                  |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      T;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 0 0 1 0 0 0];
+internalField   uniform 300.15;
+boundaryField
+{
+    ambient
+    {
+        type            externalWallHeatFluxTemperature;
+        mode            coefficient;
+        h               uniform 13;
+        Ta              uniform 300.15;
+        kappaMethod     solidThermo;
+        value           uniform 300.15;
+    }
+    plate_to_coolant
+    {
+        type            compressible::turbulentTemperatureRadCoupledMixed;
+        Tnbr            T;
+        kappaMethod     solidThermo;
+        value           uniform 300.15;
+    }
+    plate_to_cells
+    {
+        type            compressible::turbulentTemperatureRadCoupledMixed;
+        Tnbr            T;
+        kappaMethod     solidThermo;
+        thicknessLayers (0.001);
+        kappaLayers     (1.5);
+        value           uniform 300.15;
+    }
+}
+
+// ************************************************************************* //

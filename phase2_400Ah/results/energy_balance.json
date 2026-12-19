@@ -1,0 +1,32 @@
+{
+  "0.5C": {
+    "wall_area_m2": 0.2922738811318371,
+    "UA_W_per_K": 3.7995604547138826,
+    "C_th_J_per_K": 11089.975680000001,
+    "cover_power_per_end_W": 0.8678315443002628,
+    "max_abs_Tmean_difference_K": 0.04479698316691838,
+    "final_CFD_Tmean_K": 303.92919737070326,
+    "final_lumped_Tmean_K": 303.88440038753635,
+    "final_difference_K": 0.04479698316691838
+  },
+  "1C": {
+    "wall_area_m2": 0.2922738811318371,
+    "UA_W_per_K": 3.7995604547138826,
+    "C_th_J_per_K": 11089.975680000001,
+    "cover_power_per_end_W": 3.471326177201051,
+    "max_abs_Tmean_difference_K": 0.0566199496305444,
+    "final_CFD_Tmean_K": 310.5227686645456,
+    "final_lumped_Tmean_K": 310.46614871491505,
+    "final_difference_K": 0.0566199496305444
+  },
+  "3C": {
+    "wall_area_m2": 0.2922738811318371,
+    "UA_W_per_K": 3.7995604547138826,
+    "C_th_J_per_K": 11089.975680000001,
+    "cover_power_per_end_W": 31.24193559480946,
+    "max_abs_Tmean_difference_K": 0.0430036673673726,
+    "final_CFD_Tmean_K": 341.0010455424515,
+    "final_lumped_Tmean_K": 340.977487430579,
+    "final_difference_K": 0.023558111872489462
+  }
+}

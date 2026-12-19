@@ -1,0 +1,82 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : gmshToFoam ../mesh/blade_400Ah.msh
+Date   : Dec 19 2026
+Time   : 06:11:45
+Host   : DESKTOP-ON5BKVJ
+PID    : 1157
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_400Ah/mesh_check
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Starting to read mesh format at line 2
+Read format version 4.1  ascii 0
+
+Starting to read physical names at line 5
+Physical names:6
+    Surface 4	body_wall
+    Surface 5	tab_pos_wall
+    Surface 6	tab_neg_wall
+    Volume 1	battery_cells
+    Volume 2	tab_pos
+    Volume 3	tab_neg
+
+Starting to read points at line 148
+Vertices to be read: 23179
+Vertices read: 23179
+
+Starting to read cells at line 46640
+Cells to be read:128753
+
+Mapping region 4 to Foam patch 0
+Mapping region 5 to Foam patch 1
+Mapping region 6 to Foam patch 2
+Mapping region 1 to Foam cellZone 0
+Mapping region 2 to Foam cellZone 1
+Mapping region 3 to Foam cellZone 2
+Cells:
+    total: 103351
+    hex  : 0
+    prism: 0
+    pyr  : 0
+    tet  : 103351
+
+CellZones:
+Zone	Size
+    0	90937
+    1	6174
+    2	6240
+
+Patch 0 gets name body_wall
+Patch 1 gets name tab_pos_wall
+Patch 2 gets name tab_neg_wall
+
+--> FOAM Warning : 
+    From Foam::polyMesh::polyMesh(const Foam::IOobject&, Foam::pointField&&, const Foam::cellShapeList&, const Foam::faceListList&, const Foam::wordList&, const Foam::wordList&, const Foam::word&, const Foam::word&, const Foam::wordList&, bool)
+    in file meshes/polyMesh/polyMeshFromShapeMesh.C at line 640
+    Found 25402 undefined faces in mesh; adding to default patch defaultFaces
+Finding faces of patch 0
+Finding faces of patch 1
+Finding faces of patch 2
+
+FaceZones:
+Zone	Size
+
+Writing zone 0 to cellZone battery_cells and cellSet
+Writing zone 1 to cellZone tab_pos and cellSet
+Writing zone 2 to cellZone tab_neg and cellSet
+End
+

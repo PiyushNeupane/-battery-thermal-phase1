@@ -1,0 +1,10 @@
+phase3_6cell_1C cells patches: ['ambient', 'cells_to_plate']
+phase3_6cell_1C plate patches: ['ambient', 'plate_to_coolant', 'plate_to_cells']
+phase3_6cell_1C coolant patches: ['inlet', 'outlet', 'coolant_to_plate']
+phase3_6cell_1C cellZones: ['6', 'coolant', 'cells', '73728', '0', '1']
+built /home/piyush_neupne00/OpenFOAM/battery_project/phase3_sim/phase3_6cell_1C
+phase3_6cell_3C cells patches: ['ambient', 'cells_to_plate']
+phase3_6cell_3C plate patches: ['ambient', 'plate_to_coolant', 'plate_to_cells']
+phase3_6cell_3C coolant patches: ['inlet', 'outlet', 'coolant_to_plate']
+phase3_6cell_3C cellZones: ['6', 'coolant', 'cells', '73728', '0', '1']
+built /home/piyush_neupne00/OpenFOAM/battery_project/phase3_sim/phase3_6cell_3C

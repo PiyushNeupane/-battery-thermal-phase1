@@ -1,0 +1,50 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       polyBoundaryMesh;
+    location    "constant/battery_cells/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+3
+(
+    body_wall
+    {
+        type            patch;
+        physicalType    patch;
+        nFaces          21984;
+        startFace       170586;
+    }
+    battery_cells_to_tab_pos
+    {
+        type            mappedWall;
+        inGroups        1(wall);
+        nFaces          296;
+        startFace       192570;
+        sampleMode      nearestPatchFace;
+        sampleRegion    tab_pos;
+        samplePatch     tab_pos_to_battery_cells;
+    }
+    battery_cells_to_tab_neg
+    {
+        type            mappedWall;
+        inGroups        1(wall);
+        nFaces          296;
+        startFace       192866;
+        sampleMode      nearestPatchFace;
+        sampleRegion    tab_neg;
+        samplePatch     tab_neg_to_battery_cells;
+    }
+)
+
+// ************************************************************************* //

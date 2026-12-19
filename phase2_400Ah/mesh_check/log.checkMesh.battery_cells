@@ -1,0 +1,97 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : checkMesh -region battery_cells
+Date   : Dec 19 2026
+Time   : 06:13:54
+Host   : DESKTOP-ON5BKVJ
+PID    : 2058
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_400Ah/mesh_check
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Check mesh...
+
+Time = 0
+
+Mesh stats battery_cells
+    points:           20427
+    faces:            193162
+    internal faces:   170586
+    cells:            90937
+    faces per cell:   4
+    boundary patches: 3
+    point zones:      0
+    face zones:       0
+    cell zones:       3
+
+Overall number of cells of each type:
+    hexahedra:     0
+    prisms:        0
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    90937
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points     Surface topology
+    body_wall           21984    11038    ok (non-closed singly connected)  
+    battery_cells_to_tab_pos296      172      ok (non-closed singly connected)  
+    battery_cells_to_tab_neg296      172      ok (non-closed singly connected)  
+    ".*"                22576    11290    ok (closed singly connected)      
+
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    CellZone            Cells        Points       Volume       BoundingBox
+    zoneA               13435        3001         0.00019764   (0 0 0) (0.06 0.027 0.122)
+    zoneB               63466        14589        0.00273402   (0.06 0 0) (0.89 0.027 0.122)
+    zoneC               14036        3143         0.00023058   (0.89 0 0) (0.96 0.027 0.122)
+
+Checking basic pointZone addressing...
+    No pointZones found.
+
+Checking geometry...
+    Overall domain bounding box (0 0 0) (0.96 0.027 0.122)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (9.3615768e-18 -9.0298317e-19 4.1270962e-18) OK.
+    Max cell openness = 2.8422942e-16 OK.
+    Max aspect ratio = 7.975045 OK.
+    Minimum face area = 2.8312425e-07. Maximum face area = 5.2947901e-05.  Face area magnitudes OK.
+    Min volume = 1.0428059e-10. Max volume = 1.1810259e-07.  Total volume = 0.00316224.  Cell volumes OK.
+    Mesh non-orthogonality Max: 69.709645 average: 21.783894
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 1.0176512 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

@@ -1,0 +1,17 @@
+{
+  "step": "C:\\Users\\zxar0\\OneDrive\\Desktop\\4thYear\\Battery_papers\\SolidWorks\\phase3_400Ah_blade_cell.step",
+  "hmax_mm": 6.0,
+  "htab_mm": 1.2,
+  "nodes": 23179,
+  "cells": 103351,
+  "zones": {
+    "A": 1,
+    "B": 3,
+    "C": 4
+  },
+  "tab_pos_vol": 2,
+  "tab_neg_vol": 5,
+  "body_wall_surfaces": 14,
+  "tab_pos_wall_surfaces": 7,
+  "tab_neg_wall_surfaces": 7
+}

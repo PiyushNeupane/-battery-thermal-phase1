@@ -1,0 +1,61 @@
+{
+  "units": "m",
+  "mesh_file": "phase3_6cell_plate.msh",
+  "mesh_type": "conformal pure hexahedral, extruded structured Y-Z section",
+  "counts": {
+    "hex_cells": 196872,
+    "x_layers_central": 96,
+    "x_layers_end_each": 2,
+    "y_elements_across_plate": 65,
+    "cells_region": 73728,
+    "plate_region": 57344,
+    "coolant_region": 65800
+  },
+  "resolutions_mm": {
+    "dx_central": 10.0,
+    "dx_ends": 8.000000000000007,
+    "dz_plate_top": 1.0,
+    "dz_coolant": 1.4285714285714284,
+    "dz_cells": 7.625
+  },
+  "geometry_m": {
+    "X_min": -0.016,
+    "X_max": 0.976,
+    "Y_half_plate": 0.1035,
+    "Z_bottom": -0.026,
+    "Z_top": 0.122,
+    "cell_y_centers": [
+      -0.075,
+      -0.045,
+      -0.015,
+      0.015,
+      0.045,
+      0.075
+    ],
+    "channel_y_half": 0.08,
+    "channel_z": [
+      -0.022,
+      -0.002
+    ],
+    "inlet_x": -0.016,
+    "outlet_x": 0.976
+  },
+  "physical_volumes": {
+    "cells": 1,
+    "plate": 2,
+    "coolant": 3
+  },
+  "analytic_volumes_m3": {
+    "cells_all_six": 0.018973439999999998,
+    "plate_frame": 0.002164544,
+    "side_plates_two": 0.0009369600000000008,
+    "plate_total": 0.0031015040000000006,
+    "coolant": 0.0031743999999999995
+  },
+  "notes": [
+    "Terminals/lugs are present in the CAD but omitted from this thermal mesh.",
+    "6 mm cold-plate end caps and dia. 14 mm nozzles are outside the coolant cavity and omitted.",
+    "1 mm thermal interface material is applied as a contact resistance on cells_to_plate in the OpenFOAM case.",
+    "Three X length zones align with the 10 mm X mesh: zoneA 0-60 mm, zoneB 60-890 mm, zoneC 890-960 mm."
+  ]
+}

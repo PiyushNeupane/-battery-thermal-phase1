@@ -1,0 +1,80 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  12
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      topoSetDict;
+}
+
+actions
+(
+    // remove the mesh-splitting cellZones left over in this region
+    {
+        name    battery_cells;
+        type    cellZoneSet;
+        action  remove;
+    }
+    {
+        name    tab_pos;
+        type    cellZoneSet;
+        action  remove;
+    }
+    {
+        name    tab_neg;
+        type    cellZoneSet;
+        action  remove;
+    }
+
+    // Fig. 11 heat-source zones: A x < 60 mm, B 60-890 mm, C x > 890 mm
+    {
+        name    zoneA_cells;
+        type    cellSet;
+        action  new;
+        source  boxToCell;
+        box     (-0.001 -0.001 -0.001) (0.06 0.028 0.123);
+    }
+    {
+        name    zoneA;
+        type    cellZoneSet;
+        action  new;
+        source  setToCellZone;
+        set     zoneA_cells;
+    }
+    {
+        name    zoneB_cells;
+        type    cellSet;
+        action  new;
+        source  boxToCell;
+        box     (0.06 -0.001 -0.001) (0.89 0.028 0.123);
+    }
+    {
+        name    zoneB;
+        type    cellZoneSet;
+        action  new;
+        source  setToCellZone;
+        set     zoneB_cells;
+    }
+    {
+        name    zoneC_cells;
+        type    cellSet;
+        action  new;
+        source  boxToCell;
+        box     (0.89 -0.001 -0.001) (0.961 0.028 0.123);
+    }
+    {
+        name    zoneC;
+        type    cellZoneSet;
+        action  new;
+        source  setToCellZone;
+        set     zoneC_cells;
+    }
+);
+
+// ************************************************************************* //

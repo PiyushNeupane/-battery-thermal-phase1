@@ -1,0 +1,148 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+FoamFile
+{
+    version         2;
+    format          ascii;
+    class           dictionary;
+    object          controlDict;
+}
+
+application     chtMultiRegionFoam;
+
+startFrom       startTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         10;
+
+deltaT          1;
+
+writeControl    runTime;
+
+writeInterval   1;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+
+writePrecision  8;
+
+writeCompression off;
+
+timeFormat      general;
+
+timePrecision   6;
+
+runTimeModifiable true;
+
+adjustTimeStep  no;
+
+maxCo           1;
+
+maxDi           10;
+
+functions
+{
+    cellsTMean
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          cells;
+        fields          ( T );
+        operation       volAverage;
+        log             true;
+        writeFields     false;
+    }
+    cellsTMax
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          cells;
+        fields          ( T );
+        operation       max;
+        log             true;
+        writeFields     false;
+    }
+    cellsTMin
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          cells;
+        fields          ( T );
+        operation       min;
+        log             true;
+        writeFields     false;
+    }
+    plateTMean
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          plate;
+        fields          ( T );
+        operation       volAverage;
+        log             true;
+        writeFields     false;
+    }
+    plateTMax
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          plate;
+        fields          ( T );
+        operation       max;
+        log             true;
+        writeFields     false;
+    }
+    plateTMin
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          plate;
+        fields          ( T );
+        operation       min;
+        log             true;
+        writeFields     false;
+    }
+    coolantTMean
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          coolant;
+        fields          ( T );
+        operation       volAverage;
+        log             true;
+        writeFields     false;
+    }
+    coolantTMax
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          coolant;
+        fields          ( T );
+        operation       max;
+        log             true;
+        writeFields     false;
+    }
+    coolantTMin
+    {
+        type            volFieldValue;
+        libs            ( "libfieldFunctionObjects.so" );
+        region          coolant;
+        fields          ( T );
+        operation       min;
+        log             true;
+        writeFields     false;
+    }
+}
+
+
+// ************************************************************************* //

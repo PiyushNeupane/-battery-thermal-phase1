@@ -1,0 +1,63 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : topoSet -region battery_cells
+Date   : Dec 19 2026
+Time   : 06:13:16
+Host   : DESKTOP-ON5BKVJ
+PID    : 4409
+I/O    : uncollated
+Case   : /home/piyush_neupne00/OpenFOAM/battery_project/phase2_400Ah/mesh_check
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh battery_cells for time = 0
+
+Reading topoSetDict
+
+Time = 0
+    mesh not changed.
+    Removing set
+Removing zone battery_cells at index 0
+    Removing set
+Removing zone tab_pos at index 0
+    Removing set
+Removing zone tab_neg at index 0
+Created cellSet zoneA_cells
+    Applying source boxToCell
+    Adding cells with centre within boxes 1((-0.001 -0.001 -0.001) (0.06 0.028 0.123))
+    cellSet zoneA_cells now size 13435
+Created cellZoneSet zoneA
+    Applying source setToCellZone
+    Adding all cells from cell set: zoneA_cells ...
+    cellZoneSet zoneA now size 13435
+Created cellSet zoneB_cells
+    Applying source boxToCell
+    Adding cells with centre within boxes 1((0.06 -0.001 -0.001) (0.89 0.028 0.123))
+    cellSet zoneB_cells now size 63466
+Created cellZoneSet zoneB
+    Applying source setToCellZone
+    Adding all cells from cell set: zoneB_cells ...
+    cellZoneSet zoneB now size 63466
+Created cellSet zoneC_cells
+    Applying source boxToCell
+    Adding cells with centre within boxes 1((0.89 -0.001 -0.001) (0.961 0.028 0.123))
+    cellSet zoneC_cells now size 14036
+Created cellZoneSet zoneC
+    Applying source setToCellZone
+    Adding all cells from cell set: zoneC_cells ...
+    cellZoneSet zoneC now size 14036
+
+End
+

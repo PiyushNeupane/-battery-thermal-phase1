@@ -1,0 +1,149 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Website:  https://openfoam.org                  |
+|   \\  /    A nd           | Version:  2412                                  |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvOptions;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+options
+{
+heatSource_zoneA
+{
+    type            scalarSemiImplicitSource;
+    active          yes;
+    selectionMode   cellZone;
+    cellZone        zoneA;
+    volumeMode      specific;
+    sources
+    {
+        h
+        {
+            explicit
+            {
+                type   table;
+                values
+                (
+                (0 100612.260000)
+                (300 100612.260000)
+                (600 52442.928000)
+                (900 132980.652000)
+                (1176 207667.836000)
+                (1200 207667.836000)
+                );
+            }
+            implicit none;
+        }
+    }
+}
+
+heatSource_zoneB
+{
+    type            scalarSemiImplicitSource;
+    active          yes;
+    selectionMode   cellZone;
+    cellZone        zoneB;
+    volumeMode      specific;
+    sources
+    {
+        h
+        {
+            explicit
+            {
+                type   table;
+                values
+                (
+                (0 97620.624000)
+                (300 97620.624000)
+                (600 52126.632000)
+                (900 137568.060000)
+                (1176 290773.764000)
+                (1200 290773.764000)
+                );
+            }
+            implicit none;
+        }
+    }
+}
+
+heatSource_zoneC
+{
+    type            scalarSemiImplicitSource;
+    active          yes;
+    selectionMode   cellZone;
+    cellZone        zoneC;
+    volumeMode      specific;
+    sources
+    {
+        h
+        {
+            explicit
+            {
+                type   table;
+                values
+                (
+                (0 100857.024000)
+                (300 100857.024000)
+                (600 52884.216000)
+                (900 132951.744000)
+                (1176 207682.380000)
+                (1200 207682.380000)
+                );
+            }
+            implicit none;
+        }
+    }
+}
+
+coverHeat_zoneA
+{
+    type            scalarSemiImplicitSource;
+    active          yes;
+    selectionMode   cellZone;
+    cellZone        zoneA;
+    volumeMode      specific;
+    sources
+    {
+        h
+        {
+            explicit
+            {
+                type   table;
+                values ((0 158074.962532) (100000 158074.962532));
+            }
+            implicit none;
+        }
+    }
+}
+
+coverHeat_zoneC
+{
+    type            scalarSemiImplicitSource;
+    active          yes;
+    selectionMode   cellZone;
+    cellZone        zoneC;
+    volumeMode      specific;
+    sources
+    {
+        h
+        {
+            explicit
+            {
+                type   table;
+                values ((0 135492.825027) (100000 135492.825027));
+            }
+            implicit none;
+        }
+    }
+}
+}
+
+// ************************************************************************* //
